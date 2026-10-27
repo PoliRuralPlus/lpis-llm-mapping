@@ -1,0 +1,6 @@
+result_file,n,exact_pct,level2_pct,level1_pct
+lexical__none.jsonl,977,38.8,51.8,77.4
+retrieve__gemini-3.5-flash-lite.jsonl,977,38.0,52.3,78.7
+retrieve__gpt-oss-120b.jsonl,977,33.1,45.5,69.6
+single__gemini-3.5-flash-lite.jsonl,977,72.8,82.8,92.1
+single__gpt-oss-120b.jsonl,977,53.1,70.5,89.2

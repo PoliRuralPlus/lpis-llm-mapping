@@ -1,0 +1,978 @@
+item_id,country,language,source_file,original_code,original_name,eurocrops_translation,gold_code,gold_name
+at-0000,at,German,at_2021.csv,106,MAIS CORN-COB-MIX (CCM),CORN CORN-COB-MIX (CCM),3301010600,grain_maize_corn_popcorn
+at-0001,at,German,at_2021.csv,208,ACKERBOHNEN / ERBSENGEMENGE,FIELD BEANS / PEAS MIX,3301020100,beans
+at-0002,at,German,at_2021.csv,864,ENERGIEHOLZ ROBINIE,ENERGY WOOD ROBINIA,3306000000,tree_wood_forest
+at-0003,at,German,at_2021.csv,686,"ELEFANTENGRAS (CHINASCHILF, MISCANTHUS SINENSIS)",ELEPHANT GRASS (CHINA REED,3301090200,poaceae_grasses
+at-0004,at,German,at_2021.csv,310,ÖLLEIN (NICHT ZUR FASERGEWINNUNG),FLAX (NOT FOR FIBER RECOVERY),3301060702,flax_linseed_oil
+at-0005,at,German,at_2021.csv,311,ÖLLEIN (NICHT ZUR FASERGEWINNUNG) / FELDGEMÜSE,OIL FLAX (NOT FOR FIBER PRODUCTION) / FIELD VEGETABLES,3301060702,flax_linseed_oil
+at-0006,at,German,at_2021.csv,681,GRÜNSCHNITTROGGEN,GREEN CUT RYE,3301010300,rye
+at-0007,at,German,at_2021.csv,682,PHACELIA,PHACELIA,3301061400,phacelia
+at-0008,at,German,at_2021.csv,210,PELUSCHKEN,FIELD PEA (Pisum sativum),3301020600,peas
+at-0009,at,German,at_2021.csv,654,BLUMEN UND ZIERPFLANZEN,FLOWERS AND ORNAMENTAL PLANTS,3301080000,flowers_ornamental_plants
+at-0010,at,German,at_2021.csv,851,OBST IM GEWÄCHSHAUS,FRUITS IN THE GREENHOUSE,3305000000,greenhouse_foil_film
+at-0011,at,German,at_2021.csv,865,ANDERE DAUERKULTUREN,OTHER PERMANENT CULTURES,3303990000,other_permanent_crops_plantations
+at-0012,at,German,at_2021.csv,166,SOMMERHARTWEIZEN (DURUM),SUMMER HARD WHEAT (DURUM),3301010202,spring_durum_hard_wheat
+at-0013,at,German,at_2021.csv,149,EMMER ODER EINKORN (SOMMERUNG),EMMER OR EINKORN (SUMMER),3301011202,spring_emmer
+at-0014,at,German,at_2021.csv,765,GRÜNSCHNITTROGGEN / HIRSE,GREEN CUT RYE / MILLET,3301010300,rye
+at-0015,at,German,at_2021.csv,964,ERSTAUFFORSTUNG ALT,FIRST REFORESTATION OLD,3306010000,afforestation_reforestation
+at-0016,at,German,at_2021.csv,817,TAFELÄPFEL,TABLE APPLES (Edible Apples),3303010200,apples
+at-0017,at,German,at_2021.csv,698,FELDGEMÜSE VERARBEITUNG MEHRKULTURIG,FIELD VEGETABLES PROCESSING MULTI-CULTURED,3301070000,fresh_vegetables
+at-0018,at,German,at_2021.csv,657,FLACHS (FASERLEIN) ZUR FASERERZEUGUNG,FLAX (FIBER) FOR FIBER PRODUCTION,3301060701,flax_linen
+at-0019,at,German,at_2021.csv,679,SONSTIGES FELDFUTTER,OTHER FIELD FORAGE,3399000000,not_known_and_other
+at-0020,at,German,at_2021.csv,818,TAFELBIRNEN,TABLE PEARS,3303011200,pears
+at-0021,at,German,at_2021.csv,651,ZUCKERRÜBEN,SUGAR BEET,3301290700,sugar_beet
+at-0022,at,German,at_2021.csv,153,WINTERGERSTE / BUCHWEIZEN,WINTER BARLEY / BUCKWHEAT,3301010401,winter_barley
+at-0023,at,German,at_2021.csv,636,"WECHSELWIESE (EGART, ACKERWEIDE)",ALTERNATE MEADOW (EGART,3302000000,pasture_meadow_grassland_grass
+at-0024,at,German,at_2021.csv,634,KLEEGRAS,CLOVER-GRASS,3301090303,clover
+at-0025,at,German,at_2021.csv,758,AMARANTH,AMARANTH,3301150100,amaranth
+at-0026,at,German,at_2021.csv,697,FELDGEMÜSE VERARBEITUNG EINKULTURIG,FIELD VEGETABLES PROCESSING SINGLE CULTURE,3301070000,fresh_vegetables
+at-0027,at,German,at_2021.csv,145,WINTERDINKEL (SPELZ),WINTER SPELT (SPELT),3301011001,winter_spelt
+at-0028,at,German,at_2021.csv,354,GLÖZ STEINRIEGEL / STEINHAGE,GOOD AGRICULTURAL AND ECOLOGICAL CONDITION STEINRIEGEL / STEINHAGE,3399000000,not_known_and_other
+at-0029,at,German,at_2021.csv,127,WINTERMENGGETREIDE / FELDGEMÜSE,WINTER CEREALS / FIELD VEGETABLES,3301011101,winter_meslin
+at-0030,at,German,at_2021.csv,763,GRÜNSCHNITTROGGEN / SUDANGRAS,GREEN CUT RYE / SUDAN GRASS,3301010300,rye
+at-0031,at,German,at_2021.csv,157,SOMMERTRITICALE,SUMMER TRITICALE,3301010802,spring_triticale
+at-0032,at,German,at_2021.csv,173,SAATMAISVERMEHRUNG,SEED CORN PROPAGATION,3301010600,grain_maize_corn_popcorn
+at-0033,at,German,at_2021.csv,814,PFIRSICHE,PEACHES,3303011100,peach
+at-0034,at,German,at_2021.csv,837,BLUMEN UND ZIERPFLANZEN IM GEWÄCHSHAUS,FLOWERS AND ORNAMENTAL PLANTS IN THE GREENHOUSE,3305000000,greenhouse_foil_film
+at-0035,at,German,at_2021.csv,141,SOMMERROGGEN,SUMMER RYE,3301010302,spring_rye
+at-0036,at,German,at_2021.csv,171,WINTERTRITICALE / HIRSE,WINTER TRITICALE / MILLET,3301010801,winter_triticale
+at-0037,at,German,at_2021.csv,120,KANARIENSAAT,CANARY SEED,3301011400,canary_seed_canaryseed
+at-0038,at,German,at_2021.csv,535,SOMMERKÜMMEL,SUMMER CARAWAY,3301061211,caraway
+at-0039,at,German,at_2021.csv,844,EDELKASTANIEN,NOBLE CHESTNUTS,3303030500,sweet_chestnuts
+at-0040,at,German,at_2021.csv,848,HEILPFLANZEN IM FOLIENTUNNEL,MEDICINAL PLANTS IN THE FILM TUNNEL,3305000000,greenhouse_foil_film
+at-0041,at,German,at_2021.csv,520,FRÜHKARTOFFELN / FELDGEMÜSE,EARLY POTATOES / FIELD VEGETABLES,3301030000,potatoes
+at-0042,at,German,at_2021.csv,519,STÄRKEINDUSTRIEKARTOFFELN,STARCH POTATOES,3301030000,potatoes
+at-0043,at,German,at_2021.csv,704,STREUWIESE,LITTER MEADOW,3302000000,pasture_meadow_grassland_grass
+at-0044,at,German,at_2021.csv,156,SOMMERHAFER / FELDGEMÜSE,SUMMER OATS / FIELD VEGETABLES,3301010502,spring_oats
+at-0045,at,German,at_2021.csv,177,WINTERGERSTE/FUTTERGRÄSER,WINTER BARLEY / FORAGE GRASS,3301010401,winter_barley
+at-0046,at,German,at_2021.csv,352,GLÖZ GRABEN / UFERRANDSTREIFEN,DITCH / BORDER STRIP OF GOOD AGRICULTURAL AND ECOLOGICAL CONDITION,3399000000,not_known_and_other
+at-0047,at,German,at_2021.csv,113,WINTERMENGGETREIDE,WINTER MESLIN,3301011101,winter_meslin
+at-0048,at,German,at_2021.csv,168,SOMMERHARTWEIZEN (DURUM) / FELDGEMÜSE,SUMMER HARD WHEAT / FIELD VEGETABLES,3301010202,spring_durum_hard_wheat
+at-0049,at,German,at_2021.csv,846,SONSTIGE KULTUREN IM FOLIENTUNNEL,OTHER CULTURES IN THE FILM TUNNEL,3305000000,greenhouse_foil_film
+at-0050,at,German,at_2021.csv,860,EINJÄHRIGE BAUMSCHULEN,ONE YEAR NURSERY,3303070000,nurseries_nursery
+at-0051,at,German,at_2021.csv,307,SONNENBLUMEN,SUNFLOWERS,3301060500,sunflower
+at-0052,at,German,at_2021.csv,170,SOMMERHARTWEIZEN (DURUM) / BUCHWEIZEN,SUMMER HARD WHEAT (DURUM) / BUCKWHEAT,3301010202,spring_durum_hard_wheat
+at-0053,at,German,at_2021.csv,205,ACKERBOHNEN (PUFFBOHNEN) / FELDGEMÜSE,FIELD BEANS (PUFF BEANS) / FIELD VEGETABLES,3301020100,beans
+at-0054,at,German,at_2021.csv,178,WINTERGERSTE/KLEE,WINTER BARLEY / CLOVER,3301010401,winter_barley
+at-0055,at,German,at_2021.csv,527,SAATKARTOFFELN,SEED POTATOES,3301030000,potatoes
+at-0056,at,German,at_2021.csv,111,SOMMERGERSTE,SUMMER BARLEY,3301010402,spring_barley
+at-0057,at,German,at_2021.csv,130,WINTERTRITICALE / FELDGEMÜSE,WINTER TRITICALE / FIELD VEGETABLES,3301010801,winter_triticale
+at-0058,at,German,at_2021.csv,690,ÖLRETTICH,OIL RADISH,3301290600,radish
+at-0059,at,German,at_2021.csv,209,ESPARSETTE,ESPARSETTE,3301020300,esparsette_onobrychis
+at-0060,at,German,at_2021.csv,351,LSE HECKE / UFERGEHÖLZ,(Protected Landscape Element) HEDGE / SHORE WOOD,3306000000,tree_wood_forest
+at-0061,at,German,at_2021.csv,715,DAUERWEIDE,PERMANENT PASTURE,3302000000,pasture_meadow_grassland_grass
+at-0062,at,German,at_2021.csv,119,BUCHWEIZEN,BUCKWHEAT,3301150200,buckwheat
+at-0063,at,German,at_2021.csv,920,NATURSCHUTZFACHLICH WERTVOLLE PFLEGEFLÄCHE,VALUABLE ECOLOGIC PROTECTION AREA,3399000000,not_known_and_other
+at-0064,at,German,at_2021.csv,109,SILOMAIS,SILO CORN,3301090400,green_silo_maize
+at-0065,at,German,at_2021.csv,160,WINTERWEICHWEIZEN / BUCHWEIZEN,WINTER WHEAT / BUCKWHEAT,3301010101,winter_common_soft_wheat
+at-0066,at,German,at_2021.csv,631,"FUTTERRÜBEN (RUNKELRÜBEN, BURGUND KOHLRÜBEN)",FORAGE BEET (RUNKEL BEETS,3301290400,mangelwurzel_fodder_beet
+at-0067,at,German,at_2021.csv,664,KLEE / FELDGEMÜSE,CLOVER / FIELD VEGETABLES,3301090303,clover
+at-0068,at,German,at_2021.csv,959,20 JÄHRIGE STILLLEGUNG,20 YEAR SHUTDOWN,3308000000,unmaintained
+at-0069,at,German,at_2021.csv,819,WEICHSELN,SOUR CHERRIES,3303010400,cherry_cherries
+at-0070,at,German,at_2021.csv,112,WINTERHAFER,WINTER OATS,3301010501,winter_oats
+at-0071,at,German,at_2021.csv,663,FUTTERGRÄSER / FELDGEMÜSE,FORAGE GRASS / FIELD VEGETABLES,3301090100,temporary_grass
+at-0072,at,German,at_2021.csv,135,GRÜNMAIS,GREEN CORN,3301090400,green_silo_maize
+at-0073,at,German,at_2021.csv,961,ERSTAUFFORSTUNG,PRIMARY REFORESTATION,3306010000,afforestation_reforestation
+at-0074,at,German,at_2021.csv,623,KICHERERBSEN,CHICKPEAS,3301020200,chickpeas
+at-0075,at,German,at_2021.csv,901,WEIN,WINE,3303060000,vineyards_wine_vine_rebland_grapes
+at-0076,at,German,at_2021.csv,302,SOMMERRAPS,SUMMER RAPES,3301060403,summer_rapeseed_rape
+at-0077,at,German,at_2021.csv,828,QUITTEN,QUINCES,3303011500,quinces
+at-0078,at,German,at_2021.csv,117,SORGHUM,SORGHUM,3301010900,millet_sorghum
+at-0079,at,German,at_2021.csv,118,HIRSE,MILLET,3301010900,millet_sorghum
+at-0080,at,German,at_2021.csv,699,FELDGEMÜSE FRISCHMARKT UND VERARBEITUNG MEHRKULTURIG,FIELD VEGETABLES FRESH MARKET AND MULTI-CULTIVATED PROCESSING,3301070000,fresh_vegetables
+at-0081,at,German,at_2021.csv,847,HEILPFLANZEN IM GEWÄCHSHAUS,MEDICINAL PLANTS IN THE GREENHOUSE,3305000000,greenhouse_foil_film
+at-0082,at,German,at_2021.csv,129,ERBSEN - GETREIDE GEMENGE / FELDGEMÜSE,PEAS - GRAIN MIX / FIELD VEGETABLES,3301020600,peas
+at-0083,at,German,at_2021.csv,525,SPEISEINDUSTRIEKARTOFFELN,FOOD INDUSTRY POTATOES,3301030000,potatoes
+at-0084,at,German,at_2021.csv,829,NEKTARINEN,NECTARINES,3303010900,nectarine
+at-0085,at,German,at_2021.csv,142,WINTERROGGEN,WINTER RYE,3301010301,winter_rye
+at-0086,at,German,at_2021.csv,768,SPEISEKÜRBIS,PUMPKIN,3301140400,pumpkin_squash_gourd
+at-0087,at,German,at_2021.csv,116,WINTERTRITICALE,WINTER TRITICALE,3301010801,winter_triticale
+at-0088,at,German,at_2021.csv,689,LEINDOTTER,CAMELINA (Camelina sativa),3301061500,camelina
+at-0089,at,German,at_2021.csv,150,EMMER ODER EINKORN (WINTERUNG),EMMER OR EINKORN (WINTERING),3301011201,winter_emmer
+at-0090,at,German,at_2021.csv,144,WINTERROGGEN / FELDGEMÜSE,WINTER RYE / FIELD VEGETABLES,3301010301,winter_rye
+at-0091,at,German,at_2021.csv,540,GEWÜRZFENCHEL,SPICE FENNEL,3301170000,fennel
+at-0092,at,German,at_2021.csv,707,HUTWEIDE,MEAGER PASTURE,3302000000,pasture_meadow_grassland_grass
+at-0093,at,German,at_2021.csv,506,SENF,MUSTARD,3301210100,mustard
+at-0094,at,German,at_2021.csv,107,ZUCKERMAIS,SUGAR CORN,3301010600,grain_maize_corn_popcorn
+at-0095,at,German,at_2021.csv,722,SONSTIGE HUTWEIDEFLÄCHEN,OTHER MEAGER MEADOW AREAS,3302000000,pasture_meadow_grassland_grass
+at-0096,at,German,at_2021.csv,625,WINTERWICKEN,WINTER VETCHES,3301090305,vetches
+at-0097,at,German,at_2021.csv,115,ERBSEN - GETREIDE GEMENGE,PEAS - GRAIN MIX,3301020600,peas
+at-0098,at,German,at_2021.csv,812,KIRSCHEN,CHERRIES,3303010400,cherry_cherries
+at-0099,at,German,at_2021.csv,301,WINTERRAPS,WINTER RAPE,3301060401,winter_rapeseed_rape
+cz-0000,cz,Czech,cz_2023.csv,20017,Jasan ztepilý,European Ash,3306990000,other_tree_wood_forest
+cz-0001,cz,Czech,cz_2023.csv,50027,Směs bílkovinných plodin (PVN) jednoletých s ostatními plodinami do 50 %,Mixture of annual protein crops (PVN) with other crops up to 50%,3301020000,legumes_dried_pulses_protein_crops
+cz-0002,cz,Czech,cz_2023.csv,470,Tykev muškátová,Crookneck pumpkin,3301140400,pumpkin_squash_gourd
+cz-0003,cz,Czech,cz_2023.csv,389,Petržel kořenová,Petroselinum,3301061227,parsly
+cz-0004,cz,Czech,cz_2023.csv,72,Jetel nachový,crimson clover,3301090303,clover
+cz-0005,cz,Czech,cz_2023.csv,545,Sveřep sitecký,Bromus grass,3301090200,poaceae_grasses
+cz-0006,cz,Czech,cz_2023.csv,263,Sója,Soybean,3301160000,soy_soybeans
+cz-0007,cz,Czech,cz_2023.csv,5,Čekanka průmyslová,Industrial chicory,3301310200,chicory_chicories
+cz-0008,cz,Czech,cz_2023.csv,58,Tymián obecný,Thyme,3301061237,thyme
+cz-0009,cz,Czech,cz_2023.csv,38,Máta peprná,Peppermint,3301061222,mints_peppermint
+cz-0010,cz,Czech,cz_2023.csv,40045,Konopí - Tiborszállási,Hemp,3301061000,hemp_cannabis
+cz-0011,cz,Czech,cz_2023.csv,21,Andělika lékařská,Norwegian angelica,3301061204,angelica
+cz-0012,cz,Czech,cz_2023.csv,30,Jestřabina lékařská,galega,3301081900,galega
+cz-0013,cz,Czech,cz_2023.csv,262,Slunečnice roční,Sunflowers,3301060500,sunflower
+cz-0014,cz,Czech,cz_2023.csv,44,Ostropestřec mariánský,Milk thistle,3301061300,marian_thistles
+cz-0015,cz,Czech,cz_2023.csv,323,Kostřava luční,Meadow fescue,3301090202,festuca_fescue
+cz-0016,cz,Czech,cz_2023.csv,20015,Vrba košíkářská a její kříženci,basket willow and its hybrids,3306080000,willows_osiers
+cz-0017,cz,Czech,cz_2023.csv,40005,Konopí - Bialobrzeskie,Hemp,3301061000,hemp_cannabis
+cz-0018,cz,Czech,cz_2023.csv,358,Cibule ozimá,Onions (Winter onions),3301220400,onions
+cz-0019,cz,Czech,cz_2023.csv,327,Lipnice hajní,wood bluegrass,3301090200,poaceae_grasses
+cz-0020,cz,Czech,cz_2023.csv,81,Lupina proměnlivá (andská),Lupine variable (Andean),3301020700,sweet_lupins
+cz-0021,cz,Czech,cz_2023.csv,20013,Vrba bílá a její kříženci,White willow and its hybrids,3306080000,willows_osiers
+cz-0022,cz,Czech,cz_2023.csv,392,Rajče determinantní,Tomato determinant,3301280000,tomato
+cz-0023,cz,Czech,cz_2023.csv,414,Cibule zimní (sečka),Welsh onion,3301220500,scallion
+cz-0024,cz,Czech,cz_2023.csv,2,Cukrovka,sugar beet,3301290700,sugar_beet
+cz-0025,cz,Czech,cz_2023.csv,276,Jahodník,Strawberry,3301130000,strawberries
+cz-0026,cz,Czech,cz_2023.csv,100,Oves nahý jarní,Naked spring oats,3301010502,spring_oats
+cz-0027,cz,Czech,cz_2023.csv,40026,Konopí - Finola,Hemp,3301061001,finola
+cz-0028,cz,Czech,cz_2023.csv,89,Vikev huňatá,fodder vetch,3301090305,vetches
+cz-0029,cz,Czech,cz_2023.csv,364,Fazol zahradní (pnoucí),Garden beans (climbing),3301020100,beans
+cz-0030,cz,Czech,cz_2023.csv,35,Lékořice lysá,licorice,3301061299,other_aromatic_medicinal_culinary_plants_spices_herbs
+cz-0031,cz,Czech,cz_2023.csv,362,Česnek ozimý,Winter garlic,3301220200,garlic
+cz-0032,cz,Czech,cz_2023.csv,40019,Konopí - Fedora 17,Hemp,3301061000,hemp_cannabis
+cz-0033,cz,Czech,cz_2023.csv,317,Festulolium,Festulolium,3301090204,festulolium
+cz-0034,cz,Czech,cz_2023.csv,587,Třapatka nachová (Terčovka nachová),Echinacea purpurea,3301081500,echinacea_sun_hat
+cz-0035,cz,Czech,cz_2023.csv,455,Mastňák habešský,niger,3301060900,guizotia_abyssinica_nyger
+cz-0036,cz,Czech,cz_2023.csv,18,Kopr vonný,Dill,3301061203,anethum_dill
+cz-0037,cz,Czech,cz_2023.csv,50024,Směs pro úhor s porostem,Mixture of Fallow and growth,3301110000,fallow_land_not_crop
+cz-0038,cz,Czech,cz_2023.csv,40326,Konopí - Futura 83,Hemp,3301061000,hemp_cannabis
+cz-0039,cz,Czech,cz_2023.csv,258,Lnička setá ozimá,Gold of pleasure winter,3301061500,camelina
+cz-0040,cz,Czech,cz_2023.csv,125,Laskavec,amaranth,3301150100,amaranth
+cz-0041,cz,Czech,cz_2023.csv,567,Pór ozimý,Winter leek,3301220300,leek
+cz-0042,cz,Czech,cz_2023.csv,328,Lipnice luční,Kentucky bluegrass,3301090200,poaceae_grasses
+cz-0043,cz,Czech,cz_2023.csv,536,Mák setý ozimý,Poppy sown winter,3301060601,winter_poppy
+cz-0044,cz,Czech,cz_2023.csv,532,Kopřiva dvoudomá,Stinging nettle,3301061225,nettles
+cz-0045,cz,Czech,cz_2023.csv,49,Topolovka růžová,common hollyhock,3301089900,other_flowers_ornamental_plants
+cz-0046,cz,Czech,cz_2023.csv,524,Batáty,Sweet potatoes,3301040000,sweet_potatoes
+cz-0047,cz,Czech,cz_2023.csv,50033,Směs PVN neprodukčních víceletých,VAT mixture of non-productive perennials,3399000000,not_known_and_other
+cz-0048,cz,Czech,cz_2023.csv,28,Jablečník obecný,Common apple tree,3303010200,apples
+cz-0049,cz,Czech,cz_2023.csv,331,Medyněk vlnatý,Yorkshire fog,3301090200,poaceae_grasses
+cz-0050,cz,Czech,cz_2023.csv,19,Koriandr setý,Coriander,3301061215,coriander
+cz-0051,cz,Czech,cz_2023.csv,57,Třezalka tečkovaná,St. John's wort,3301061234,st_johns_wort
+cz-0052,cz,Czech,cz_2023.csv,537,Směs trav čeledi lipnicovité,A mixture of grasses of the poaceae family,3301090200,poaceae_grasses
+cz-0053,cz,Czech,cz_2023.csv,340,Srha laločnatá (říznačka),cat grass,3301090203,cocksfoot_catgrass
+cz-0054,cz,Czech,cz_2023.csv,449,Žito trsnaté (lesní),Sepp Holzer Rye,3301010300,rye
+cz-0055,cz,Czech,cz_2023.csv,562,Máta jemná,Mild mint,3301061222,mints_peppermint
+cz-0056,cz,Czech,cz_2023.csv,256,Len přadný,flax,3301060701,flax_linen
+cz-0057,cz,Czech,cz_2023.csv,20012,Topol osika,Populus tremula,3306020000,aspen
+cz-0058,cz,Czech,cz_2023.csv,390,Petržel naťová,Parsley,3301061227,parsly
+cz-0059,cz,Czech,cz_2023.csv,388,Pažitka,Chive,3301220100,chives
+cz-0060,cz,Czech,cz_2023.csv,88,Vikev setá,common vetch,3301090305,vetches
+cz-0061,cz,Czech,cz_2023.csv,559,Kapusta hlávková ozimá,winter savoy cabbage,3301210211,savoy_cabbage
+cz-0062,cz,Czech,cz_2023.csv,23,Benedikt lékařský (čubet),St. Benedict's thistle,3301061299,other_aromatic_medicinal_culinary_plants_spices_herbs
+cz-0063,cz,Czech,cz_2023.csv,68,Fazol polní,Field beans,3301020100,beans
+cz-0064,cz,Czech,cz_2023.csv,465,Špenát jarní,Spring spinach,3301310800,spinach
+cz-0065,cz,Czech,cz_2023.csv,338,Psárka luční,meadow foxtail,3301090200,poaceae_grasses
+cz-0066,cz,Czech,cz_2023.csv,409,Vodnice,Turnip,3301290800,turnips
+cz-0067,cz,Czech,cz_2023.csv,50031,Směs PVN neprodukčních jednoletých,VAT mixture of non-producing annuals,3399000000,not_known_and_other
+cz-0068,cz,Czech,cz_2023.csv,556,Citronová tráva,Lemon grass,3301061299,other_aromatic_medicinal_culinary_plants_spices_herbs
+cz-0069,cz,Czech,cz_2023.csv,40020,Konopí - Felina 32,Hemp,3301061000,hemp_cannabis
+cz-0070,cz,Czech,cz_2023.csv,336,Psineček tenký,common bent,3301090200,poaceae_grasses
+cz-0071,cz,Czech,cz_2023.csv,324,Kostřava ovčí,Sheep fescue,3301090202,festuca_fescue
+cz-0072,cz,Czech,cz_2023.csv,75,Jetel plazivý,white clover,3301090303,clover
+cz-0073,cz,Czech,cz_2023.csv,359,Čekanka salátová (hlávková),Radicchio,3301319900,other_salads_lettuce_leaf_vegetables
+cz-0074,cz,Czech,cz_2023.csv,56,Šalvěj lékařská,Sage,3301190000,sage_chia
+cz-0075,cz,Czech,cz_2023.csv,91,Vojtěška setá,Alfafa,3301090301,alfalfa_lucerne
+cz-0076,cz,Czech,cz_2023.csv,74,Jetel perský (zvrácený),Persian clover,3301090303,clover
+cz-0077,cz,Czech,cz_2023.csv,264,Světlice barvířská,Safflower,3301083900,safflower
+cz-0078,cz,Czech,cz_2023.csv,431,Jetelotravní směs (s převahou jetelovin),Clover grass mix (clover dominated),3301090303,clover
+cz-0079,cz,Czech,cz_2023.csv,15,Šťovík,Dock and Sorrel,3301310700,sorrel
+cz-0080,cz,Czech,cz_2023.csv,318,Jílek hybridní,hybrid ryegrass,3301090205,lolium_ryegrass
+cz-0081,cz,Czech,cz_2023.csv,321,Jílek vytrvalý,perennial ryegrass,3301090205,lolium_ryegrass
+cz-0082,cz,Czech,cz_2023.csv,453,Ozdobnice obrovská,giant miscanthus,3301083000,miscanthus_silvergrass
+cz-0083,cz,Czech,cz_2023.csv,471,Trávy pro ochranné pásy,Grasses for protective strips,3302000000,pasture_meadow_grassland_grass
+cz-0084,cz,Czech,cz_2023.csv,334,Poháňka hřebenitá,crested dog's-tail,3301090200,poaceae_grasses
+cz-0085,cz,Czech,cz_2023.csv,530,Chmel sadba,Hops seedling,3301060200,hops
+cz-0086,cz,Czech,cz_2023.csv,322,Kostřava červená,Red fescue,3301090202,festuca_fescue
+cz-0087,cz,Czech,cz_2023.csv,554,Pšenice jednozrnka,Einkorn wheat,3301011300,einkorn
+cz-0088,cz,Czech,cz_2023.csv,50044,Směs pro erozní pás (prémiová),Mixture for erosion belt (premium),3399000000,not_known_and_other
+cz-0089,cz,Czech,cz_2023.csv,53,Řepík lékařský,common agrimony,3301061299,other_aromatic_medicinal_culinary_plants_spices_herbs
+cz-0090,cz,Czech,cz_2023.csv,50043,Směs pro souvrať (prémiová),Headland Mix (Premium),3399000000,not_known_and_other
+cz-0091,cz,Czech,cz_2023.csv,396,Ředkvička,Garden radish,3301290600,radish
+cz-0092,cz,Czech,cz_2023.csv,50034,Směs PVN neprodukčních víceletých s ost. plodinami do 50 %,A mixture of PVN non-productive perennials with other crops up to 50%,3399000000,not_known_and_other
+cz-0093,cz,Czech,cz_2023.csv,564,Máta klasnatá,Spearmint,3301061222,mints_peppermint
+cz-0094,cz,Czech,cz_2023.csv,50025,Křen selský jednoletý,Annual horseradish,3301210400,horseradish
+cz-0095,cz,Czech,cz_2023.csv,397,Řepa salátová,Beetroot,3301290200,beetroot_beets
+cz-0096,cz,Czech,cz_2023.csv,50040,Svazenka shloučená,Blue Curls,3301089900,other_flowers_ornamental_plants
+cz-0097,cz,Czech,cz_2023.csv,533,Roketa setá (rukola),"Rocket, Rucola",3301310600,rocket_arugula
+cz-0098,cz,Czech,cz_2023.csv,95,Čirok zrnový,Grain sorghum,3301010900,millet_sorghum
+cz-0099,cz,Czech,cz_2023.csv,40041,Konopí - Santhica 70,Hemp,3301061000,hemp_cannabis
+dk-0000,dk,Danish,dk_2019.csv,586,Offentlig skovrejsning,Public forest establisment,3306010000,afforestation_reforestation
+dk-0001,dk,Danish,dk_2019.csv,654,Rucolafrø,Rocket Arugula seeds,3301310600,rocket_arugula
+dk-0002,dk,Danish,dk_2019.csv,52,Quinoa,Quinoa,3301150300,quinoa
+dk-0003,dk,Danish,dk_2019.csv,259,"Permanent græs, fabrik, over 6 tons",Permanent grass factory over 6 tons,3302000000,pasture_meadow_grassland_grass
+dk-0004,dk,Danish,dk_2019.csv,104,"Rajgræsfrø, ital. 1. år efterårsudlagt",Ryegrass seeds Italian 1 year autumn undersown,3301090205,lolium_ryegrass
+dk-0005,dk,Danish,dk_2019.csv,662,Majroefrø,Turnip seeds,3301290800,turnips
+dk-0006,dk,Danish,dk_2019.csv,533,Rønnebær,Rowanberries,3303021300,rowan_rowanberries
+dk-0007,dk,Danish,dk_2019.csv,543,"Grøntsager, andre (drivhus)",Vegetables other (greenhouse),3305000000,greenhouse_foil_film
+dk-0008,dk,Danish,dk_2019.csv,710,Grønkorn af hybridrug,Green grains of hybrid rye,3301010300,rye
+dk-0009,dk,Danish,dk_2019.csv,564,Containerplads,Container area,3399000000,not_known_and_other
+dk-0010,dk,Danish,dk_2019.csv,702,Grønkorn af vårhvede,Green grain of spring wheat,3301010102,spring_common_soft_wheat
+dk-0011,dk,Danish,dk_2019.csv,149,"Kartofler, lægge- (certificerede)",Seed Potatoes (certified),3301030000,potatoes
+dk-0012,dk,Danish,dk_2019.csv,111,"Svingelfrø, strand-",Tall fescue seeds,3301090202,festuca_fescue
+dk-0013,dk,Danish,dk_2019.csv,312,20-årig udtagning,20-year set aside,3308000000,unmaintained
+dk-0014,dk,Danish,dk_2019.csv,123,Valmuefrø,Poppy seeds,3301060600,poppy
+dk-0015,dk,Danish,dk_2019.csv,213,"Blandkorn, vårsået, helsæd",Mixed cereal spring sown wholecrop,3301011102,spring_meslin
+dk-0016,dk,Danish,dk_2019.csv,907,"Naturarealer, økologisk jordbrug",Nature areas organic farming,3301990000,other_arable_land_crops
+dk-0017,dk,Danish,dk_2019.csv,539,Blandet frugt,Mixed fruit,3303010000,orchards_fruits
+dk-0018,dk,Danish,dk_2019.csv,408,Hvidkål,White cabbage,3301210212,white_cabbage
+dk-0019,dk,Danish,dk_2019.csv,252,"Permanent græs, normalt udbytte",Permanent grass standard yield,3302000000,pasture_meadow_grassland_grass
+dk-0020,dk,Danish,dk_2019.csv,432,Krydderurter (undtagen persille og purløg),Herbs (excluding parsley and chives),3301061200,aromatic_medicinal_culinary_plants_spices_herbs
+dk-0021,dk,Danish,dk_2019.csv,494,Japan kvæde,Japan quince,3303011500,quinces
+dk-0022,dk,Danish,dk_2019.csv,515,Ribs,Red currant,3303021100,redcurrant
+dk-0023,dk,Danish,dk_2019.csv,335,"MFO-bræmme, permanent græs, forårsslåning",EFA edge permanent grass spring mowing,3302000000,pasture_meadow_grassland_grass
+dk-0024,dk,Danish,dk_2019.csv,528,Æbler,Apples,3303010200,apples
+dk-0025,dk,Danish,dk_2019.csv,253,"Miljøgræs MVJ-tilsagn (80 N), omdrift",Environmental grass MVJ commitment (80 N) rotation,3301090100,temporary_grass
+dk-0026,dk,Danish,dk_2019.csv,281,Kålroer,Swedes,3301210500,swede_rutabaga
+dk-0027,dk,Danish,dk_2019.csv,53,Boghvede,Buckwheat,3301150200,buckwheat
+dk-0028,dk,Danish,dk_2019.csv,343,MFO-bestøverbrak,EFA-fallow for melliferous plants,3301110000,fallow_land_not_crop
+dk-0029,dk,Danish,dk_2019.csv,656,"Bladbedefrø, rødbedefrø",Beetroot seeds beetroot seeds,3301290200,beetroot_beets
+dk-0030,dk,Danish,dk_2019.csv,11,Vinterhvede,Winter wheat,3301010101,winter_common_soft_wheat
+dk-0031,dk,Danish,dk_2019.csv,423,Sukkermajs,Sweet corn,3301010600,grain_maize_corn_popcorn
+dk-0032,dk,Danish,dk_2019.csv,321,"Miljøtiltag, ej landbrugsarealer",Environmental measures not agricultural land,3399000000,not_known_and_other
+dk-0033,dk,Danish,dk_2019.csv,107,Engsvingelfrø,Meadow fescue seeds,3301090202,festuca_fescue
+dk-0034,dk,Danish,dk_2019.csv,667,Timianfrø,Thyme seeds,3301061237,thyme
+dk-0035,dk,Danish,dk_2019.csv,578,Skovrejsning (privat) – forbedring af vandmiljø og grundvandsbeskyttelse,Afforestation (private) - improvement of aquatic environment and groundwater protection,3306010000,afforestation_reforestation
+dk-0036,dk,Danish,dk_2019.csv,534,Hyben,Rose hip,3303021200,rose_hip_rosehip
+dk-0037,dk,Danish,dk_2019.csv,25,Sojabønner,Soybeans,3301160000,soy_soybeans
+dk-0038,dk,Danish,dk_2019.csv,593,Poppel (0-100 andre træer pr. ha),Poplar (0-100 other trees per hectare),3306070000,populus
+dk-0039,dk,Danish,dk_2019.csv,222,"Vinterrug, helsæd",Winter rye wholecrop,3301010301,winter_rye
+dk-0040,dk,Danish,dk_2019.csv,548,"Småplanter, en-årige",Seedlings annuals,3301100000,arable_land_seed_seedlings
+dk-0041,dk,Danish,dk_2019.csv,650,"Chrysanthemum Garland, frø",Chrysanthemum Garland seeds,3301080900,chrysanthemum
+dk-0042,dk,Danish,dk_2019.csv,105,Timothefrø,Timothy seeds,3301090209,timothy
+dk-0043,dk,Danish,dk_2019.csv,526,Hyld,Elder,3303080400,elder_elderberry
+dk-0044,dk,Danish,dk_2019.csv,267,"Græs  under 50% kløver/lucerne, meget lavt udbytte (omdrift)",Grass below 50% clover / alfalfa very low yield (rotation),3301090000,plants_harvested_green
+dk-0045,dk,Danish,dk_2019.csv,173,Kløver til slæt,Clover for mowing,3301090303,clover
+dk-0046,dk,Danish,dk_2019.csv,257,"Permanent græs, uden kløver",Permanent grass without clover,3302000000,pasture_meadow_grassland_grass
+dk-0047,dk,Danish,dk_2019.csv,655,Radisefrø (inklusiv olieræddikefrø),Radish seeds (including oil radish seeds),3301290600,radish
+dk-0048,dk,Danish,dk_2019.csv,591,Lavskov,Coppice forest,3306000000,tree_wood_forest
+dk-0049,dk,Danish,dk_2019.csv,280,Fodersukkerroer,Sugar beet for fodder,3301290400,mangelwurzel_fodder_beet
+dk-0050,dk,Danish,dk_2019.csv,3,Vårhavre,Spring oats,3301010502,spring_oats
+dk-0051,dk,Danish,dk_2019.csv,338,"Brak, forårsslåning",Fallow spring mowing,3301110000,fallow_land_not_crop
+dk-0052,dk,Danish,dk_2019.csv,551,Moskusgræskar,Pumpkins,3301140400,pumpkin_squash_gourd
+dk-0053,dk,Danish,dk_2019.csv,422,Spinat,Spinach,3301310800,spinach
+dk-0054,dk,Danish,dk_2019.csv,286,"Permanent græs og kløvergræs uden norm, over 50 % kløver",Permanent grass and clover grass without norm over 50% clover,3301090303,clover
+dk-0055,dk,Danish,dk_2019.csv,285,"Græs og kløvergræs uden norm, over 50 % kløver (omdrift)",Grass and clover grass without norm over 50% clover (rotation),3301090303,clover
+dk-0056,dk,Danish,dk_2019.csv,661,Kørvelfrø,Chervil seeds,3301061214,chervil
+dk-0057,dk,Danish,dk_2019.csv,418,Rødkål,Red cabbage,3301210210,red_cabbage
+dk-0058,dk,Danish,dk_2019.csv,434,"Grøntsager, andre (friland)",Vegetables other (outdoor),3301070000,fresh_vegetables
+dk-0059,dk,Danish,dk_2019.csv,581,Nyplantning i skov med træhøjde under 3 m,Afforestation with treehight below 3 m,3306010000,afforestation_reforestation
+dk-0060,dk,Danish,dk_2019.csv,103,"Rajgræsfrø, ital.",Ryegrass seeds italian,3301090205,lolium_ryegrass
+dk-0061,dk,Danish,dk_2019.csv,262,"Lucernegræs, over 50% lucerne (omdrift)",Lucerne grass over 50% alfalfa (rotation),3301090301,alfalfa_lucerne
+dk-0062,dk,Danish,dk_2019.csv,51,"Blanding bredbladet afgrøde, frø/kerne",Mix broadleaf crop seed / core,3301000000,arable_crops
+dk-0063,dk,Danish,dk_2019.csv,540,Tomater,Tomatoes,3301280000,tomato
+dk-0064,dk,Danish,dk_2019.csv,263,Græs uden kløvergræs (omdrift),Grass without clover grass (rotation),3301090100,temporary_grass
+dk-0065,dk,Danish,dk_2019.csv,106,Hundegræsfrø,Cocksfoot seeds,3301090203,cocksfoot_catgrass
+dk-0066,dk,Danish,dk_2019.csv,248,Permanent græs ved vandboring,Permanent grass by water borehole,3302000000,pasture_meadow_grassland_grass
+dk-0067,dk,Danish,dk_2019.csv,487,Skovlandbrug,Agroforestry,3306000000,tree_wood_forest
+dk-0068,dk,Danish,dk_2019.csv,10,Vinterbyg,Winter barley,3301010401,winter_barley
+dk-0069,dk,Danish,dk_2019.csv,260,"Græs med kløver/lucerne, under 50 % bælgpl. (omdrift)",Grass with clover / alfalfa less than 50% legumes rotation,3301090000,plants_harvested_green
+dk-0070,dk,Danish,dk_2019.csv,420,Salat (friland),Salad (outdoor),3301310000,salads_lettuce_leaf_vegetables
+dk-0071,dk,Danish,dk_2019.csv,8,Vårspelt,Spring spelt,3301011002,spring_spelt
+dk-0072,dk,Danish,dk_2019.csv,256,"Permanent kløvergræs, over 50 % kløver/lucerne",Permanent clover grass over 50% clover / alfalfa0,3301090303,clover
+dk-0073,dk,Danish,dk_2019.csv,921,Intern kode: Bar jord,Internal code: Bare soil,3399000000,not_known_and_other
+dk-0074,dk,Danish,dk_2019.csv,274,"Permanent lucernegræs over 25% græs, til fabrik0",Permanent alfalfa grass over 25% grass for factory,3301090301,alfalfa_lucerne
+dk-0075,dk,Danish,dk_2019.csv,22,Vinterraps,Winter rape,3301060401,winter_rapeseed_rape
+dk-0076,dk,Danish,dk_2019.csv,538,Kastanje (ægte),Chestnut sweet,3303030500,sweet_chestnuts
+dk-0077,dk,Danish,dk_2019.csv,322,"Minivådområder, projekttilsagn",Mini-wetlands with project scheme,3399000000,not_known_and_other
+dk-0078,dk,Danish,dk_2019.csv,115,"Hvenefrø, alm. og krybende",Browntop and creeping bent,3301090200,poaceae_grasses
+dk-0079,dk,Danish,dk_2019.csv,42,Hamp,Hemp,3301061000,hemp_cannabis
+dk-0080,dk,Danish,dk_2019.csv,7,Korn + bælgsæd under 50% bælgsæd,Cereals + legumes below 50% legumes,3301010000,cereal
+dk-0081,dk,Danish,dk_2019.csv,532,Anden buskfrugt,Other shrub fruit,3303080000,shrubberries_shrubs
+dk-0082,dk,Danish,dk_2019.csv,421,"Savoykål, spidskål",Savoy cabbage oxheart cabbag,3301210211,savoy_cabbage
+dk-0083,dk,Danish,dk_2019.csv,524,Sødkirsebær uden undervækst af græs,Sweet cherry without undergrowth of grass,3303010400,cherry_cherries
+dk-0084,dk,Danish,dk_2019.csv,497,"Planteskolekulturer, vedplanter, til videresalg",Nursery cultivation arboreal plants for sale,3303070000,nurseries_nursery
+dk-0085,dk,Danish,dk_2019.csv,223,"Vintertriticale, helsæd",Winter triticale wholecrop,3301010801,winter_triticale
+dk-0086,dk,Danish,dk_2019.csv,250,"Permanent græs, meget lavt udbytte",Permanent grass very low yield,3302000000,pasture_meadow_grassland_grass
+dk-0087,dk,Danish,dk_2019.csv,593,Poppel,Poplar,3306070000,populus
+dk-0088,dk,Danish,dk_2019.csv,120,Kløverfrø,Clover seeds,3301090303,clover
+dk-0089,dk,Danish,dk_2019.csv,587,Skovrejsning på tidl. landbrugsjord 3,Forest establisment on former farmland 3,3306010000,afforestation_reforestation
+dk-0090,dk,Danish,dk_2019.csv,117,"Rajgræs, efterårsudl. hybrid",Ryegrass autumn undersown hybrid,3301090205,lolium_ryegrass
+dk-0091,dk,Danish,dk_2019.csv,563,"Svampe, champignon",Mushrooms champignon,3304990000,other_mushrooms_energy_crops_genetically_modified_crops
+dk-0092,dk,Danish,dk_2019.csv,124,Spinatfrø,Spinach seeds,3301310800,spinach
+dk-0093,dk,Danish,dk_2019.csv,152,"Kartofler, spise-",Potatoes consumption,3301030000,potatoes
+dk-0094,dk,Danish,dk_2019.csv,56,Vårtriticale,Spring triticale,3301010802,spring_triticale
+dk-0095,dk,Danish,dk_2019.csv,488,"Hønsegård, permanent græs",Henyard permanent grass,3302000000,pasture_meadow_grassland_grass
+dk-0096,dk,Danish,dk_2019.csv,552,Mandelgræskar,Garden pumpkin,3301140400,pumpkin_squash_gourd
+dk-0097,dk,Danish,dk_2019.csv,517,Brombær,Blackberry,3303020200,blackberry
+dk-0098,dk,Danish,dk_2019.csv,900,Øvrige afgrøder,Other crops,3301990000,other_arable_land_crops
+dk-0099,dk,Danish,dk_2019.csv,170,Græs til fabrik (omdrift),Grass for factory (rotation),3301090100,temporary_grass
+ee-0000,ee,Estonian,ee_2021.csv,,aroonia,chokeberry,3303020100,aronia_chokeberries
+ee-0001,ee,Estonian,ee_2021.csv,,minimais,Baby corn,3301010600,grain_maize_corn_popcorn
+ee-0002,ee,Estonian,ee_2021.csv,,"kurgirohi, harilik",Borage,3301061209,borage
+ee-0003,ee,Estonian,ee_2021.csv,,mädarõigas,horseradish,3301210400,horseradish
+ee-0004,ee,Estonian,ee_2021.csv,,aeduba,kidney bean,3301020100,beans
+ee-0005,ee,Estonian,ee_2021.csv,,õlirõigas,Oil radish,3301290600,radish
+ee-0006,ee,Estonian,ee_2021.csv,,"põldhernes ""Mehis"" tugikultuuriga (vähemalt 70% põldhernes ""Mehis"")","Field pea ""Mehis"" (at least 70%) with support crop",3301020600,peas
+ee-0007,ee,Estonian,ee_2021.csv,,humallutsern (100% lutserni),hop alfalfa (100% alfalfa),3301090301,alfalfa_lucerne
+ee-0008,ee,Estonian,ee_2021.csv,,taliraps liblikõieliste allakülviga,winter oilseed rape with legumes,3301060401,winter_rapeseed_rape
+ee-0009,ee,Estonian,ee_2021.csv,,"põldhernes ""Mehis"" tugikultuuriga (kuni 70% põldhernes ""Mehis"")","field pea ""Mehis"" ""support for culture (up to 70% field pea"" ""Mehis"" "")""",3301020600,peas
+ee-0010,ee,Estonian,ee_2021.csv,,sidrunmeliss,lemon balm,3301061220,lemon_balm_melissa
+ee-0011,ee,Estonian,ee_2021.csv,,aedpetersell,garden parsley,3301061227,parsly
+ee-0012,ee,Estonian,ee_2021.csv,,suvinisu allakülvita,Summer wheat,3301010102,spring_common_soft_wheat
+ee-0013,ee,Estonian,ee_2021.csv,,arbuus,watermelon,3301140500,watermelon
+ee-0014,ee,Estonian,ee_2021.csv,,harilik kanep,cannabis,3301061000,hemp_cannabis
+ee-0015,ee,Estonian,ee_2021.csv,,viljapuu- ja marjaaiad väikestel pindadel,Fruits and berries in small area,3303010000,orchards_fruits
+ee-0016,ee,Estonian,ee_2021.csv,,"punane ristik (ristikut 50-80%, teisi heintaimi 20-50%)",red clover (clover 50-80% other grasses 20-50%),3301090303,clover
+ee-0017,ee,Estonian,ee_2021.csv,,mustrõigas,patterned radish,3301290600,radish
+ee-0018,ee,Estonian,ee_2021.csv,,harilik lutsern (100% lutserni),Lucerne (100%),3301090301,alfalfa_lucerne
+ee-0019,ee,Estonian,ee_2021.csv,,põld-hiirehernes (talivikk),Hairy vetch (winter),3301090305,vetches
+ee-0020,ee,Estonian,ee_2021.csv,,"pune, harilik",oregano,3301061226,oregano
+ee-0021,ee,Estonian,ee_2021.csv,,"N siduv heint. ja N siduv põllumaj. kult. segu (N siduvaid kult. üle 50%, segus valdavalt heint.)",Mix of nitrogen-binding grasses and nitrogen-binding crops(over 50% nitrogen-binding crops mix contains mainly grasses),3301090300,legumes_harvested_green
+ee-0022,ee,Estonian,ee_2021.csv,,lillkapsas,Cauliflower,3301210204,cauliflower
+ee-0023,ee,Estonian,ee_2021.csv,,piparmünt,peppermint,3301061222,mints_peppermint
+ee-0024,ee,Estonian,ee_2021.csv,,"suvioder allakülviga, v.a liblikõieliste allakülviga",Summer barley undersown (excl. legumes),3301010402,spring_barley
+ee-0025,ee,Estonian,ee_2021.csv,,"talirüps allakülviga, v.a liblikõieliste allakülviga",winter rape with sowing other than leguminous sowing,3301060401,winter_rapeseed_rape
+ee-0026,ee,Estonian,ee_2021.csv,,"N siduv heint. ja muu põllumaj. kult. segu (N siduvaid heint. üle 50%, muid kultuure alla 50%)",Mix of nitrogen-binding grasses and other crops (over 50% nitrogen-binding grasses less than 50% other crops).,3301090300,legumes_harvested_green
+ee-0027,ee,Estonian,ee_2021.csv,,"kartul v.a ""Ando""","Potato (excl. ""Ando"")",3301030000,potatoes
+ee-0028,ee,Estonian,ee_2021.csv,,kuumaasikad avamaal või madala katte all,strawberries in the open or under low cover,3301130000,strawberries
+ee-0029,ee,Estonian,ee_2021.csv,,muu tehniline kultuur,other technical culture,3301990000,other_arable_land_crops
+ee-0030,ee,Estonian,ee_2021.csv,,harilik ussikeel (100% ussikeelt),Viper's bugloss (100%),3301089900,other_flowers_ornamental_plants
+ee-0031,ee,Estonian,ee_2021.csv,,valge sõstar,White currant,3303020600,currants
+ee-0032,ee,Estonian,ee_2021.csv,,"harilik lutsern (vähemalt 80% lutserni, kun 20% heintaimi)",Lucerne (at least 80% alfalfa 20% grasses),3301090301,alfalfa_lucerne
+ee-0033,ee,Estonian,ee_2021.csv,,kollane mesikas (100% mesikat),yellow melilot (100% melilot),3301090304,melilot
+ee-0034,ee,Estonian,ee_2021.csv,,"valge ristik (vähemalt 80% ristikut, kuni 20% heintaimi)",white clover (at least 80% clover up to 20% grasses),3301090303,clover
+ee-0035,ee,Estonian,ee_2021.csv,,suhkrumais,sweet corn,3301010600,grain_maize_corn_popcorn
+ee-0036,ee,Estonian,ee_2021.csv,,päevalill,Sunflower,3301060500,sunflower
+ee-0037,ee,Estonian,ee_2021.csv,,"kaer allakülviga, v.a liblikõieliste allakülviga",Oats undersown (excl. legumes),3301010500,oats
+ee-0038,ee,Estonian,ee_2021.csv,,suvirüps liblikõieliste allakülviga,Summer rape undersown with legumes,3301060403,summer_rapeseed_rape
+ee-0039,ee,Estonian,ee_2021.csv,,punane sõstar,redcurrant,3303021100,redcurrant
+ee-0040,ee,Estonian,ee_2021.csv,,"valge mesikas (mesikat 50-80%, teisi heintaimi 20-50%)",white melilot (honeysuckle 50-80% other grasses 20-50%),3301090304,melilot
+ee-0041,ee,Estonian,ee_2021.csv,,"võilill, harilik",Dandelion common,3301081400,dandelions
+ee-0042,ee,Estonian,ee_2021.csv,,"põldhernes, v.a ""Mehis"" tugikultuuriga (vähemalt 70% põldhernest)",Field pea (at least 70%) with support crop,3301020600,peas
+ee-0043,ee,Estonian,ee_2021.csv,,segavili/segatis,Cereal mixture,3301010000,cereal
+ee-0044,ee,Estonian,ee_2021.csv,,aedtill,Dill,3301061203,anethum_dill
+ee-0045,ee,Estonian,ee_2021.csv,,aedhernes,Green peas,3301020600,peas
+ee-0046,ee,Estonian,ee_2021.csv,,taliraps allakülvita,Winter oilseed rape,3301060401,winter_rapeseed_rape
+ee-0047,ee,Estonian,ee_2021.csv,,harilik nõiahammas (100% nõiahammast),Birdsfoot trefoil (100%),3301090300,legumes_harvested_green
+ee-0048,ee,Estonian,ee_2021.csv,,suvioder allakülvita,Summer barley,3301010402,spring_barley
+ee-0049,ee,Estonian,ee_2021.csv,,ravim- ja maitsetaimed väikestel pindadel,Medicinal and culinary plants grown in small area,3301061200,aromatic_medicinal_culinary_plants_spices_herbs
+ee-0050,ee,Estonian,ee_2021.csv,,"põlduba, v.a ""Jõgeva""","Broad bean (excl. """"Jgeva"""")",3301020100,beans
+ee-0051,ee,Estonian,ee_2021.csv,,"lavendel, tähk-",lavender star,3301061219,lavender_lavandula
+ee-0052,ee,Estonian,ee_2021.csv,,ploomipuu,European plum,3303011300,plums
+ee-0053,ee,Estonian,ee_2021.csv,,rabarber,rhubarb,3301230000,rhubarb
+ee-0054,ee,Estonian,ee_2021.csv,,valkjas mesiohakas (100% mesiohakat),Glandular globe thistle,3301061299,other_aromatic_medicinal_culinary_plants_spices_herbs
+ee-0055,ee,Estonian,ee_2021.csv,,"tatar allakülviga, v.a liblikõieliste allakülviga",Buckwheat undersown (excl. legumes),3301150200,buckwheat
+ee-0056,ee,Estonian,ee_2021.csv,,"kanep, Uso - 31",cannabis Uso - 31,3301061000,hemp_cannabis
+ee-0057,ee,Estonian,ee_2021.csv,,"sigur, harilik",chicory,3301310200,chicory_chicories
+ee-0058,ee,Estonian,ee_2021.csv,,"vaak, aed-",Elecampane,3301089900,other_flowers_ornamental_plants
+ee-0059,ee,Estonian,ee_2021.csv,,rohttaimed,grasses,3302000000,pasture_meadow_grassland_grass
+ee-0060,ee,Estonian,ee_2021.csv,,muu ravim- ja maitsetaim,Other medicinal and culinary plant,3301061298,unspecified_aromatic_medicinal_culinary_plants_spices_herbs
+ee-0061,ee,Estonian,ee_2021.csv,,jõhvikas,Cranberry,3303020500,cranberry
+ee-0062,ee,Estonian,ee_2021.csv,,keerispea allakülvita,Phacelia tanacetifolia,3301061400,phacelia
+ee-0063,ee,Estonian,ee_2021.csv,,"tondipea, moldaavia",Moldavian dragonhead,3301061223,moldavian_dragonhead
+ee-0064,ee,Estonian,ee_2021.csv,,"teeleht, suur",tea leaf large,3301310000,salads_lettuce_leaf_vegetables
+ee-0065,ee,Estonian,ee_2021.csv,,redis,radish,3301290600,radish
+ee-0066,ee,Estonian,ee_2021.csv,,punapeet (söögipeet),beetroot (beetroot),3301290200,beetroot_beets
+ee-0067,ee,Estonian,ee_2021.csv,,humal,hops,3301060200,hops
+ee-0068,ee,Estonian,ee_2021.csv,,haraline ploomipuu (alõtša),Plum tree,3303011300,plums
+ee-0069,ee,Estonian,ee_2021.csv,,"kanep, Henola",Cannabis Heinola,3301061000,hemp_cannabis
+ee-0070,ee,Estonian,ee_2021.csv,,"valge ristik ""Jõgeva 4"" (100% ristikut)",white clover (100% clover),3301090303,clover
+ee-0071,ee,Estonian,ee_2021.csv,,talioder allakülvita,Winter barley,3301010401,winter_barley
+ee-0072,ee,Estonian,ee_2021.csv,,muu teravili allakülvita,Other cereals,3301011500,unspecified_cereals
+ee-0073,ee,Estonian,ee_2021.csv,,paju,willow,3306080000,willows_osiers
+ee-0074,ee,Estonian,ee_2021.csv,,tatar liblikõieliste allakülviga,Buckwheat undersown with legumes,3301150200,buckwheat
+ee-0075,ee,Estonian,ee_2021.csv,,"teraviljade segu allakülviga, v.a liblikõieliste allakülviga",Cereal mixture undersown (excl. legumes),3301010000,cereal
+ee-0076,ee,Estonian,ee_2021.csv,,talitritikale allakülvita,Winter triticale,3301010801,winter_triticale
+ee-0077,ee,Estonian,ee_2021.csv,,speltanisu allakülvita,Spelt,3301011000,spelt
+ee-0078,ee,Estonian,ee_2021.csv,,melon,melon,3301140300,melon
+ee-0079,ee,Estonian,ee_2021.csv,,"kapsasrohi, must",Black mustard,3301210100,mustard
+ee-0080,ee,Estonian,ee_2021.csv,,"kuningakepp, kaheaastane",Common evening-primrose,3301083500,primrose
+ee-0081,ee,Estonian,ee_2021.csv,,muu teravili liblikõieliste allakülviga,Other cereals with legumes,3301011500,unspecified_cereals
+ee-0082,ee,Estonian,ee_2021.csv,,"aniis, harilik",aniseed common,3301061205,anise_aniseed
+ee-0083,ee,Estonian,ee_2021.csv,,suvirüps allakülvita,Summer rape,3301060403,summer_rapeseed_rape
+ee-0084,ee,Estonian,ee_2021.csv,,vaarikas,raspberry,3303021000,raspberry_raspberries
+ee-0085,ee,Estonian,ee_2021.csv,,lehtkapsas,kale,3301210208,kale
+ee-0086,ee,Estonian,ee_2021.csv,,söödapeet,fodder beet,3301290400,mangelwurzel_fodder_beet
+ee-0087,ee,Estonian,ee_2021.csv,,talitritikale liblikõieliste allakülviga,Winter triticale undersown with legumes,3301010801,winter_triticale
+ee-0088,ee,Estonian,ee_2021.csv,,segavili/segatis N siduvate kaunviljadega (N siduvaid kaunvilju segus üle 50%),Cereal mixture with nitrogen-binding pulses (pulses over 50%),3301020000,legumes_dried_pulses_protein_crops
+ee-0089,ee,Estonian,ee_2021.csv,,"muu teravili allakülviga, v.a liblikõieliste allakülviga",other cereals sown with the exception of legumes,3301011500,unspecified_cereals
+ee-0090,ee,Estonian,ee_2021.csv,,"kassinaeris, mets-",Malva sylvestris,3301082800,malva
+ee-0091,ee,Estonian,ee_2021.csv,,harilik sarapuu,common hazel,3303030200,hazelnuts_hazel
+ee-0092,ee,Estonian,ee_2021.csv,,"liivsinep, võõr-",mustard foreign,3301210100,mustard
+ee-0093,ee,Estonian,ee_2021.csv,,"valge sinep allakülviga, v.a liblikõieliste allakülviga",white mustard with the exception of leguminous crops,3301210100,mustard
+ee-0094,ee,Estonian,ee_2021.csv,,talinisu liblikõieliste allakülviga,Winter wheat undersown with legumes,3301010101,winter_common_soft_wheat
+ee-0095,ee,Estonian,ee_2021.csv,,õlilina,Linseed (oil flax),3301060702,flax_linseed_oil
+ee-0096,ee,Estonian,ee_2021.csv,,astelpaju,Sea-buckthorn,3303020800,hippophae_sea_buckthorns_seaberry
+ee-0097,ee,Estonian,ee_2021.csv,,spargel,asparagus,3301200000,asparagus
+ee-0098,ee,Estonian,ee_2021.csv,,orashein,Elymus grass,3301090200,poaceae_grasses
+ee-0099,ee,Estonian,ee_2021.csv,,söödakapsas,fodder cabbage,3301210200,brassica_oleracea_cabbage
+es-0000,es,Spanish,es_2023.csv,265,MELISA O TORONJIL,Lemon balm,3301061220,lemon_balm_melissa
+es-0001,es,Spanish,es_2023.csv,332,MOSTAZA,MUSTARD,3301210100,mustard
+es-0002,es,Spanish,es_2023.csv,25,ABANDONO 20 años,ABANDONMENT 20 years,3308000000,unmaintained
+es-0003,es,Spanish,es_2023.csv,247,CULTIVOS MIXTOS DE ESPECIES PRATENSES,Mixed Crops of the Pratense (clover) species,3301090303,clover
+es-0004,es,Spanish,es_2023.csv,13,TRITICALE,TRITICALE,3301010800,triticale
+es-0005,es,Spanish,es_2023.csv,469,LUFFA,LUFFA,3301140400,pumpkin_squash_gourd
+es-0006,es,Spanish,es_2023.csv,477,SALSIFÍ,SALSIFY,3301084000,salsify
+es-0007,es,Spanish,es_2023.csv,262,AZAFRÁN,SAFFRON,3301061232,saffron_crocus_sativus
+es-0008,es,Spanish,es_2023.csv,323,TRAVALERA,Common Knotgrass,3301061299,other_aromatic_medicinal_culinary_plants_spices_herbs
+es-0009,es,Spanish,es_2023.csv,89,CHUFA,CHUFA,3303030000,nuts
+es-0010,es,Spanish,es_2023.csv,293,ROBLE,OAK,3306060000,oak
+es-0011,es,Spanish,es_2023.csv,471,CALABAZA AMARGA,BITTER GOURD,3301140400,pumpkin_squash_gourd
+es-0012,es,Spanish,es_2023.csv,83,TABACO,TOBACCO,3301060100,tobacco
+es-0013,es,Spanish,es_2023.csv,372,CEDRO,CEDAR,3306990000,other_tree_wood_forest
+es-0014,es,Spanish,es_2023.csv,199,PINOS,PINE TREES,3306990000,other_tree_wood_forest
+es-0015,es,Spanish,es_2023.csv,283,ALCAPARRA,Caper,3301061299,other_aromatic_medicinal_culinary_plants_spices_herbs
+es-0016,es,Spanish,es_2023.csv,63,PASTOS DE MENOS DE 5 AÑOS,PASTURES LESS THAN 5 YEARS OLD,3302000000,pasture_meadow_grassland_grass
+es-0017,es,Spanish,es_2023.csv,111,CIRUELO,PLUM TREE,3303011300,plums
+es-0018,es,Spanish,es_2023.csv,148,BELLOTA,ACORN,3306060000,oak
+es-0019,es,Spanish,es_2023.csv,306,MEZCLA AVENA-CEBADA,OATS-BARLEY MIXTURE,3301010500,oats
+es-0020,es,Spanish,es_2023.csv,921,MANGOSTÁN,MANGOSTEEN,3303010000,orchards_fruits
+es-0021,es,Spanish,es_2023.csv,70,AGROSTIS,Bent grass,3301090200,poaceae_grasses
+es-0022,es,Spanish,es_2023.csv,928,PHYSALIS,PHYSALIS,3303020000,berries_berry_species
+es-0023,es,Spanish,es_2023.csv,419,BERRO HORTELANO,GARDEN CRESS,3301210300,cress
+es-0024,es,Spanish,es_2023.csv,420,RUIBARBO,RHUBARB,3301230000,rhubarb
+es-0025,es,Spanish,es_2023.csv,160,COLIFLOR,CAULIFLOWER,3301210204,cauliflower
+es-0026,es,Spanish,es_2023.csv,216,ARÁNDANO,BLUEBERRY,3303020400,blueberry
+es-0027,es,Spanish,es_2023.csv,324,VARA DE ORO,GOLDEN ROD,3301082200,goldenrod
+es-0028,es,Spanish,es_2023.csv,328,PASTO DEL SUDÁN,Sorghum x drummondii,3301010900,millet_sorghum
+es-0029,es,Spanish,es_2023.csv,6,CENTENO,RYE,3301010300,rye
+es-0030,es,Spanish,es_2023.csv,936,TAGASASTE,Tree Lucerne,3303110000,legumes_from_trees
+es-0031,es,Spanish,es_2023.csv,414,CARDO DE FULLER,Wild teasel (honey plant/ornamental),3301089900,other_flowers_ornamental_plants
+es-0032,es,Spanish,es_2023.csv,120,VIÑA - OLIVAR,VINEYARD - OLIVE GROVE,3303060000,vineyards_wine_vine_rebland_grapes
+es-0033,es,Spanish,es_2023.csv,913,MANO DE BUDA,BUDDHA HAND,3303040000,citrus_plantations
+es-0034,es,Spanish,es_2023.csv,349,OLIVAR - FRUTAL,OLIVE - FRUIT,3303050000,olive_plantations
+es-0035,es,Spanish,es_2023.csv,189,ESCAROLA,ENDIVE,3301310300,endive
+es-0036,es,Spanish,es_2023.csv,937,CUERNECILLO,Birds foot trefoil,3301089900,other_flowers_ornamental_plants
+es-0037,es,Spanish,es_2023.csv,388,YUCA,YUCCA?,3301089900,other_flowers_ornamental_plants
+es-0038,es,Spanish,es_2023.csv,165,PEPINO,CUCUMBER,3301140100,cucumber_pickle
+es-0039,es,Spanish,es_2023.csv,217,GRANADO,POMEGRANATE,3303011400,pomegranate
+es-0040,es,Spanish,es_2023.csv,19,TEFF,Teff,3301010904,teff
+es-0041,es,Spanish,es_2023.csv,230,ROBINIA,ROBINIA,3306990000,other_tree_wood_forest
+es-0042,es,Spanish,es_2023.csv,209,MANDARINO,MANDARIN,3303040000,citrus_plantations
+es-0043,es,Spanish,es_2023.csv,381,QUEJIGO,Portuguese oak,3306060000,oak
+es-0044,es,Spanish,es_2023.csv,164,ALCACHOFA,ARTICHOKE,3301270000,artichoke
+es-0045,es,Spanish,es_2023.csv,335,CABECERA DE CULTIVO PERMANENTE,PERMANENT CROP HEADLAND,3399000000,not_known_and_other
+es-0046,es,Spanish,es_2023.csv,321,RÁBANO NEGRO,BLACK RADISH,3301290600,radish
+es-0047,es,Spanish,es_2023.csv,384,SERBAL,Sorbus,3306990000,other_tree_wood_forest
+es-0048,es,Spanish,es_2023.csv,375,CIPRÉS,CYPRESS,3306990000,other_tree_wood_forest
+es-0049,es,Spanish,es_2023.csv,482,ALTRAMUZ AZUL,Blue Lupin,3301020700,sweet_lupins
+es-0050,es,Spanish,es_2023.csv,491,ESPIGUILLA DE BURRO,Soft brome,3301090200,poaceae_grasses
+es-0051,es,Spanish,es_2023.csv,330,ELEMENTO DEL PAISAJE,LANDSCAPE ELEMENT,3399000000,not_known_and_other
+es-0052,es,Spanish,es_2023.csv,460,CAUPÍ,Black-eyed pea,3301020100,beans
+es-0053,es,Spanish,es_2023.csv,487,CALIFORNIA BLUEBELL,CALIFORNIA BLUEBELL (phacelia),3301061400,phacelia
+es-0054,es,Spanish,es_2023.csv,352,NARANJO-AGUACATE,ORANGE-AVOCADO,3303040000,citrus_plantations
+es-0055,es,Spanish,es_2023.csv,270,ESTRAGÓN,TARRAGON,3301061236,tarragon
+es-0056,es,Spanish,es_2023.csv,931,ESQUEJES,CUTTINGS,3303070000,nurseries_nursery
+es-0057,es,Spanish,es_2023.csv,338,MEZCLA RAYGRASS-VEZA,Ryegrass Vetch mixture,3301090205,lolium_ryegrass
+es-0058,es,Spanish,es_2023.csv,310,DIENTE DE LEÓN,DANDELION,3301081400,dandelions
+es-0059,es,Spanish,es_2023.csv,336,MEZCLA ALGARROBA-AVENA,CAROB-OAT MIXTURE,3303110100,carob
+es-0060,es,Spanish,es_2023.csv,246,MEZCLA CEBADA-ZULLA,Barley sweet vetch mixture,3301010400,barley
+es-0061,es,Spanish,es_2023.csv,436,ACEROLO,Mediterranean Medlar (crataegus azarolus),3303080300,crataegus_hawthorn
+es-0062,es,Spanish,es_2023.csv,427,RÁBANO PICANTE,HORSERADISH,3301210400,horseradish
+es-0063,es,Spanish,es_2023.csv,175,BERZA,Collard,3301210206,collard_greens
+es-0064,es,Spanish,es_2023.csv,398,RAMIO,Ramie,3301061100,fibre_crops
+es-0065,es,Spanish,es_2023.csv,2,ESPELTA,SPELT,3301011000,spelt
+es-0066,es,Spanish,es_2023.csv,922,RAMBUTÁN,RAMBUTAN,3303010000,orchards_fruits
+es-0067,es,Spanish,es_2023.csv,23,BARBECHO MEDIOAMBIENTAL,ENVIRONMENTAL FALLOW,3301110000,fallow_land_not_crop
+es-0068,es,Spanish,es_2023.csv,41,HABA,Broad Bean,3301020100,beans
+es-0069,es,Spanish,es_2023.csv,417,CANÓNIGO,Lambs lettuce,3301310500,lambs_lettuce_rapunzel
+es-0070,es,Spanish,es_2023.csv,347,MORERA,MULBERRY,3303020000,berries_berry_species
+es-0071,es,Spanish,es_2023.csv,291,CAFÉ,COFFEE,3301061299,other_aromatic_medicinal_culinary_plants_spices_herbs
+es-0072,es,Spanish,es_2023.csv,8,AVENA,OAT,3301010500,oats
+es-0073,es,Spanish,es_2023.csv,219,FRESA,STRAWBERRY,3301130000,strawberries
+es-0074,es,Spanish,es_2023.csv,455,MEZCLA AVENA-CENTENO,OAT-RYE MIXTURE,3301010500,oats
+es-0075,es,Spanish,es_2023.csv,432,LIMÓN MANDARINA,Rangpur lime,3303040000,citrus_plantations
+es-0076,es,Spanish,es_2023.csv,74,POA,Poa grass,3301090200,poaceae_grasses
+es-0077,es,Spanish,es_2023.csv,311,ENULA,Elecampane,3301061299,other_aromatic_medicinal_culinary_plants_spices_herbs
+es-0078,es,Spanish,es_2023.csv,422,KIWANO,KIWANO,3301140000,cucurbits
+es-0079,es,Spanish,es_2023.csv,206,NARANJO,ORANGE TREE,3303040000,citrus_plantations
+es-0080,es,Spanish,es_2023.csv,289,SANTOLINA,SANTOLINA,3301089900,other_flowers_ornamental_plants
+es-0081,es,Spanish,es_2023.csv,145,RESTO DE PINOS (NO PIÑONEROS),Other Pine trees excluding Pinenuts,3306990000,other_tree_wood_forest
+es-0082,es,Spanish,es_2023.csv,194,CHAMPIÑÓN,MUSHROOM,3304990000,other_mushrooms_energy_crops_genetically_modified_crops
+es-0083,es,Spanish,es_2023.csv,926,BATATA,SWEET POTATO,3301040000,sweet_potatoes
+es-0084,es,Spanish,es_2023.csv,371,CARPE,HORNBEAM,3306990000,other_tree_wood_forest
+es-0085,es,Spanish,es_2023.csv,340,MEZCLA CEBADA-YEROS,BARLEY-Vetches MIXTURE,3301010400,barley
+es-0086,es,Spanish,es_2023.csv,327,REMOLACHA DE MESA,Beetroot,3301290200,beetroot_beets
+es-0087,es,Spanish,es_2023.csv,342,OTRAS MEZCLAS CON PREDOMINANCIA CFN,Nitrogen-fixing crops (CFN),3301090300,legumes_harvested_green
+es-0088,es,Spanish,es_2023.csv,138,ADORMIDERA,POPPY,3301060600,poppy
+es-0089,es,Spanish,es_2023.csv,484,GRELOS,Rapini,3301210299,other_brassica_oleracea_cabbage
+es-0090,es,Spanish,es_2023.csv,434,LIMÓN DULCE DEL MEDITERRÁNEO,Sweet Lime (Citrus limetta),3303040000,citrus_plantations
+es-0091,es,Spanish,es_2023.csv,380,PICEA,SPRUCE,3306990000,other_tree_wood_forest
+es-0092,es,Spanish,es_2023.csv,171,CHIRIVÍA,PARSNIP,3301290500,parsnips
+es-0093,es,Spanish,es_2023.csv,69,RAYGRASS PERENNE,PERENNIAL RYEGRASS,3301090205,lolium_ryegrass
+es-0094,es,Spanish,es_2023.csv,750,SUPERFICIES VINCULADAS A LA DIRECTIVA 92/43/CEE,SURFACES LINKED TO DIRECTIVE 92/43/EEC,3399000000,not_known_and_other
+es-0095,es,Spanish,es_2023.csv,269,PERIFOLLO,CHERVIL,3301061214,chervil
+es-0096,es,Spanish,es_2023.csv,458,MARALFALFA,MARALFALFA,3301090200,poaceae_grasses
+es-0097,es,Spanish,es_2023.csv,346,PAPAYA,PAPAYA,3303010000,orchards_fruits
+es-0098,es,Spanish,es_2023.csv,461,MELILOTO AMARILLO,YELLOW SWEET CLOVER,3301090303,clover
+fr-0000,fr,French,fr_2018.csv,GES,Gesse,Chickling vetch,3301090305,vetches
+fr-0001,fr,French,fr_2018.csv,PIS,Pistache,Pistachio,3303030400,pistachio
+fr-0002,fr,French,fr_2018.csv,LO7,Lotier implanté pour la récolte 2017,Trefoil planted for the 2017 harvest,3301090300,legumes_harvested_green
+fr-0003,fr,French,fr_2018.csv,J6P,Jachère de 6 ans ou plus,Fallow 6 years or more,3308000000,unmaintained
+fr-0004,fr,French,fr_2018.csv,LUZ,Autre luzerne,Other alfalfa,3301090301,alfalfa_lucerne
+fr-0005,fr,French,fr_2018.csv,MLO,Melon,Melon,3301140300,melon
+fr-0006,fr,French,fr_2018.csv,SGH,Seigle d’hiver,Winter rye,3301010301,winter_rye
+fr-0007,fr,French,fr_2018.csv,CSS,Culture sous serre hors sol,Off-ground cultivation in greenhouse,3305000000,greenhouse_foil_film
+fr-0008,fr,French,fr_2018.csv,RDI,Radis,Radish,3301290600,radish
+fr-0009,fr,French,fr_2018.csv,OAG,Autre oléagineux d’un autre genre,Other oilseeds of a different type,3301060800,oilseed_crops
+fr-0010,fr,French,fr_2018.csv,POR,Poireau,Leek,3301220300,leek
+fr-0011,fr,French,fr_2018.csv,FLO,Fléole de 5 ans ou moins,Timothy 5 years or less,3301090209,timothy
+fr-0012,fr,French,fr_2018.csv,ANI,Anis,Anise,3301061205,anise_aniseed
+fr-0013,fr,French,fr_2018.csv,LO8,Lotier implanté pour la récolte 2018,Trefoil planted for the 2018 harvest,3301090300,legumes_harvested_green
+fr-0014,fr,French,fr_2018.csv,TCR,Taillis à courte rotation,Short rotation coppice,3306000000,tree_wood_forest
+fr-0015,fr,French,fr_2018.csv,PTR,Autre prairie temporaire de 5 ans ou moins,Other temporary grassland 5 years or less,3301090100,temporary_grass
+fr-0016,fr,French,fr_2018.csv,LFH,Autre lupin fourrager d’hiver,Other winter forage lupine,3301020700,sweet_lupins
+fr-0017,fr,French,fr_2018.csv,OLI,Oliveraie,Olive grove,3303050000,olive_plantations
+fr-0018,fr,French,fr_2018.csv,NVT,Navet,Turnip,3301290800,turnips
+fr-0019,fr,French,fr_2018.csv,LFP,Autre lupin fourrager de printemps,Other spring forage lupine,3301020700,sweet_lupins
+fr-0020,fr,French,fr_2018.csv,MLG,Mélange de légumineuses prépondérantes au semis et de graminées fourragères de 5 ans ou moins,Mixture of legumes predominantly at seed and forage grasses 5 years or less,3301020000,legumes_dried_pulses_protein_crops
+fr-0021,fr,French,fr_2018.csv,CRA,Cresson alénois de 5 ans ou moins,Garden cress 5 years old or less,3301210300,cress
+fr-0022,fr,French,fr_2018.csv,J5M,Jachère de 5 ans ou moins,Fallow land 5 years or less,3301110000,fallow_land_not_crop
+fr-0023,fr,French,fr_2018.csv,FF7,Féverole fourragère implantée pour la récolte 2017,Feed faba bean planted for the 2017 harvest,3301020100,beans
+fr-0024,fr,French,fr_2018.csv,CHV,Chanvre,Hemp,3301061000,hemp_cannabis
+fr-0025,fr,French,fr_2018.csv,FF6,Féverole fourragère implantée pour la récolte 2016,Fodder faba bean implanted for the 2016 harvest,3301020100,beans
+fr-0026,fr,French,fr_2018.csv,VAL,Valériane,Valerian,3301061238,valerian
+fr-0027,fr,French,fr_2018.csv,PRU,Prune d’Ente pour transformation,Plum for processing,3303011300,plums
+fr-0028,fr,French,fr_2018.csv,PMV,Primevère,Primrose,3301083500,primrose
+fr-0029,fr,French,fr_2018.csv,FLA,Autre légume ou fruit annuel,Other vegetables or annual fruits,3301070000,fresh_vegetables
+fr-0030,fr,French,fr_2018.csv,AIL,Aïl,Garlic,3301220200,garlic
+fr-0031,fr,French,fr_2018.csv,CHH,Autre céréale d’hiver de genre Hordeum,Other winter cereal of the genus Hordeum,3301010401,winter_barley
+fr-0032,fr,French,fr_2018.csv,CAV,Carvi,Caraway,3301061211,caraway
+fr-0033,fr,French,fr_2018.csv,VRC,Vigne : raisins de cuve,Vine: wine grapes,3303060000,vineyards_wine_vine_rebland_grapes
+fr-0034,fr,French,fr_2018.csv,DTY,Dactyle de 5 ans ou moins,Dactylis Orchard grass 5 years or less,3301090203,cocksfoot_catgrass
+fr-0035,fr,French,fr_2018.csv,MPC,Mélange de protéagineux (pois et/ou lupin et/ou féverole) prépondérants semés avant le 31/05 et de céréales,Mixture of predominantly protein crops (peas and / or lupine and / or faba bean) sown before 31 May and cereals,3301029900,other_dry_pulses
+fr-0036,fr,French,fr_2018.csv,CHF,Chou fourrager,Forage cabbage,3301210200,brassica_oleracea_cabbage
+fr-0037,fr,French,fr_2018.csv,MED,Mélilot déshydraté,Dehydrated melilot,3301090304,melilot
+fr-0038,fr,French,fr_2018.csv,FEV,Fève,Faba bean,3301020100,beans
+fr-0039,fr,French,fr_2018.csv,MRJ,Marjolaine / Origan,Marjoram / Oregano,3301061226,oregano
+fr-0040,fr,French,fr_2018.csv,CGH,Autre céréale de genre Phalaris,Other cereal of the genus Phalaris,3301011400,canary_seed_canaryseed
+fr-0041,fr,French,fr_2018.csv,MLT,Millet,Millet,3301010900,millet_sorghum
+fr-0042,fr,French,fr_2018.csv,CHT,Autre céréale d’hiver de genre Triticum,Other winter cereal of the genus Triticum,3301010801,winter_triticale
+fr-0043,fr,French,fr_2018.csv,MIE,Maïs ensilage,Silage Maize,3301090400,green_silo_maize
+fr-0044,fr,French,fr_2018.csv,OPN,Autre oléagineux de printemps d’espèce Brassica napus,Other Brassica napus spring oilseeds,3301011502,spring_unspecified_cereals
+fr-0045,fr,French,fr_2018.csv,CGO,Autre céréale de genre Sorghum,Other cereal of the genus Sorghum,3301010900,millet_sorghum
+fr-0046,fr,French,fr_2018.csv,JO6,Jarosse implantée pour la récolte 2016,vetch/red pea planted for the 2016 harvest,3301090300,legumes_harvested_green
+fr-0047,fr,French,fr_2018.csv,ME7,Mélilot implanté pour la récolte 2017,Melilot planted for the 2017 harvest,3301090304,melilot
+fr-0048,fr,French,fr_2018.csv,PSN,Psyllium noir de Provence,Provence black psyllium,3301061299,other_aromatic_medicinal_culinary_plants_spices_herbs
+fr-0049,fr,French,fr_2018.csv,PAN,Panais,Parsnip,3301290500,parsnips
+fr-0050,fr,French,fr_2018.csv,PSY,Plantain psyllium,Psyllium plantain,3301061299,other_aromatic_medicinal_culinary_plants_spices_herbs
+fr-0051,fr,French,fr_2018.csv,CHU,Chou,Cabbage,3301210200,brassica_oleracea_cabbage
+fr-0052,fr,French,fr_2018.csv,RUT,Rutabaga,Rutabaga,3301210500,swede_rutabaga
+fr-0053,fr,French,fr_2018.csv,CZH,Colza d’hiver,Winter rapeseed,3301060401,winter_rapeseed_rape
+fr-0054,fr,French,fr_2018.csv,MLP,Millepertuis,St. John's Wort,3301061234,st_johns_wort
+fr-0055,fr,French,fr_2018.csv,BDH,Blé dur d’hiver,Hard winter wheat,3301010201,winter_durum_hard_wheat
+fr-0056,fr,French,fr_2018.csv,DOL,Dolique,cowpea,3301029900,other_dry_pulses
+fr-0057,fr,French,fr_2018.csv,AVH,Avoine d’hiver,Winter oats,3301010501,winter_oats
+fr-0058,fr,French,fr_2018.csv,CGP,Autre céréale de genre Panicum,Other cereal of the genus Panicum (millet),3301010900,millet_sorghum
+fr-0059,fr,French,fr_2018.csv,BTA,Bande tampon,Buffer strip,3399000000,not_known_and_other
+fr-0060,fr,French,fr_2018.csv,MID,Maïs doux,Sweet corn,3301010600,grain_maize_corn_popcorn
+fr-0061,fr,French,fr_2018.csv,SRS,Sarrasin,Buckwheat,3301150200,buckwheat
+fr-0062,fr,French,fr_2018.csv,PH8,Pois fourrager d’hiver implanté pour la récolte 2018,Winter fodder pea planted for the 2018 harvest,3301020600,peas
+fr-0063,fr,French,fr_2018.csv,PFR,Petit fruit rouge,Berry,3303020000,berries_berry_species
+fr-0064,fr,French,fr_2018.csv,AVO,Avocat,Avocado,3303100000,avocado
+fr-0065,fr,French,fr_2018.csv,MC7,Mélange de légumineuses fourragères prépondérantes implantées pour la récolte 2017 et de céréales et/ou d’oléagineux,Mixture of predominantly forage legumes planted for the 2017 harvest and cereals and/or oilseeds,3301090300,legumes_harvested_green
+fr-0066,fr,French,fr_2018.csv,ME8,Mélilot implanté pour la récolte 2018,Melilot planted for the 2018 harvest,3301090304,melilot
+fr-0067,fr,French,fr_2018.csv,TRU,Truffière (chênaie de plants mycorhizés),Truffle patch (oak grove of mycorrhizal trees),3304040000,truffle
+fr-0068,fr,French,fr_2018.csv,JO7,Jarosse implantée pour la récolte 2017,vetch/red pea  planted for the 2017 harvest,3301090300,legumes_harvested_green
+fr-0069,fr,French,fr_2018.csv,SPH,Surface pastorale - herbe prédominante et ressources fourragères ligneuses présentes,Pastoral area - predominantly grass and woody forage resources present,3302000000,pasture_meadow_grassland_grass
+fr-0070,fr,French,fr_2018.csv,LH6,Lupin fourrager d’hiver implanté pour la récolte 2016,Winter forage lupine planted for the 2016 harvest,3301020700,sweet_lupins
+fr-0071,fr,French,fr_2018.csv,PTC,Pomme de terre de consommation,Potato for consumption,3301030000,potatoes
+fr-0072,fr,French,fr_2018.csv,CIB,Ciboulette,Chive,3301220100,chives
+fr-0073,fr,French,fr_2018.csv,CSE,Chanvre sans étiquette conforme,Hemp without conforming label,3301061000,hemp_cannabis
+fr-0074,fr,French,fr_2018.csv,FVL,Féverole semée avant le 31/05,Faba bean sown before 31 May,3301020100,beans
+fr-0075,fr,French,fr_2018.csv,MI7,Minette implanté pour la récolte 2017,Hop clover Medicago planted for the 2017 harvest,3301090303,clover
+fr-0076,fr,French,fr_2018.csv,FLP,Autre légume ou fruit pérenne,Other perennial vegetable or fruit,3303120000,unspecified_permanent_crops
+fr-0077,fr,French,fr_2018.csv,NVE,Navette d’été,Summer rape,3301060403,summer_rapeseed_rape
+fr-0078,fr,French,fr_2018.csv,RGA,Ray-grass de 5 ans ou moins,Ryegrass 5 years or less,3301090205,lolium_ryegrass
+fr-0079,fr,French,fr_2018.csv,ORT,Ortie,Nettle,3301061225,nettles
+fr-0080,fr,French,fr_2018.csv,LOT,Lotier,Trefoil,3301090300,legumes_harvested_green
+fr-0081,fr,French,fr_2018.csv,FNU,Fenugrec,Fenugreek,3301020400,fenugreek
+fr-0082,fr,French,fr_2018.csv,XFE,X-Felium de 5 ans ou moins,X-Felium 5 years or younger type of forage,3301990000,other_arable_land_crops
+fr-0083,fr,French,fr_2018.csv,LUD,Luzerne déshydratée,Dehydrated alfalfa,3301090301,alfalfa_lucerne
+fr-0084,fr,French,fr_2018.csv,BFS,Bande admissible le long d’une forêt sans production,Eligible strip along a forest without production,3399000000,not_known_and_other
+fr-0085,fr,French,fr_2018.csv,MCR,Mélange de céréales,Mix of cereals,3301010000,cereal
+fr-0086,fr,French,fr_2018.csv,PTF,Pomme de terre féculière,Starch potato,3301030000,potatoes
+fr-0087,fr,French,fr_2018.csv,PP6,Pois fourrager de printemps implanté pour la récolte 2016,Spring fodder pea planted for the 2016 harvest,3301020600,peas
+fr-0088,fr,French,fr_2018.csv,SNE,Surface agricole temporairement non exploitée,Temporarily unused agricultural area,3301110000,fallow_land_not_crop
+fr-0089,fr,French,fr_2018.csv,BTN,Betterave non fourragère / Bette,Non-forage beet / Swiss chard,3301290700,sugar_beet
+fr-0090,fr,French,fr_2018.csv,OIG,Oignon / Échalote,Onion / Shallot,3301220400,onions
+fr-0091,fr,French,fr_2018.csv,TOT,Tomate pour transformation,Tomato for processing,3301280000,tomato
+fr-0092,fr,French,fr_2018.csv,GFP,Autre graminée fourragère pure de 5 ans ou moins,Other pure forage grass 5 years or less,3301090100,temporary_grass
+fr-0093,fr,French,fr_2018.csv,MAV,Mauve,Mallow,3301082800,malva
+fr-0094,fr,French,fr_2018.csv,LU8,Luzerne implantée pour la récolte 2018,Alfalfa planted for the 2018 harvest,3301090301,alfalfa_lucerne
+fr-0095,fr,French,fr_2018.csv,MCT,Miscanthus,Miscanthus,3301083000,miscanthus_silvergrass
+fr-0096,fr,French,fr_2018.csv,PVT,Pêche Pavie pour transformation,Pavia peaches for processing,3303011100,peach
+fr-0097,fr,French,fr_2018.csv,ROQ,Roquette,Rocket,3301310600,rocket_arugula
+fr-0098,fr,French,fr_2018.csv,FFO,Autre féverole fourragère,Other fodder bean,3301020100,beans
+fr-0099,fr,French,fr_2018.csv,BLT,Bleuet,Cornflower,3301081000,cornflowers
+nl-0000,nl,Dutch,nl_2020.csv,265,"Grasland, blijvend",Grassland permanent,3302000000,pasture_meadow_grassland_grass
+nl-0001,nl,Dutch,nl_2020.csv,998,"Gladiool, bloembollen en - knollen",Gladiolus flower bulbs and tubers,3301082100,gladiolus_gladioli
+nl-0002,nl,Dutch,nl_2020.csv,1052,"Iris, Rhizoomvormend",Iris Rhizomatous,3301082200,goldenrod
+nl-0003,nl,Dutch,nl_2020.csv,2769,"Sla; radicchio rosso, productie",Salad; radicchio rosso production,3301319900,other_salads_lettuce_leaf_vegetables
+nl-0004,nl,Dutch,nl_2020.csv,2721,"Chinese kool, productie",Chinese cabbage production,3301210205,chinese_cabbage
+nl-0005,nl,Dutch,nl_2020.csv,1071,"Laanbomen/parkbomen, opzetters, open grond,",Avenue trees/park trees erectors open ground,3306000000,tree_wood_forest
+nl-0006,nl,Dutch,nl_2020.csv,2783,"Waspeen, productie","Carrot, production",3301290300,carrots_daucus
+nl-0007,nl,Dutch,nl_2020.csv,2756,"Rabarber, zaden en opkweekmateriaal",Rhubarb seeds and propagation material,3301230000,rhubarb
+nl-0008,nl,Dutch,nl_2020.csv,2762,"Savooiekool, zaden en opkweekmateriaal",Savoy cabbage seeds and propagation material,3301210211,savoy_cabbage
+nl-0009,nl,Dutch,nl_2020.csv,1096,Appelen. Aangeplant voorafgaande aan lopende seizoen.,apples. Planted prior to current season.,3303010200,apples
+nl-0010,nl,Dutch,nl_2020.csv,2728,"Knolvenkel/venkel, zaden en opkweekmateriaal",Fennel/fennel seeds and propagation material,3301170000,fennel
+nl-0011,nl,Dutch,nl_2020.csv,1051,"Iris, Bolvormend",Iris Spherical,3301082200,goldenrod
+nl-0012,nl,Dutch,nl_2020.csv,2791,"Overige niet genoemde bladgewassen, productie",Other leaf crops not mentioned production,3301310000,salads_lettuce_leaf_vegetables
+nl-0013,nl,Dutch,nl_2020.csv,2772,"Sla; overig, zaden en opkweekmateriaal",Salad; other seeds and propagation material,3301310000,salads_lettuce_leaf_vegetables
+nl-0014,nl,Dutch,nl_2020.csv,242,"Bonen, bruine-",beans brown,3301020100,beans
+nl-0015,nl,Dutch,nl_2020.csv,1069,"Ericaceae (Zoals erica, calluna, rododendron, azalea), open grond,",Ericaceae (Like erica calluna rhododendron azalea) open ground,3301061216,ericaceae_heather
+nl-0016,nl,Dutch,nl_2020.csv,974,"Iris, droogbloemen",Iris dried flowers,3301082200,goldenrod
+nl-0017,nl,Dutch,nl_2020.csv,426,"Overige groenbemesters, vlinderbloemige-",Other green manures leguminous plants,3301090398,unspecified_legumes_harvested_green
+nl-0018,nl,Dutch,nl_2020.csv,1089,"Sierheesters en klimplanten, pot- en containerveld,",Ornamental shrubs and climbing plants pot and container field,3303080000,shrubberries_shrubs
+nl-0019,nl,Dutch,nl_2020.csv,1019,"Valeriaan, productie",Valerian production,3301061238,valerian
+nl-0020,nl,Dutch,nl_2020.csv,1068,"Buxus, open grond,",boxwood open ground,3303080000,shrubberries_shrubs
+nl-0021,nl,Dutch,nl_2020.csv,2709,"Andijvie, zaden en opkweekmateriaal",Endive seeds and propagation material,3301310300,endive
+nl-0022,nl,Dutch,nl_2020.csv,2755,"Rabarber, productie",Rhubarb production,3301230000,rhubarb
+nl-0023,nl,Dutch,nl_2020.csv,2802,"Prei, zomer, zaden en opkweekmateriaal",Leek summer seeds and propagation material,3301220300,leek
+nl-0024,nl,Dutch,nl_2020.csv,991,"Overige bloemen, overige bloemkwekerijgewassen",Other flowers other flower nursery crops,3301089800,unspecified_flowers_ornamental_plants
+nl-0025,nl,Dutch,nl_2020.csv,1003,"Narcis, bloembollen en -knollen",Daffodil flower bulbs and tubers,3301083300,narcissus_daffodil
+nl-0026,nl,Dutch,nl_2020.csv,2758,"Radijs, zaden en opkweekmateriaal",Radish seeds and propagation material,3301290600,radish
+nl-0027,nl,Dutch,nl_2020.csv,382,Spelt,Spelt,3301011000,spelt
+nl-0028,nl,Dutch,nl_2020.csv,2652,Overige granen,Other grains,3301011500,unspecified_cereals
+nl-0029,nl,Dutch,nl_2020.csv,2710,"Asperges, oppervlakte die productie oplevert",Asparagus area yielding production,3301200000,asparagus
+nl-0030,nl,Dutch,nl_2020.csv,804,Klaverzaad,clover seed,3301090303,clover
+nl-0031,nl,Dutch,nl_2020.csv,796,Kerstbomen,Christmas trees,3306990000,other_tree_wood_forest
+nl-0032,nl,Dutch,nl_2020.csv,2767,"Sla, ijsberg-, productie",Lettuce iceberg production,3301310400,iceberg
+nl-0033,nl,Dutch,nl_2020.csv,2723,"Courgette, productie",Zucchini production,3301140600,zucchini_courgette
+nl-0034,nl,Dutch,nl_2020.csv,1035,Naaldaar (Setaria),Needle (Setaria),3301090206,setaria
+nl-0035,nl,Dutch,nl_2020.csv,2798,"Bloemkool, zomer, zaden en opkweekmateriaal",Cauliflower summer seeds and growing material,3301210204,cauliflower
+nl-0036,nl,Dutch,nl_2020.csv,2300,Onbeteelde grond vanwege een teeltverbod/ontheffing,Uncultivated land due to a cultivation ban/exemption,3308000000,unmaintained
+nl-0037,nl,Dutch,nl_2020.csv,1084,"Laanbomen/parkbomen, onderstammen, pot- en containerveld,",Avenue trees/park trees rootstocks pot and container fields,3306000000,tree_wood_forest
+nl-0038,nl,Dutch,nl_2020.csv,3802,"Tijdelijk onbeteelde grond, anders dan voor publieke werken",Temporary uncultivated land other than for public works,3301110000,fallow_land_not_crop
+nl-0039,nl,Dutch,nl_2020.csv,511,Cichorei,Chicory,3301310200,chicory_chicories
+nl-0040,nl,Dutch,nl_2020.csv,2764,"Schorseneren, zaden en opkweekmateriaal",Salsify seeds and propagation material,3301084000,salsify
+nl-0041,nl,Dutch,nl_2020.csv,2326,Frambozen,Raspberries,3303021000,raspberry_raspberries
+nl-0042,nl,Dutch,nl_2020.csv,1033,Igniscum Candy,Igniscum Candy,3304020100,igniscum_candy
+nl-0043,nl,Dutch,nl_2020.csv,2032,"Maïs, energie-",corn energy,3301010600,grain_maize_corn_popcorn
+nl-0044,nl,Dutch,nl_2020.csv,3510,Franse boekweit,French buckwheat,3301150200,buckwheat
+nl-0045,nl,Dutch,nl_2020.csv,1876,Snijgroen,cut green,3301090000,plants_harvested_green
+nl-0046,nl,Dutch,nl_2020.csv,2801,"Prei, zomer, productie",Leek summer production,3301220300,leek
+nl-0047,nl,Dutch,nl_2020.csv,2726,"Knolselderij, zaden en opkweekmateriaal",Celeriac seeds and propagation material,3301250100,celeriac
+nl-0048,nl,Dutch,nl_2020.csv,3736,"Vlas, vezel-",flax fiber,3301060701,flax_linen
+nl-0049,nl,Dutch,nl_2020.csv,671,Raketblad (aaltjesvanggewas),Rocket leaf (nematode catch crop),3301310600,rocket_arugula
+nl-0050,nl,Dutch,nl_2020.csv,375,Hop,Hop,3301060200,hops
+nl-0051,nl,Dutch,nl_2020.csv,2741,"Kroten/rode bieten, productie",Beets/red beets production,3301290200,beetroot_beets
+nl-0052,nl,Dutch,nl_2020.csv,2703,"Aardbeien open grond, zaden en opkweekmateriaal",Strawberries open ground seeds and propagation material,3301130000,strawberries
+nl-0053,nl,Dutch,nl_2020.csv,246,Karwijzaad (oogst dit jaar),Caraway seed (harvest this year),3301061211,caraway
+nl-0054,nl,Dutch,nl_2020.csv,2768,"Sla, ijsberg-, zaden en opkweekmateriaal",Lettuce iceberg seeds and propagation material,3301310400,iceberg
+nl-0055,nl,Dutch,nl_2020.csv,2751,"Pronkbonen, productie",Runner beans production,3301020100,beans
+nl-0056,nl,Dutch,nl_2020.csv,2707,"Aardbeien op stellingen, zaden en opkweekmateriaal",Strawberries on racks seeds and propagation material,3301130000,strawberries
+nl-0057,nl,Dutch,nl_2020.csv,3505,Deder,Camelina sativa,3301061500,camelina
+nl-0058,nl,Dutch,nl_2020.csv,3500,"Klaver, Alexandrijnse",Clover Alexandrian,3301090303,clover
+nl-0059,nl,Dutch,nl_2020.csv,2017,"Aardappelen, zetmeel",Potatoes starch,3301030000,potatoes
+nl-0060,nl,Dutch,nl_2020.csv,2742,"Kroten/rode bieten, zaden en opkweekmateriaal",Beets/red beets seeds and propagation material,3301290200,beetroot_beets
+nl-0061,nl,Dutch,nl_2020.csv,1932,Uien poot en plant eerstejaars,Onions leg and plant first year,3301220400,onions
+nl-0062,nl,Dutch,nl_2020.csv,1022,Quinoa,Quinoa,3301150300,quinoa
+nl-0063,nl,Dutch,nl_2020.csv,1085,"Laanbomen/parkbomen, opzetters, pot- en containerveld,",Avenue trees/park trees erectors pot and container fields,3306000000,tree_wood_forest
+nl-0064,nl,Dutch,nl_2020.csv,428,Gele mosterd,Yellow mustard,3301210100,mustard
+nl-0065,nl,Dutch,nl_2020.csv,3804,"Rand, grenzend aan bouwland, hoofdzakelijk bestaand uit een ander gewas dan gras. (EA: onbeheerd)",Border adjacent to arable land consisting mainly of a crop other than grass. (EA: unattended),3301990000,other_arable_land_crops
+nl-0066,nl,Dutch,nl_2020.csv,332,"Grasland, natuurlijk. Hoofdfunctie natuur.",Grassland of course. Main function nature.,3302000000,pasture_meadow_grassland_grass
+nl-0067,nl,Dutch,nl_2020.csv,2800,"Prei, winter, zaden en opkweekmateriaal",Leek winter seeds and propagation material,3301220300,leek
+nl-0068,nl,Dutch,nl_2020.csv,967,"Gladiool, overige bloemkwekerijgewassen",Gladiolus other flower nursery crops,3301082100,gladiolus_gladioli
+nl-0069,nl,Dutch,nl_2020.csv,653,Teunisbloem,evening primrose,3301083500,primrose
+nl-0070,nl,Dutch,nl_2020.csv,1079,"Vruchtbomen, overig, open grond,",Fruit trees other open ground,3303019800,unspecified_orchards_fruits
+nl-0071,nl,Dutch,nl_2020.csv,337,"Bufferstrook, rand (inclusief eventuele oevervegetatie)",Buffer strip edge (including any riparian vegetation),3399000000,not_known_and_other
+nl-0072,nl,Dutch,nl_2020.csv,1047,Cranberry,cranberry,3303020500,cranberry
+nl-0073,nl,Dutch,nl_2020.csv,968,"Gladiool, droogbloemen",Gladiolus dried flowers,3301082100,gladiolus_gladioli
+nl-0074,nl,Dutch,nl_2020.csv,795,Wilgenhakhout,Willow coppice,3306080000,willows_osiers
+nl-0075,nl,Dutch,nl_2020.csv,2780,"Stamsperziebonen (=stamslabonen), zaden en opkweekmateriaal",Main green beans (= main green beans) seeds and propagation material,3301020100,beans
+nl-0076,nl,Dutch,nl_2020.csv,308,Erwten (droog te oogsten),Peas (to harvest dry),3301020600,peas
+nl-0077,nl,Dutch,nl_2020.csv,1016,"Kuifhyacint, overige bloemkwekerijgewassen",Crested hyacinth other flower nursery crops,3301089900,other_flowers_ornamental_plants
+nl-0078,nl,Dutch,nl_2020.csv,1872,"Kersen, zuur (opbrengst bestemd voor verwerkende industrie)",Cherries sour (yield intended for processing industry),3303010400,cherry_cherries
+nl-0079,nl,Dutch,nl_2020.csv,1045,Adonis,Adonis,3301080100,adonis
+nl-0080,nl,Dutch,nl_2020.csv,655,Zwarte mosterd,black mustard,3301210100,mustard
+nl-0081,nl,Dutch,nl_2020.csv,1006,"Overige bloemen, bloembollen en -knollen",Other flowers bulbs and tubers,3301089800,unspecified_flowers_ornamental_plants
+nl-0082,nl,Dutch,nl_2020.csv,3803,"Rand, grenzend aan bouwland, hoofdzakelijk bestaand uit een ander gewas dan gras. (EA: beheer)",Border adjacent to arable land consisting mainly of a crop other than grass. (EA: management),3301990000,other_arable_land_crops
+nl-0083,nl,Dutch,nl_2020.csv,2739,"Koolrabi, productie",Kohlrabi production,3301210209,kohlrabi
+nl-0084,nl,Dutch,nl_2020.csv,662,Bos (SBL-regeling),Forest (SBL scheme),3306000000,tree_wood_forest
+nl-0085,nl,Dutch,nl_2020.csv,343,"Sloot, grenzend aan beheerde akkerrand",Ditch adjacent to managed field edge,3399000000,not_known_and_other
+nl-0086,nl,Dutch,nl_2020.csv,1099,Wijndruiven,Wine grapes,3303060000,vineyards_wine_vine_rebland_grapes
+nl-0087,nl,Dutch,nl_2020.csv,3512,Italiaans raaigras,Italian ryegrass,3301090205,lolium_ryegrass
+nl-0088,nl,Dutch,nl_2020.csv,2757,"Radijs, productie",Radish production,3301290600,radish
+nl-0089,nl,Dutch,nl_2020.csv,2776,"Spitskool, zaden en opkweekmateriaal",Pointed cabbage seeds and propagation material,3301210299,other_brassica_oleracea_cabbage
+nl-0090,nl,Dutch,nl_2020.csv,971,"Hyacint, droogbloemen",Hyacinth dried flowers,3301089900,other_flowers_ornamental_plants
+nl-0091,nl,Dutch,nl_2020.csv,2328,"Kersen, zoet",Cherries sweet,3303010400,cherry_cherries
+nl-0092,nl,Dutch,nl_2020.csv,1098,Peren. Aangeplant voorafgaande aan lopende seizoen.,pears. Planted prior to current season.,3303011200,pears
+nl-0093,nl,Dutch,nl_2020.csv,2782,"Stoksnijbonen en stokslabonen, zaden en opkweekmateriaal",French haricot beans and French green beans seeds and propagating material,3301020100,beans
+nl-0094,nl,Dutch,nl_2020.csv,3524,"Klaver, witte",clover white,3301090303,clover
+nl-0095,nl,Dutch,nl_2020.csv,2777,"Spruitkool/spruitjes, productie",Brussels sprouts production,3301210203,brussels_sprouts
+nl-0096,nl,Dutch,nl_2020.csv,344,"Rand, grenzend aan blijvend grasland of een blijvende teelt, hoofdzakelijk bestaand uit een ander gewas dan gras",Border adjacent to permanent pasture or permanent crop consisting mainly of a crop other than grass,3301990000,other_arable_land_crops
+nl-0097,nl,Dutch,nl_2020.csv,235,"Gerst, winter-",barley winter,3301010401,winter_barley
+nl-0098,nl,Dutch,nl_2020.csv,317,"Maïs, corncob mix",Corn corncob mix,3301010600,grain_maize_corn_popcorn
+nl-0099,nl,Dutch,nl_2020.csv,2732,"Augurk, zaden en opkweekmateriaal",Pickle seeds and propagation material,3301140100,cucumber_pickle
+pt-0000,pt,Portuguese,pt_2021.csv,103;248,BATATA;CEBOLA,POTATO; ONION,3301030000,potatoes
+pt-0001,pt,Portuguese,pt_2021.csv,1,TRIGO,WHEAT,3301010100,common_soft_wheat
+pt-0002,pt,Portuguese,pt_2021.csv,7,TRITICALE,TRITICALE,3301010800,triticale
+pt-0003,pt,Portuguese,pt_2021.csv,230;248,FEIJÃO;CEBOLA,BEANS; ONION,3301020100,beans
+pt-0004,pt,Portuguese,pt_2021.csv,142;090,PRADOS TEMPORÁRIOS;OUTRAS HORTÍCOLAS,TEMPORARY MEADOW,3301090100,temporary_grass
+pt-0005,pt,Portuguese,pt_2021.csv,240,TREMOCILHA,Lupinus luteus,3301020700,sweet_lupins
+pt-0006,pt,Portuguese,pt_2021.csv,230;014,FEIJÃO;FAVA,BEANS; BROAD BEAN,3301020100,beans
+pt-0007,pt,Portuguese,pt_2021.csv,103;005,BATATA;AVEIA,POTATO; OATS,3301030000,potatoes
+pt-0008,pt,Portuguese,pt_2021.csv,090;103,OUTRAS HORTÍCOLAS;BATATA,OTHER VEGETABLES; POTATOES,3301070000,fresh_vegetables
+pt-0009,pt,Portuguese,pt_2021.csv,006;067,MILHO;AZEVEM,MAIZE; lolium,3301010600,grain_maize_corn_popcorn
+pt-0010,pt,Portuguese,pt_2021.csv,230;013;090;014,FEIJÃO;ERVILHA;OUTRAS HORTÍCOLAS;FAVA,BEAN; PEA; OTHER VEGETABLES; BROAD BEAN,3301020100,beans
+pt-0011,pt,Portuguese,pt_2021.csv,143,PASTAGENS PERMANENTES,PERMANENT PASTURES,3302000000,pasture_meadow_grassland_grass
+pt-0012,pt,Portuguese,pt_2021.csv,003;006;230;103;090,CENTEIO;MILHO;FEIJÃO;BATATA;OUTRAS HORTÍCOLAS,RYE; MAIZE; BEANS; POTATOES; OTHER VEGETABLES,3301010300,rye
+pt-0013,pt,Portuguese,pt_2021.csv,33,TOMATE,TOMATO,3301280000,tomato
+pt-0014,pt,Portuguese,pt_2021.csv,105,MAÇÃ,APPLE,3303010200,apples
+pt-0015,pt,Portuguese,pt_2021.csv,230;090,FEIJÃO;OUTRAS HORTÍCOLAS,BEANS; OTHER VEGETABLES,3301020100,beans
+pt-0016,pt,Portuguese,pt_2021.csv,60,OUTRAS CULTURAS PERMANENTES,OTHER PERMANENT CROPS,3303990000,other_permanent_crops_plantations
+pt-0017,pt,Portuguese,pt_2021.csv,241;038;006;230;103;090;267,ABÓBORAS E ABOBORINHAS;GRÃO DE BICO;MILHO;FEIJÃO;BATATA;OUTRAS HORTÍCOLAS;CONSOCIAÇÕES ANUAIS E OUTRAS CULT. FORRAG. ANUAIS,PUMPKINS AND COURGETTES; CHICKPEA; CORN; BEAN; POTATO; OTHER VEGETABLES; ANNUAL AND OTHER CULT. FORAGE ANNUALS,3301140400,pumpkin_squash_gourd
+pt-0018,pt,Portuguese,pt_2021.csv,277;233,NABIÇA;NABO,TURNIP; TURNIP,3301290800,turnips
+pt-0019,pt,Portuguese,pt_2021.csv,85,FIGO,FIG,3303010600,fig
+pt-0020,pt,Portuguese,pt_2021.csv,102,OUTROS FRUTOS SUB-TROPICAIS,OTHER SUB-TROPICAL FRUITS,3303010000,orchards_fruits
+pt-0021,pt,Portuguese,pt_2021.csv,93,PERA,PEAR,3303011200,pears
+pt-0022,pt,Portuguese,pt_2021.csv,287,SERRADELA,SERRADELA,3301084200,serradella
+pt-0023,pt,Portuguese,pt_2021.csv,67,AZEVEM,ryegrass,3301090205,lolium_ryegrass
+pt-0024,pt,Portuguese,pt_2021.csv,94,PÊSSEGO,PEACH,3303011100,peach
+pt-0025,pt,Portuguese,pt_2021.csv,241;047,ABÓBORAS E ABOBORINHAS;TREMOÇO,PUMPKINS AND COURGETTES; LUPIN,3301140400,pumpkin_squash_gourd
+pt-0026,pt,Portuguese,pt_2021.csv,241;103,ABÓBORAS E ABOBORINHAS;BATATA,PUMPKINS AND COURGETTES; POTATO,3301140400,pumpkin_squash_gourd
+pt-0027,pt,Portuguese,pt_2021.csv,001;006;090,TRIGO;MILHO;OUTRAS HORTÍCOLAS,WHEAT; CORN; OTHER VEGETABLES,3301010100,common_soft_wheat
+pt-0028,pt,Portuguese,pt_2021.csv,161,MISTO CULTURAS PERMANENTES,MIXED PERMANENT CULTURES,3303000000,permanent_crops_perennial
+pt-0029,pt,Portuguese,pt_2021.csv,32,BETERRABA,BEETROOT,3301290200,beetroot_beets
+pt-0030,pt,Portuguese,pt_2021.csv,127;006;250,BATATA DOCE;MILHO;COURGETTE,SWEET POTATO; CORN; COURGETTE,3301030000,potatoes
+pt-0031,pt,Portuguese,pt_2021.csv,006;267,MILHO;CONSOCIAÇÕES ANUAIS E OUTRAS CULT. FORRAG. ANUAIS,CORN; ANNUAL AND OTHER CULT. FORAGE ANNUALS,3301010600,grain_maize_corn_popcorn
+pt-0032,pt,Portuguese,pt_2021.csv,169,POVOAMENTO OUTRAS RESINOSAS,OTHER CONIFEROUS FORESTS,3306990000,other_tree_wood_forest
+pt-0033,pt,Portuguese,pt_2021.csv,724,ELEMENTO LINEAR ARROZ (NÃO ÚTIL-COMP. MAA),Linear element RICE (COMP. MAA),3301010700,rice
+pt-0034,pt,Portuguese,pt_2021.csv,293,ALHO FRANCÊS,FRENCH GARLIC,3301220200,garlic
+pt-0035,pt,Portuguese,pt_2021.csv,174;162,OUTRAS SUPERFÍCIES FLORESTAIS;POVOAMENTO DE SOBREIROS,OTHER FOREST SURFACES; CORK GROVE,3306000000,tree_wood_forest
+pt-0036,pt,Portuguese,pt_2021.csv,026;230,OUTROS CEREAIS;FEIJÃO,OTHER CEREALS; BEANS,3301019900,other_cereals
+pt-0037,pt,Portuguese,pt_2021.csv,264,COLZA,RAPESEED,3301060400,rapeseed_rape
+pt-0038,pt,Portuguese,pt_2021.csv,201,AMORA,BLACKBERRY,3303020200,blackberry
+pt-0039,pt,Portuguese,pt_2021.csv,136,ABACATE,AVOCADO,3303100000,avocado
+pt-0040,pt,Portuguese,pt_2021.csv,067;103,AZEVEM;BATATA,lolium; POTATO,3301090205,lolium_ryegrass
+pt-0041,pt,Portuguese,pt_2021.csv,090;248,OUTRAS HORTÍCOLAS;CEBOLA,OTHER VEGETABLES; ONION,3301070000,fresh_vegetables
+pt-0042,pt,Portuguese,pt_2021.csv,230,FEIJÃO,BEAN,3301020100,beans
+pt-0043,pt,Portuguese,pt_2021.csv,38,GRÃO DE BICO,CHICKPEA,3301020200,chickpeas
+pt-0044,pt,Portuguese,pt_2021.csv,254;005,COUVE;AVEIA,CABBAGE; OATS,3301210200,brassica_oleracea_cabbage
+pt-0045,pt,Portuguese,pt_2021.csv,103,BATATA,POTATO,3301030000,potatoes
+pt-0046,pt,Portuguese,pt_2021.csv,205;090;267,MELÃO;OUTRAS HORTÍCOLAS;CONSOCIAÇÕES ANUAIS E OUTRAS CULT. FORRAG. ANUAIS,MELON; OTHER VEGETABLES; ANNUAL AND OTHER CULT. FORAGE ANNUALS,3301140300,melon
+pt-0047,pt,Portuguese,pt_2021.csv,014;005,FAVA;AVEIA,BEANS; OATS,3301020100,beans
+pt-0048,pt,Portuguese,pt_2021.csv,241;005,ABÓBORAS E ABOBORINHAS;AVEIA,PUMPKINS AND COURGETTES; OATS,3301140400,pumpkin_squash_gourd
+pt-0049,pt,Portuguese,pt_2021.csv,026;006,OUTROS CEREAIS;MILHO,OTHER CEREALS; CORN,3301019900,other_cereals
+pt-0050,pt,Portuguese,pt_2021.csv,265,SUPERFÍCIE ARBUSTIVA NÃO PASTOREÁVEL,non-grazable shrub area,3303080000,shrubberries_shrubs
+pt-0051,pt,Portuguese,pt_2021.csv,241;090,ABÓBORAS E ABOBORINHAS;OUTRAS HORTÍCOLAS,PUMPKINS AND COURGETTES; OTHER VEGETABLES,3301140400,pumpkin_squash_gourd
+pt-0052,pt,Portuguese,pt_2021.csv,026;090,OUTROS CEREAIS;OUTRAS HORTÍCOLAS,OTHER CEREALS; OTHER VEGETABLES,3301019900,other_cereals
+pt-0053,pt,Portuguese,pt_2021.csv,96,LARANJA,ORANGE,3303040000,citrus_plantations
+pt-0054,pt,Portuguese,pt_2021.csv,230;090;103,FEIJÃO;OUTRAS HORTÍCOLAS;BATATA,BEAN; OTHER VEGETABLES; POTATO,3301020100,beans
+pt-0055,pt,Portuguese,pt_2021.csv,46,TREVO,CLOVER,3301090303,clover
+pt-0056,pt,Portuguese,pt_2021.csv,091;006;103;090,FLORES E PLANTAS ORNAMENTAIS;MILHO;BATATA;OUTRAS HORTÍCOLAS,ORNAMENTAL FLOWERS AND PLANTS; MAIZE; POTATO; OTHER VEGETABLES,3301080000,flowers_ornamental_plants
+pt-0057,pt,Portuguese,pt_2021.csv,307,OUTRAS CULTURAS TEMPORÁRIAS,OTHER TEMPORARY CROPS,3301990000,other_arable_land_crops
+pt-0058,pt,Portuguese,pt_2021.csv,006;103,MILHO;BATATA,MAIZE; POTATOES,3301010600,grain_maize_corn_popcorn
+pt-0059,pt,Portuguese,pt_2021.csv,985,LINHAS DE ÁGUA - ÁREA ÚTIL,ELEGIBLE LANDSCAPE FEATURES - WATER LINES,3399000000,not_known_and_other
+pt-0060,pt,Portuguese,pt_2021.csv,250,COURGETTE,COURGETTE,3301140600,zucchini_courgette
+pt-0061,pt,Portuguese,pt_2021.csv,006;090;005,MILHO;OUTRAS HORTÍCOLAS;AVEIA,MAIZE; OTHER VEGETABLES; OATS,3301010600,grain_maize_corn_popcorn
+pt-0062,pt,Portuguese,pt_2021.csv,166;167,POVOAMENTO CASTANHEIRO;POVOAMENTO OUTRAS FOLHOSAS,CHESTNUT PLANTATION; OTHER HARDWOOD PLANTATION,3303030500,sweet_chestnuts
+pt-0063,pt,Portuguese,pt_2021.csv,230;233,FEIJÃO;NABO,BEANS; TURNIP,3301020100,beans
+pt-0064,pt,Portuguese,pt_2021.csv,103;090;005,BATATA;OUTRAS HORTÍCOLAS;AVEIA,POTATO; OTHER VEGETABLES; OATS,3301030000,potatoes
+pt-0065,pt,Portuguese,pt_2021.csv,294,0,,3399000000,not_known_and_other
+pt-0066,pt,Portuguese,pt_2021.csv,090;014,OUTRAS HORTÍCOLAS;FAVA,OTHER VEGETABLES; BEAN,3301070000,fresh_vegetables
+pt-0067,pt,Portuguese,pt_2021.csv,110,CASTANHA,CASTANIA,3303030500,sweet_chestnuts
+pt-0068,pt,Portuguese,pt_2021.csv,107,DAMASCO,apricot,3303010300,apricots
+pt-0069,pt,Portuguese,pt_2021.csv,090;005,OUTRAS HORTÍCOLAS;AVEIA,OTHER VEGETABLES; OATS,3301070000,fresh_vegetables
+pt-0070,pt,Portuguese,pt_2021.csv,210,POVOAMENTO DE EUCALIPTO,EUCALYPTUS PLANTATION,3306050000,eucalyptus
+pt-0071,pt,Portuguese,pt_2021.csv,003;090;103,CENTEIO;OUTRAS HORTÍCOLAS;BATATA,RYE; OTHER VEGETABLES; POTATOES,3301010300,rye
+pt-0072,pt,Portuguese,pt_2021.csv,103;090,BATATA;OUTRAS HORTÍCOLAS,POTATOES; OTHER VEGETABLES,3301030000,potatoes
+pt-0073,pt,Portuguese,pt_2021.csv,165,POVOAMENTO MISTO QUERCUS(SOB.AZENH.CARVAL/NEGRAL),oak MIXED SETTLEMENT (UNDER AZENH.CARVAL/NEGRAL),3306060000,oak
+pt-0074,pt,Portuguese,pt_2021.csv,305,ESPINAFRE,SPINACH,3301310800,spinach
+pt-0075,pt,Portuguese,pt_2021.csv,142;267,PRADOS TEMPORÁRIOS;CONSOCIAÇÕES ANUAIS E OUTRAS CULT. FORRAG. ANUAIS,TEMPORARY MEADOW; ANNUAL AND OTHER CULT. FORAGE ANNUALS,3301090100,temporary_grass
+pt-0076,pt,Portuguese,pt_2021.csv,006;103;090;005,MILHO;BATATA;OUTRAS HORTÍCOLAS;AVEIA,MAIZE; POTATOES; OTHER VEGETABLES; OATS,3301010600,grain_maize_corn_popcorn
+pt-0077,pt,Portuguese,pt_2021.csv,006;090;267,MILHO;OUTRAS HORTÍCOLAS;CONSOCIAÇÕES ANUAIS E OUTRAS CULT. FORRAG. ANUAIS,CORN; OTHER VEGETABLES; ANNUAL CONSOCIATIONS AND OTHER CULT. FORAGE ANNUALS,3301010600,grain_maize_corn_popcorn
+pt-0078,pt,Portuguese,pt_2021.csv,17,GIRASSOL,SUNFLOWER,3301060500,sunflower
+pt-0079,pt,Portuguese,pt_2021.csv,285,FIGO DA INDIA,Prickly pear,3303990000,other_permanent_crops_plantations
+pt-0080,pt,Portuguese,pt_2021.csv,135,PINHÃO,PINE NUTS,3306990000,other_tree_wood_forest
+pt-0081,pt,Portuguese,pt_2021.csv,006;005,MILHO;AVEIA,CORN; OATS,3301010600,grain_maize_corn_popcorn
+pt-0082,pt,Portuguese,pt_2021.csv,195,OUTRAS FRUTOS FRESCOS,OTHER FRESH FRUIT,3303010000,orchards_fruits
+pt-0083,pt,Portuguese,pt_2021.csv,127;103,BATATA DOCE;BATATA,SWEET POTATO; POTATO,3301040000,sweet_potatoes
+pt-0084,pt,Portuguese,pt_2021.csv,006;090,MILHO;OUTRAS HORTÍCOLAS,MAIZE; OTHER VEGETABLES,3301010600,grain_maize_corn_popcorn
+pt-0085,pt,Portuguese,pt_2021.csv,231,MELANCIA,WATERMELON,3301140500,watermelon
+pt-0086,pt,Portuguese,pt_2021.csv,167;169;170,POVOAMENTO OUTRAS FOLHOSAS;POVOAMENTO OUTRAS RESINOSAS;POVOAMENTO F MISTO,PLANTATION OF OTHER HARDWOODS; PLANTATION OF OTHER RESIN; OTHER F MIXED PLANTATION,3306000000,tree_wood_forest
+pt-0087,pt,Portuguese,pt_2021.csv,134,PISTACIOS,PISTACES,3303030400,pistachio
+pt-0088,pt,Portuguese,pt_2021.csv,8,SORGO,SORGHUM,3301010900,millet_sorghum
+pt-0089,pt,Portuguese,pt_2021.csv,006;230,MILHO;FEIJÃO,MAIZE; BEANS,3301010600,grain_maize_corn_popcorn
+pt-0090,pt,Portuguese,pt_2021.csv,241;006;090,ABÓBORAS E ABOBORINHAS;MILHO;OUTRAS HORTÍCOLAS,PUMPKINS AND PUMPKINS; CORN; OTHER VEGETABLES,3301140400,pumpkin_squash_gourd
+pt-0091,pt,Portuguese,pt_2021.csv,167;170,POVOAMENTO OUTRAS FOLHOSAS;POVOAMENTO F MISTO,SETTLEMENT OTHER HARDWOOD; F MIXED SETTLEMENT,3306000000,tree_wood_forest
+pt-0092,pt,Portuguese,pt_2021.csv,139,BOSQUETES,groves,3306000000,tree_wood_forest
+pt-0093,pt,Portuguese,pt_2021.csv,003;006;090;103,CENTEIO;MILHO;OUTRAS HORTÍCOLAS;BATATA,RYE; MAIZE; OTHER VEGETABLES; POTATOES,3301010300,rye
+pt-0094,pt,Portuguese,pt_2021.csv,108,AMEIXA,PLUM,3303011300,plums
+pt-0095,pt,Portuguese,pt_2021.csv,001;006,TRIGO;MILHO,WHEAT; CORN,3301010100,common_soft_wheat
+pt-0096,pt,Portuguese,pt_2021.csv,167;169,POVOAMENTO OUTRAS FOLHOSAS;POVOAMENTO OUTRAS RESINOSAS,SETTLEMENT OF OTHER HARDWOODS; SETTLEMENT OF OTHER RESIN,3306000000,tree_wood_forest
+pt-0097,pt,Portuguese,pt_2021.csv,006;067;090,MILHO;AZEVEM;OUTRAS HORTÍCOLAS,MAIZE; RYEGRASS; OTHER VEGETABLES,3301010600,grain_maize_corn_popcorn
+pt-0098,pt,Portuguese,pt_2021.csv,924,ELEMENTO LINEAR EM ORIZICULTURA-ÁREA ÚTIL,Linear element in rice cultivation - useful area,3301010700,rice
+se-0000,se,Swedish,se_2021.csv,1,Korn (höst),Barley (autumn),3301010401,winter_barley
+se-0001,se,Swedish,se_2021.csv,2,Korn (vår),Barley (spring),3301010402,spring_barley
+se-0002,se,Swedish,se_2021.csv,3,Havre,Oats,3301010500,oats
+se-0003,se,Swedish,se_2021.csv,4,Vete (höst),Wheat (autumn),3301010101,winter_common_soft_wheat
+se-0004,se,Swedish,se_2021.csv,5,Vete (vår),Wheat (spring),3301010102,spring_common_soft_wheat
+se-0005,se,Swedish,se_2021.csv,6,Blandningar av baljväxter eller klöver till grovfoder/ensilage,Mixtures of legumes or clover for roughage / silage,3301090300,legumes_harvested_green
+se-0006,se,Swedish,se_2021.csv,7,Rågvete (höst),Rye wheat (autumn),3301010301,winter_rye
+se-0007,se,Swedish,se_2021.csv,8,Råg,Rye,3301010300,rye
+se-0008,se,Swedish,se_2021.csv,9,Majs,Maize,3301010600,grain_maize_corn_popcorn
+se-0009,se,Swedish,se_2021.csv,10,Bovete,Buckwheat,3301150200,buckwheat
+se-0010,se,Swedish,se_2021.csv,11,Spannmålsförsök,Cereal experiments,3301011500,unspecified_cereals
+se-0011,se,Swedish,se_2021.csv,12,Blandsäd (stråsädesblandningar),Mixed grain (cereal mixtures),3301010000,cereal
+se-0012,se,Swedish,se_2021.csv,13,"Blandsäd (spannmåls-/baljväxtblandning), mer än 50% spannmål","Mixed grain (cereal / legume mixture), more than 50% cereals",3301010000,cereal
+se-0013,se,Swedish,se_2021.csv,14,Kanariefrö,Canary seeds,3301011400,canary_seed_canaryseed
+se-0014,se,Swedish,se_2021.csv,15,Hirs,Millet,3301010900,millet_sorghum
+se-0015,se,Swedish,se_2021.csv,16,Stråsäd till grönfoder/ensilage,Cereals for green fodder / silage,3301010000,cereal
+se-0016,se,Swedish,se_2021.csv,20,Raps (höst),Rapeseed (autumn),3301060401,winter_rapeseed_rape
+se-0017,se,Swedish,se_2021.csv,21,Raps (vår),Rapeseed (spring),3301060402,spring_rapeseed_rape
+se-0018,se,Swedish,se_2021.csv,22,Rybs (höst),Rybs (autumn),3301060401,winter_rapeseed_rape
+se-0019,se,Swedish,se_2021.csv,23,Rybs (vår),Rybs (spring),3301060402,spring_rapeseed_rape
+se-0020,se,Swedish,se_2021.csv,24,Solros,Sunflower,3301060500,sunflower
+se-0021,se,Swedish,se_2021.csv,25,Oljeväxtförsök,Oil plant experiments,3301060800,oilseed_crops
+se-0022,se,Swedish,se_2021.csv,27,Vitsenap,Vitsenap,3301210100,mustard
+se-0023,se,Swedish,se_2021.csv,28,Oljerättika,Oil radish,3301290600,radish
+se-0024,se,Swedish,se_2021.csv,29,Rågvete (vår),Triticale (spring),3301010802,spring_triticale
+se-0025,se,Swedish,se_2021.csv,30,Ärter (ej konservärter),Peas (not canned),3301020600,peas
+se-0026,se,Swedish,se_2021.csv,31,Konservärter,Pea for preserving,3301020600,peas
+se-0027,se,Swedish,se_2021.csv,32,Åkerbönor,Field beans,3301020100,beans
+se-0028,se,Swedish,se_2021.csv,33,Sötlupiner,Sweet lupines,3301020700,sweet_lupins
+se-0029,se,Swedish,se_2021.csv,34,Proteingrödsblandningar (baljväxter/spannmål)*,Protein crop mixtures (legumes / cereals) *,3301020000,legumes_dried_pulses_protein_crops
+se-0030,se,Swedish,se_2021.csv,35,Bruna bönor,Brown beans,3301020100,beans
+se-0031,se,Swedish,se_2021.csv,36,Vicker,Vetch,3301090305,vetches
+se-0032,se,Swedish,se_2021.csv,37,Kikärter,Chickpeas,3301020200,chickpeas
+se-0033,se,Swedish,se_2021.csv,38,Sojabönor (oljeväxt),Soybeans (oil plant),3301160000,soy_soybeans
+se-0034,se,Swedish,se_2021.csv,39,Sojabönor (foderväxt),Soybeans (fodder plant),3301160000,soy_soybeans
+se-0035,se,Swedish,se_2021.csv,40,Oljelin,Flax oil,3301060702,flax_linseed_oil
+se-0036,se,Swedish,se_2021.csv,41,Spånadslin,Flax linen,3301060701,flax_linen
+se-0037,se,Swedish,se_2021.csv,42,Hampa,Hemp,3301061000,hemp_cannabis
+se-0038,se,Swedish,se_2021.csv,43,Bönor övriga,Other beans,3301020100,beans
+se-0039,se,Swedish,se_2021.csv,45,Matpotatis,Food potatoes,3301030000,potatoes
+se-0040,se,Swedish,se_2021.csv,46,Stärkelsepotatis,Starch potatoes,3301030000,potatoes
+se-0041,se,Swedish,se_2021.csv,47,Sockerbetor,Sugar beet,3301290700,sugar_beet
+se-0042,se,Swedish,se_2021.csv,48,Foderbetor,Feed beets,3301290400,mangelwurzel_fodder_beet
+se-0043,se,Swedish,se_2021.csv,49,Slåtter och betesvall på åkermark med en vallgröda som ej är godkänd för miljöersättning och ersättningar för ekologisk produktion,Mowing and grazing on arable land with a hay crop that is not approved for environmental compensation and compensation for organic production,3302000000,pasture_meadow_grassland_grass
+se-0044,se,Swedish,se_2021.csv,50,Slåtter och betesvall på åkermark,Mowing and grazing on arable land,3302000000,pasture_meadow_grassland_grass
+se-0045,se,Swedish,se_2021.csv,52,Betesmark (ej åker),Pasture (not arable),3302000000,pasture_meadow_grassland_grass
+se-0046,se,Swedish,se_2021.csv,53,Slåtteräng (ej åker),Mowing meadow (does not go),3302000000,pasture_meadow_grassland_grass
+se-0047,se,Swedish,se_2021.csv,54,Skogsbete,Forest grazing,3306000000,tree_wood_forest
+se-0048,se,Swedish,se_2021.csv,55,Fäbodbete som inte ger rätt till gårdsstöd och kompensationsstöd,Mountain pasture that does not entitle to farm support and compensation suppor,3302000000,pasture_meadow_grassland_grass
+se-0049,se,Swedish,se_2021.csv,56,"Alvarbete (Öland, Gotland)",Alvar,3399000000,not_known_and_other
+se-0050,se,Swedish,se_2021.csv,57,Slåttervall på åker (kontrakt med vallfodertork),Haymaking in the field (contract with forage dryer),3301090100,temporary_grass
+se-0051,se,Swedish,se_2021.csv,58,Gräsfrövall (ettårig),Grass seed embankment (annual),3301090100,temporary_grass
+se-0052,se,Swedish,se_2021.csv,59,Gräsfrövall (flerårig),Grass seed grass (perennial),3301090100,temporary_grass
+se-0053,se,Swedish,se_2021.csv,60,Träda,Fallow,3301110000,fallow_land_not_crop
+se-0054,se,Swedish,se_2021.csv,61,Fäbodbete som ger rätt till gårdsstöd och kompensationsstöd,Mountain pasture that entitles to farm support and compensation support,3302000000,pasture_meadow_grassland_grass
+se-0055,se,Swedish,se_2021.csv,62,Klöverfrövall,Clover seed embankment,3301090303,clover
+se-0056,se,Swedish,se_2021.csv,63,Energigräs,Energy grass,3301090100,temporary_grass
+se-0057,se,Swedish,se_2021.csv,65,Salix,Salix willow,3306080000,willows_osiers
+se-0058,se,Swedish,se_2021.csv,66,Anpassade skyddszoner,Custom protection zones,3399000000,not_known_and_other
+se-0059,se,Swedish,se_2021.csv,67,Poppel,Poplar,3306070000,populus
+se-0060,se,Swedish,se_2021.csv,68,Hybridasp,Hybrid poplar,3306070000,populus
+se-0061,se,Swedish,se_2021.csv,70,Jordgubbsodling,Strawberry cultivation,3301130000,strawberries
+se-0062,se,Swedish,se_2021.csv,71,Övrig bärodling,Other berry cultivation,3303020000,berries_berry_species
+se-0063,se,Swedish,se_2021.csv,72,Fruktodling,Fruit growing,3303010000,orchards_fruits
+se-0064,se,Swedish,se_2021.csv,74,Grönsaksodling (köksväxter),Vegetable growing (vegetables),3301070000,fresh_vegetables
+se-0065,se,Swedish,se_2021.csv,77,Skyddszon mot vattendrag,Protection zone against watercourses,3399000000,not_known_and_other
+se-0066,se,Swedish,se_2021.csv,78,Plantskolor med odling av permanenta grödor,Nurseries with cultivation of permanent crops,3303070000,nurseries_nursery
+se-0067,se,Swedish,se_2021.csv,79,Kryddväxter och utsäde grönsaker,Herbs and seed vegetables,3301061200,aromatic_medicinal_culinary_plants_spices_herbs
+se-0068,se,Swedish,se_2021.csv,80,Grönfoder,Green fodder,3301090000,plants_harvested_green
+se-0069,se,Swedish,se_2021.csv,81,Gröngödsling,Green manure,3301090000,plants_harvested_green
+se-0070,se,Swedish,se_2021.csv,82,Våtmark,Wetland,3399000000,not_known_and_other
+se-0071,se,Swedish,se_2021.csv,83,Julgransodling,Christmas tree cultivation,3306990000,other_tree_wood_forest
+se-0072,se,Swedish,se_2021.csv,85,"Trädgårdsodling (ej köksväxter, frukt eller bär)","Horticulture (excluding vegetables, fruit or berries)",3301120000,kitchen_gardens
+se-0073,se,Swedish,se_2021.csv,86,Ej stödberättigande gröda (bara för ersättningarna inom ekologisk produktion),Ineligible crop (only for compensation in organic production),3301990000,other_arable_land_crops
+se-0074,se,Swedish,se_2021.csv,87,Annan stödberättigande gröda (bara för ersättningarna inom ekologisk produktion),Other eligible crops (only for compensation in organic production),3301990000,other_arable_land_crops
+se-0075,se,Swedish,se_2021.csv,88,Övrig odling på åkermark***,Other cultivation on arable land ***,3301990000,other_arable_land_crops
+se-0076,se,Swedish,se_2021.csv,89,Mosaikbetesmark,Mosaic pasture,3302000000,pasture_meadow_grassland_grass
+se-0077,se,Swedish,se_2021.csv,90,Gräsfattiga marker,Grass-poor lands,3399000000,not_known_and_other
+se-0078,se,Swedish,se_2021.csv,95,Betesmark och slåtteräng under restaurering,Pasture and hay meadow during restoration,3302000000,pasture_meadow_grassland_grass
+si-0000,si,Slovenian,si_2021.csv,037,amarant,Pendant amaranth,3301150100,amaranth
+si-0001,si,Slovenian,si_2021.csv,622,nektarina,Nectarine,3303010900,nectarine
+si-0002,si,Slovenian,si_2021.csv,203,travnodeteljne me?anice,Grass clover mixture,3301090100,temporary_grass
+si-0003,si,Slovenian,si_2021.csv,010,proso,Proso millet,3301010900,millet_sorghum
+si-0004,si,Slovenian,si_2021.csv,024,sirek,sorghum,3301010900,millet_sorghum
+si-0005,si,Slovenian,si_2021.csv,809,je?men (ozimni),Barley winter,3301010401,winter_barley
+si-0006,si,Slovenian,si_2021.csv,624,marelica,Armenian plum,3303011300,plums
+si-0007,si,Slovenian,si_2021.csv,699,me?ane sadne vrste,Mixed fruit plants,3303010000,orchards_fruits
+si-0008,si,Slovenian,si_2021.csv,777,povr?ina v odstopu,Crop not known,3399000000,not_known_and_other
+si-0009,si,Slovenian,si_2021.csv,737,sivka,Lavandula,3301061219,lavender_lavandula
+si-0010,si,Slovenian,si_2021.csv,632,leska,Common hazel,3303030200,hazelnuts_hazel
+si-0011,si,Slovenian,si_2021.csv,111,bela gorju?ica,White mustard,3301210100,mustard
+si-0012,si,Slovenian,si_2021.csv,646,bezeg,Elderberry,3303080400,elder_elderberry
+si-0013,si,Slovenian,si_2021.csv,200,trave za pridelavo semena,Grass for seed production,3301090100,temporary_grass
+si-0014,si,Slovenian,si_2021.csv,017,krmni bob,Field bean,3301020100,beans
+si-0015,si,Slovenian,si_2021.csv,803,pira (ozimna),Spelt winter,3301011001,winter_spelt
+si-0016,si,Slovenian,si_2021.csv,652,ameri?ka borovnica,American blueberry,3303020400,blueberry
+si-0017,si,Slovenian,si_2021.csv,658,murva,White mulberry,3303020000,berries_berry_species
+si-0018,si,Slovenian,si_2021.csv,801,p?enica (ozimna),Common wheat winter,3301010101,winter_common_soft_wheat
+si-0019,si,Slovenian,si_2021.csv,710,me?ane rastline za rejo pol?ev,Mixed plants for snail farming,3301990000,other_arable_land_crops
+si-0020,si,Slovenian,si_2021.csv,642,kivi,Golden kiwifruit,3303010700,kiwi
+si-0021,si,Slovenian,si_2021.csv,656,?rni ribez,Blackcurrant,3303020300,blackcurrant_cassis
+si-0022,si,Slovenian,si_2021.csv,677,skor?,Sorb tree,3306990000,other_tree_wood_forest
+si-0023,si,Slovenian,si_2021.csv,900,hmelj,Common hop,3301060200,hops
+si-0024,si,Slovenian,si_2021.csv,107,krmno korenje,Daucus,3301290300,carrots_daucus
+si-0025,si,Slovenian,si_2021.csv,113,oljna redkev,Fodder Radish,3301290600,radish
+si-0026,si,Slovenian,si_2021.csv,831,vrtni mak (ozimni),Opium poppy winter,3301060601,winter_poppy
+si-0027,si,Slovenian,si_2021.csv,811,me?anice ?it (ozimna),Mixture of cereals (winter),3301011501,winter_unspecified_cereals
+si-0028,si,Slovenian,si_2021.csv,000,ni v uporabi,Not known,3399000000,not_known_and_other
+si-0029,si,Slovenian,si_2021.csv,703,?parglji,Garden asparagus,3301200000,asparagus
+si-0030,si,Slovenian,si_2021.csv,003,pira (jara),Spring Spelt,3301011002,spring_spelt
+si-0031,si,Slovenian,si_2021.csv,049,sladka koruza,Sweet corn,3301010600,grain_maize_corn_popcorn
+si-0032,si,Slovenian,si_2021.csv,705,"me?ane trajne rastline pod 0,1 ha",Mixed permanent crops on field under 01 ha size,3303000000,permanent_crops_perennial
+si-0033,si,Slovenian,si_2021.csv,649,rakitovec,Seaberry,3303020800,hippophae_sea_buckthorns_seaberry
+si-0034,si,Slovenian,si_2021.csv,057,ajda - medonosna praha,Buckwheat,3301150200,buckwheat
+si-0035,si,Slovenian,si_2021.csv,014,oljna ogr??ica (jara),Rapeseed spring,3301060402,spring_rapeseed_rape
+si-0036,si,Slovenian,si_2021.csv,012,son?nice,Common Sunflower,3301060500,sunflower
+si-0037,si,Slovenian,si_2021.csv,825,trda p?enica (ozimna),Durum winter,3301010201,winter_durum_hard_wheat
+si-0038,si,Slovenian,si_2021.csv,814,oljna ogr??ica (ozimna),Winter rape,3301060401,winter_rapeseed_rape
+si-0039,si,Slovenian,si_2021.csv,129,"druge me?anice z rastlinami, ki ve?ejo du?ik",Other mixtures with nitrogen-fixing crops,3399000000,not_known_and_other
+si-0040,si,Slovenian,si_2021.csv,036,ri?ek,Camelina,3301061500,camelina
+si-0041,si,Slovenian,si_2021.csv,614,nashi,Asian pear,3303011200,pears
+si-0042,si,Slovenian,si_2021.csv,402,zelenjadnice,Mixed vegetables,3301070000,fresh_vegetables
+si-0043,si,Slovenian,si_2021.csv,734,rabarbara,Garden rhubarb,3301230000,rhubarb
+si-0044,si,Slovenian,si_2021.csv,735,okrasne rastline,Ornamental plants,3301080000,flowers_ornamental_plants
+si-0045,si,Slovenian,si_2021.csv,736,vrtnice,Roses,3301083700,roses
+si-0046,si,Slovenian,si_2021.csv,651,jagoda,Strawberries,3301130000,strawberries
+si-0047,si,Slovenian,si_2021.csv,634,pekan oreh,Pecan,3303030300,pecan
+si-0048,si,Slovenian,si_2021.csv,800,oljka,Olive,3303050000,olive_plantations
+si-0049,si,Slovenian,si_2021.csv,659,goji jagoda,Goji berry,3303080000,shrubberries_shrubs
+si-0050,si,Slovenian,si_2021.csv,633,mandelj,Almond,3303030100,almond
+si-0051,si,Slovenian,si_2021.csv,707,mati?njak,Root-stock nursery,3303070000,nurseries_nursery
+si-0052,si,Slovenian,si_2021.csv,204,trajno travinje,Permanent grassland,3302000000,pasture_meadow_grassland_grass
+si-0053,si,Slovenian,si_2021.csv,101,krmna pesa,Beet fodder,3301290400,mangelwurzel_fodder_beet
+si-0054,si,Slovenian,si_2021.csv,333,tehni?no ali drugo sredstvo,Not mantained because of technical obstacle,3308000000,unmaintained
+si-0055,si,Slovenian,si_2021.csv,058,son?nice - medonosna praha,Sunflower,3301060500,sunflower
+si-0056,si,Slovenian,si_2021.csv,104,krmna repica (jara),Oilseed rape spring,3301060402,spring_rapeseed_rape
+si-0057,si,Slovenian,si_2021.csv,038,repa,Turnip,3301290800,turnips
+si-0058,si,Slovenian,si_2021.csv,671,limonovec,Lemon,3303040000,citrus_plantations
+si-0059,si,Slovenian,si_2021.csv,616,ne?plja,Common medlar,3303010800,medlar_loquat
+si-0060,si,Slovenian,si_2021.csv,026,praha,Fallow land,3301110000,fallow_land_not_crop
+si-0061,si,Slovenian,si_2021.csv,833,krmni grah (ozimni),Peas winter,3301020600,peas
+si-0062,si,Slovenian,si_2021.csv,020,krompir (pozni),potatoes (late),3301030000,potatoes
+si-0063,si,Slovenian,si_2021.csv,733,arti?oka,Globe artichocke,3301270000,artichoke
+si-0064,si,Slovenian,si_2021.csv,807,tritikala (ozimna),Triticale winter,3301010801,winter_triticale
+si-0065,si,Slovenian,si_2021.csv,013,oljna bu?a,Winter squash pumkin,3301140400,pumpkin_squash_gourd
+si-0066,si,Slovenian,si_2021.csv,202,travna ru?a (travni tepih),Green cover (grass turf),3301090207,sod_turf
+si-0067,si,Slovenian,si_2021.csv,404,enoletna in dvoletna njivska zeli??a,One-year herbs on fields,3301061200,aromatic_medicinal_culinary_plants_spices_herbs
+si-0068,si,Slovenian,si_2021.csv,675,dren,Cornelian cherry,3306040000,dogwood_cornus
+si-0069,si,Slovenian,si_2021.csv,647,smokva (figa),Fig,3303010600,fig
+si-0070,si,Slovenian,si_2021.csv,011,me?anice ?it (jara),Mixture of cereals (spring),3301011502,spring_unspecified_cereals
+si-0071,si,Slovenian,si_2021.csv,106,krmni radi?,Common Chicory,3301310200,chicory_chicories
+si-0072,si,Slovenian,si_2021.csv,676,kosmulja,European gooseberry,3303020700,gooseberry_gooseberries_cranberries
+si-0073,si,Slovenian,si_2021.csv,615,granatno jabolko,Pomegranate,3303011400,pomegranate
+si-0074,si,Slovenian,si_2021.csv,613,kutina,Quince,3303011500,quinces
+si-0075,si,Slovenian,si_2021.csv,201,trave,Grass on arable land,3301090100,temporary_grass
+si-0076,si,Slovenian,si_2021.csv,626,vi?nja,Sour cherry,3303010400,cherry_cherries
+si-0077,si,Slovenian,si_2021.csv,206,deteljnotravne me?anice,Clover grass mixture,3301090303,clover
+si-0078,si,Slovenian,si_2021.csv,219,facelija,Lacy phacelia,3301061400,phacelia
+si-0079,si,Slovenian,si_2021.csv,027,konoplja,Cannabis,3301061000,hemp_cannabis
+si-0080,si,Slovenian,si_2021.csv,655,rde?i ribez,Redcurrant,3303021100,redcurrant
+si-0081,si,Slovenian,si_2021.csv,721,drugi hitro rasto?i panjevci,Other short rotation coppices,3306000000,tree_wood_forest
+si-0082,si,Slovenian,si_2021.csv,056,facelija - medonosna praha,Phacelia,3301061400,phacelia
+si-0083,si,Slovenian,si_2021.csv,102,krmna repa,Turnip,3301290800,turnips
+si-0084,si,Slovenian,si_2021.csv,808,oves (ozimni),Winter oats,3301010501,winter_oats
+si-0085,si,Slovenian,si_2021.csv,207,detelja,Red clover,3301090303,clover
+si-0086,si,Slovenian,si_2021.csv,005,koruza za zrnje,Grain maize,3301010600,grain_maize_corn_popcorn
+si-0087,si,Slovenian,si_2021.csv,112,krmna ogr??ica (jara),Spring oilseed rape,3301060402,spring_rapeseed_rape
+si-0088,si,Slovenian,si_2021.csv,612,hru?ka,European pear,3303011200,pears
+si-0089,si,Slovenian,si_2021.csv,654,robida,Blackberry,3303020200,blackberry
+si-0090,si,Slovenian,si_2021.csv,678,u?itno modro kosteni?je,Kamchatka honeysuckle,3303080500,honeysuckle
+si-0091,si,Slovenian,si_2021.csv,611,jablana,Apple,3303010200,apples
+si-0092,si,Slovenian,si_2021.csv,109,krmni sirek,Sorghum,3301010900,millet_sorghum
+si-0093,si,Slovenian,si_2021.csv,704,trsnice,Vine nurseries,3303070000,nurseries_nursery
+si-0094,si,Slovenian,si_2021.csv,030,soja,Soybean,3301160000,soy_soybeans
+si-0095,si,Slovenian,si_2021.csv,103,oljna repica,Oilseed rape,3301060400,rapeseed_rape
+si-0096,si,Slovenian,si_2021.csv,105,krmni ohrovt,Fodder cabbage,3301210299,other_brassica_oleracea_cabbage
+si-0097,si,Slovenian,si_2021.csv,706,"trta za drugo rabo, ki ni vino ali namizno grozdje",Vines for other uses than for wine or fruits,3303060000,vineyards_wine_vine_rebland_grapes
+si-0098,si,Slovenian,si_2021.csv,116,sudanska trava,Sudan grass,3301010900,millet_sorghum
+si-0099,si,Slovenian,si_2021.csv,108,podzemna koleraba,Swede,3301210500,swede_rutabaga
