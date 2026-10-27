@@ -1,0 +1,7 @@
+﻿result_file,source,field,predicted,ground_truth,verdict,notes
+agentic__gemini-3.5-flash-lite.jsonl,at,parcel_id,"{""attributes"": [""inspire_id""], ""transform"": ""identity""}","{""attributes"": [""geo_id""], ""transform"": ""identity""}",,
+agentic__gemini-3.5-flash-lite.jsonl,cz,campaign_year,"{""attributes"": [], ""transform"": ""constant"", ""value"": 2025}","[{""attributes"": [], ""transform"": ""not_available""}, {""attributes"": [""validFrom""], ""transform"": ""identity""}, {""attributes"": [""validTo""], ""transform"": ""identity""}]",,
+agentic__gemini-3.5-flash-lite.jsonl,dk,parcel_id,"{""attributes"": [""MarkBlok"", ""MarkNr""], ""transform"": ""concat""}","{""attributes"": [], ""transform"": ""feature_id""}",,
+single__gemini-3.5-flash-lite.jsonl,at,parcel_id,"{""attributes"": [""inspire_id""], ""transform"": ""identity""}","{""attributes"": [""geo_id""], ""transform"": ""identity""}",,
+single__gemini-3.5-flash-lite.jsonl,dk,parcel_id,"{""attributes"": [""MarkBlok"", ""MarkNr""], ""transform"": ""concat""}","{""attributes"": [], ""transform"": ""feature_id""}",,
+single__gemini-3.5-flash-lite.jsonl,dk,crop_or_land_use,"{""attributes"": [""AfgNr""], ""transform"": ""identity""}","{""attributes"": [""AfgNavn""], ""transform"": ""identity""}",,

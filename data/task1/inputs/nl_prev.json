@@ -1,0 +1,23 @@
+{
+  "key": "nl_prev",
+  "country": "Netherlands",
+  "protocol": "wfs",
+  "url": "https://service.pdok.nl/rvo/brpgewaspercelen/wfs/v1_0",
+  "layer": "brpgewaspercelen:BrpGewas",
+  "bbox": [
+    51.96,
+    5.64,
+    51.975,
+    5.67
+  ],
+  "prev_of": "nl",
+  "count": 500,
+  "year_filter": {
+    "field": "jaar",
+    "value": 2024
+  },
+  "fetched_at": "2026-10-26T13:33:46+00:00",
+  "schema_text": "<?xml version='1.0' encoding=\"UTF-8\" ?>\n<schema\n   targetNamespace=\"http://brpgewaspercelen.geonovum.nl\" \n   xmlns:brpgewaspercelen=\"http://brpgewaspercelen.geonovum.nl\" \n   xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"\n   xmlns=\"http://www.w3.org/2001/XMLSchema\"\n   xmlns:gml=\"http://www.opengis.net/gml/3.2\"\n   elementFormDefault=\"qualified\" version=\"0.1\" >\n\n  <import namespace=\"http://www.opengis.net/gml/3.2\"\n          schemaLocation=\"http://schemas.opengis.net/gml/3.2.1/gml.xsd\" />\n\n  <element name=\"BrpGewas\" \n           type=\"brpgewaspercelen:BrpGewasType\" \n           substitutionGroup=\"gml:AbstractFeature\" />\n\n  <complexType name=\"BrpGewasType\">\n    <complexContent>\n      <extension base=\"gml:AbstractFeatureType\">\n        <sequence>\n          <element name=\"geom\" type=\"gml:GeometryPropertyType\" minOccurs=\"0\" maxOccurs=\"1\"/>\n          <element name=\"category\" minOccurs=\"0\" type=\"string\"/>\n          <element name=\"gewas\" minOccurs=\"0\" type=\"string\"/>\n          <element name=\"gewascode\" minOccurs=\"0\" type=\"integer\"/>\n          <element name=\"jaar\" minOccurs=\"0\" type=\"integer\"/>\n          <element name=\"status\" minOccurs=\"0\" type=\"string\"/>\n          <element name=\"fuuid\" minOccurs=\"0\" type=\"string\"/>\n        </sequence>\n      </extension>\n    </complexContent>\n  </complexType>\n\n</schema>\n",
+  "features": [],
+  "errors": []
+}

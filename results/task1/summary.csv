@@ -1,0 +1,12 @@
+result_file,fields_correct,fields_scored,field_accuracy_pct,sources_all_correct,sources_scored,source_accuracy_pct
+agent2__gemini-3.5-flash-lite.jsonl,31,36,86.1,4,9,44.4
+agent2__gemini-3.5-flash-lite__noprev.jsonl,31,36,86.1,5,9,55.6
+agent2__gpt-oss-120b.jsonl,27,36,75.0,3,9,33.3
+agent2__gpt-oss-120b__noprev.jsonl,27,36,75.0,3,9,33.3
+agentic__gemini-3.5-flash-lite.jsonl,33,36,91.7,6,9,66.7
+agentic__gpt-oss-120b.jsonl,26,36,72.2,1,9,11.1
+lexical__none.jsonl,7,36,19.4,0,9,0.0
+single2__gemini-3.5-flash-lite.jsonl,30,36,83.3,3,9,33.3
+single2__gpt-oss-120b.jsonl,26,36,72.2,2,9,22.2
+single__gemini-3.5-flash-lite.jsonl,33,36,91.7,7,9,77.8
+single__gpt-oss-120b.jsonl,26,36,72.2,1,9,11.1

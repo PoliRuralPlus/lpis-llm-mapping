@@ -1,0 +1,2188 @@
+{
+  "key": "at",
+  "country": "Austria",
+  "protocol": "ogcapi",
+  "url": "https://gis.lfrz.gv.at/api/geodata/i009501/ogc/features/v1/collections",
+  "layer": "i009501:invekos_schlaege_2026_1_polygon",
+  "bbox": [
+    47.8,
+    13.0,
+    47.815,
+    13.03
+  ],
+  "fetched_at": "2026-10-15T11:58:13+00:00",
+  "schema_text": "## https://gis.lfrz.gv.at/api/geodata/i009501/ogc/features/v1/collections/i009501:invekos_schlaege_2026_1_polygon\n{\"id\":\"i009501:invekos_schlaege_2026_1_polygon\",\"title\":\"INVEKOS Schläge 2026-1 (Polygon)\",\"extent\":{\"spatial\":{\"bbox\":[[9.40529021,46.34587793,17.23223803,49.02992354]],\"crs\":\"http://www.opengis.net/def/crs/OGC/1.3/CRS84\"}},\"links\":[{\"href\":\"https://gis.lfrz.gv.at/api/geodata/i009501/ogc/features/v1/collections/i009501:invekos_schlaege_2026_1_polygon/items?f=text%2Fhtml\",\"rel\":\"items\",\"type\":\"text/html\",\"title\":\"i009501:invekos_schlaege_2026_1_polygon items as text/html\"},{\"href\":\"https://gis.lfrz.gv.at/api/geodata/i009501/ogc/features/v1/collections/i009501:invekos_schlaege_2026_1_polygon/items?f=application%2Fvnd.google-earth.kml%2Bxml\",\"rel\":\"items\",\"type\":\"application/vnd.google-earth.kml+xml\",\"title\":\"i009501:invekos_schlaege_2026_1_polygon items as application/vnd.google-earth.kml+xml\"},{\"href\":\"https://gis.lfrz.gv.at/api/geodata/i009501/ogc/features/v1/collections/i009501:invekos_schlaege_2026_1_polygon/items?f=application%2Fvnd.ogc.fg%2Bjson\",\"rel\":\"items\",\"type\":\"application/vnd.ogc.fg+json\",\"title\":\"i009501:invekos_schlaege_2026_1_polygon items as application/vnd.ogc.fg+json\"},{\"href\":\"https://gis.lfrz.gv.at/api/geodata/i009501/ogc/features/v1/collections/i009501:invekos_schlaege_2026_1_polygon/items?f=application%2Fgeo%2Bjson\",\"rel\":\"items\",\"type\":\"application/geo+json\",\"title\":\"i009501:invekos_schlaege_2026_1_polygon items as application/geo+json\"},{\"href\":\"https://gis.lfrz.gv.at/api/geodata/i009501/ogc/features/v1/collections/i009501:invekos_schlaege_2026_1_polygon/items?f=application%2Fgml%2Bxml%3Bversion%3D3.2\",\"rel\":\"items\",\"type\":\"application/gml+xml;version=3.2\",\"title\":\"i009501:invekos_schlaege_2026_1_polygon items as application/gml+xml;version=3.2\"},{\"href\":\"https://gis.lfrz.gv.at/api/geodata/i009501/ogc/features/v1/collections/i009501:invekos_schlaege_2026_1_polygon/items?f=text%2Fcsv\",\"rel\":\"items\",\"type\":\"text/csv\",\"title\":\"i009501:invekos_schlaege_2026_1_polygon items as text/csv\"},{\"href\":\"https://gis.lfrz.gv.at/api/geodata/i009501/ogc/features/v1/collections/i009501:invekos_schlaege_2026_1_polygon/items?f=application%2Fjson\",\"rel\":\"items\",\"type\":\"application/json\",\"title\":\"i009501:invekos_schlaege_2026_1_polygon items as application/json\"},{\"href\":\"https://gis.lfrz.gv.at/api/geodata/i009501/ogc/features/v1/collections/i009501:invekos_schlaege_2026_1_polygon?f=application%2Fjson\",\"rel\":\"self\",\"type\":\"application/json\",\"title\":\"This document\"},{\"href\":\"https://gis.lfrz.gv.at/api/geodata/i009501/ogc/features/v1/collections/i009501:invekos_schlaege_2026_1_polygon?f=application%2Fyaml\",\"rel\":\"alternate\",\"type\":\"application/yaml\",\"title\":\"This document as application/yaml\"},{\"href\":\"https://gis.lfrz.gv.at/api/geodata/i009501/ogc/features/v1/collections/i009501:invekos_schlaege_2026_1_polygon?f=text%2Fhtml\",\"rel\":\"alternate\",\"type\":\"text/html\",\"title\":\"This document as text/html\"},{\"href\":\"https://gis.lfrz.gv.at/api/geodata/i009501/wfs?request=DescribeFeatureType&version=2.0&service=WFS&typenames=i009501%3Ainvekos_schlaege_2026_1_polygon\",\"rel\":\"describedBy\",\"type\":\"application/xml\",\"title\":\"Schema for i009501:invekos_schlaege_2026_1_polygon\"},{\"href\":\"https://gis.lfrz.gv.at/api/geodata/i009501/ogc/features/v1/collections/i009501:invekos_schlaege_2026_1_polygon/queryables?f=application%2Fschema%2Bjson\",\"rel\":\"http://www.opengis.net/def/rel/ogc/1.0/queryables\",\"type\":\"application/schema+json\",\"title\":\"Queryable attributes as application/schema+json\"},{\"href\":\"https://gis.lfrz.gv.at/api/geodata/i009501/ogc/features/v1/collections/i009501:invekos_schlaege_2026_1_polygon/queryables?f=application%2Fyaml\",\"rel\":\"http://www.opengis.net/def/rel/ogc/1.0/queryables\",\"type\":\"application/yaml\",\"title\":\"Queryable attributes as application/yaml\"},{\"href\":\"https://gis.lfrz.gv.at/api/geodata/i009501/ogc/features/v1/collections/i009501:invekos_schlaege_2026_1_polygon/queryables?f=text%2Fhtml\",\"rel\":\"http://www.opengis.net/def/rel/ogc/1.0/queryables\",\"type\":\"text/html\",\"title\":\"Queryable attributes as text/html\"},{\"href\":\"https://creativecommons.org/licenses/by/4.0/\",\"rel\":\"license\",\"type\":\"text/html\",\"title\":\"Dataset license\"},{\"href\":\"https://inspire.lfrz.gv.at/009501/ds/inspire_schlaege_2026-1_polygon.gpkg.zip\",\"rel\":\"enclosure\",\"type\":\"application/geopackage+sqlite3\",\"title\":\"Raw data\"},{\"href\":\"https://geoportal.inspire.gv.at/metadatensuche/inspire/ger/catalog.search#/metadata/ec67236b-f5cd-4017-adc1-76918f2a4f9d\",\"rel\":\"describedBy\",\"type\":\"text/html\",\"title\":\"INSPIRE metadata\"},{\"href\":\"https://discovery.inspire.gv.at/at.lfrz.discoveryservices/srv/ger/csw?service=CSW&version=2.0.2&request=GetRecordById&outputschema=http://www.isotc211.org/2005/gmd&elementSetName=full&id=ec67236b-f5cd-4017-adc1-76918f2a4f9d\",\"rel\":\"describedBy\",\"type\":\"application/xml\",\"title\":\"ISO metadata\"}],\"crs\":[\"http://www.opengis.net/def/crs/OGC/1.3/CRS84\",\"http://www.opengis.net/def/crs/EPSG/0/2000\",\"http://www.opengis.net/def/crs/EPSG/0/2001\",\"http://www.opengis.net/def/crs/EPSG/0/2002\",\"http://www.opengis.net/def/crs/EPSG/0/2003\",\"http://www.opengis.net/def/crs/EPSG/0/2004\",\"http://www.opengis.net/def/crs/EPSG/0/2005\",\"http://www.opengis.net/def/crs/EPSG/0/2006\",\"http://www.opengis.net/def/crs/EPSG/0/2007\",\"http://www.opengis.net/def/crs/EPSG/0/2008\",\"http://www.opengis.net/def/crs/EPSG/0/2009\",\"http://www.opengis.net/def/crs/EPSG/0/2010\",\"http://www.opengis.net/def/crs/EPSG/0/2011\",\"http://www.opengis.net/def/crs/EPSG/0/2012\",\"http://www.opengis.net/def/crs/EPSG/0/2013\",\"http://www.opengis.net/def/crs/EPSG/0/2014\",\"http://www.opengis.net/def/crs/EPSG/0/2015\",\"http://www.opengis.net/def/crs/EPSG/0/2016\",\"http://www.opengis.net/def/crs/EPSG/0/2017\",\"http://www.opengis.net/def/crs/EPSG/0/2018\",\"http://www.opengis.net/def/crs/EPSG/0/2019\",\"http://www.opengis.net/def/crs/EPSG/0/2020\",\"http://www.opengis.net/def/crs/EPSG/0/2021\",\"http://www.opengis.net/def/crs/EPSG/0/2022\",\"http://www.opengis.net/def/crs/EPSG/0/2023\",\"http://www.opengis.net/def/crs/EPSG/0/2024\",\"http://www.opengis.net/def/crs/EPSG/0/2025\",\"http://www.opengis.net/def/crs/EPSG/0/2026\",\"http://www.opengis.net/def/crs/EPSG/0/2027\",\"http://www.opengis.net/def/crs/EPSG/0/2028\",\"http://www.opengis.net/def/crs/EPSG/0/2029\",\"http://www.opengis.net/def/crs/EPSG/0/2030\",\"http://www.opengis.net/def/crs/EPSG/0/2031\",\"http://www.opengis.net/def/crs/EPSG/0/2032\",\"http://www.opengis.net/def/crs/EPSG/0/2033\",\"http://www.opengis.net/def/crs/EPSG/0/2034\",\"http://www.opengis.net/def/crs/EPSG/0/2035\",\"http://www.opengis.net/def/crs/EPSG/0/2036\",\"http://www.opengis.net/def/crs/EPSG/0/2037\",\"http://www.opengis.net/def/crs/EPSG/0/2038\",\"http://www.opengis.net/def/crs/EPSG/0/2039\",\"http://www.opengis.net/def/crs/EPSG/0/2040\",\"http://www.opengis.net/def/crs/EPSG/0/2041\",\"http://www.opengis.net/def/crs/EPSG/0/2042\",\"http://www.opengis.net/def/crs/EPSG/0/2043\",\"http://www.opengis.net/def/crs/EPSG/0/2044\",\"http://www.opengis.net/def/crs/EPSG/0/2045\",\"http://www.opengis.net/def/crs/EPSG/0/2046\",\"http://www.opengis.net/def/crs/EPSG/0/2047\",\"http://www.opengis.net/def/crs/EPSG/0/2048\",\"http://www.opengis.net/def/crs/EPSG/0/2049\",\"http://www.opengis.net/def/crs/EPSG/0/2050\",\"http://www.opengis.net/def/crs/EPSG/0/2051\",\"http://www.opengis.net/def/crs/EPSG/0/2052\",\"http://www.opengis.net/def/crs/EPSG/0/2053\",\"http://www.opengis.net/def/crs/EPSG/0/2054\",\"http://www.opengis.net/def/crs/EPSG/0/2055\",\"http://www.opengis.net/def/crs/EPSG/0/2056\",\"http://www.opengis.net/def/crs/EPSG/0/2057\",\"http://www.opengis.net/def/crs/EPSG/0/2058\",\"http://www.opengis.net/def/crs/EPSG/0/2059\",\"http://www.opengis.net/def/crs/EPSG/0/2060\",\"http://www.opengis.net/def/crs/EPSG/0/2061\",\"http://www.opengis.net/def/crs/EPSG/0/2062\",\"http://www.opengis.net/def/crs/EPSG/0/2063\",\"http://www.opengis.net/def/crs/EPSG/0/2064\",\"http://www.opengis.net/def/crs/EPSG/0/2065\",\"http://www.opengis.net/def/crs/EPSG/0/2066\",\"http://www.opengis.net/def/crs/EPSG/0/2067\",\"http://www.opengis.net/def/crs/EPSG/0/2068\",\"http://www.opengis.net/def/crs/EPSG/0/2069\",\"http://www.opengis.net/def/crs/EPSG/0/2070\",\"http://www.opengis.net/def/crs/EPSG/0/2071\",\"http://www.opengis.net/def/crs/EPSG/0/2072\",\"http://www.opengis.net/def/crs/EPSG/0/2073\",\"http://www.opengis.net/def/crs/EPSG/0/2074\",\"http://www.opengis.net/def/crs/EPSG/0/2075\",\"http://www.opengis.net/def/crs/EPSG/0/2076\",\"http://www.opengis.net/def/crs/EPSG/0/2077\",\"http://www.opengis.net/def/crs/EPSG/0/2078\",\"http://www.opengis.net/def/crs/EPSG/0/2079\",\"http://www.opengis.net/def/crs/EPSG/0/2080\",\"http://www.opengis.net/def/crs/EPSG/0/2081\",\"http://www.opengis.net/def/crs/EPSG/0/2082\",\"http://www.opengis.net/def/crs/EPSG/0/2083\",\"http://www.opengis.net/def/crs/EPSG/0/2084\",\"http://www.opengis.net/def/crs/EPSG/0/2085\",\"http://www.opengis.net/def/crs/EPSG/0/2086\",\"http://www.opengis.net/def/crs/EPSG/0/2087\",\"http://www.opengis.net/def/crs/EPSG/0/2088\",\"http://www.opengis.net/def/crs/EPSG/0/2089\",\"http://www.opengis.net/def/crs/EPSG/0/2090\",\"http://www.opengis.net/def/crs/EPSG/0/2091\",\"http://www.opengis.net/def/crs/EPSG/0/2092\",\"http://www.opengis.net/def/crs/EPSG/0/2093\",\"http://www.opengis.net/def/crs/EPSG/0/2094\",\"http://www.opengis.net/def/crs/EPSG/0/2095\",\"http://www.opengis.net/def/crs/EPSG/0/2096\",\"http://www.opengis.net/def/crs/EPSG/0/2097\",\"http://www.opengis.net/def/crs/EPSG/0/2098\",\"http://www.opengis.net/def/crs/EPSG/0/2099\",\"http://www.opengis.net/def/crs/EPSG/0/2100\",\"http://www.opengis.net/def/crs/EPSG/0/2101\",\"http://www.opengis.net/def/crs/EPSG/0/2102\",\"http://www.opengis.net/def/crs/EPSG/0/2103\",\"http://www.opengis.net/def/crs/EPSG/0/2104\",\"http://www.opengis.net/def/crs/EPSG/0/2105\",\"http://www.opengis.net/def/crs/EPSG/0/2106\",\"http://www.opengis.net/def/crs/EPSG/0/2107\",\"http://www.opengis.net/def/crs/EPSG/0/2108\",\"http://www.opengis.net/def/crs/EPSG/0/2109\",\"http://www.opengis.net/def/crs/EPSG/0/2110\",\"http://www.opengis.net/def/crs/EPSG/0/2111\",\"http://www.opengis.net/def/crs/EPSG/0/2112\",\"http://www.opengis.net/def/crs/EPSG/0/2113\",\"http://www.opengis.net/def/crs/EPSG/0/2114\",\"http://www.opengis.net/def/crs/EPSG/0/2115\",\"http://www.opengis.net/def/crs/EPSG/0/2116\",\"http://www.opengis.net/def/crs/EPSG/0/2117\",\"http://www.opengis.net/def/crs/EPSG/0/2118\",\"http://www.opengis.net/def/crs/EPSG/0/2119\",\"http://www.opengis.net/def/crs/EPSG/0/2120\",\"http://www.opengis.net/def/crs/EPSG/0/2121\",\"http://www.opengis.net/def/crs/EPSG/0/2122\",\"http://www.opengis.net/def/crs/EPSG/0/2123\",\"http://www.opengis.net/def/crs/EPSG/0/2124\",\"http://www.opengis.net/def/crs/EPSG/0/2125\",\"http://www.opengis.net/def/crs/EPSG/0/2126\",\"http://www.opengis.net/def/crs/EPSG/0/2127\",\"http://www.opengis.net/def/crs/EPSG/0/2128\",\"http://www.opengis.net/def/crs/EPSG/0/2129\",\"http://www.opengis.net/def/crs/EPSG/0/2130\",\"http://www.opengis.net/def/crs/EPSG/0/2131\",\"http://www.opengis.net/def/crs/EPSG/0/2132\",\"http://www.opengis.net/def/crs/EPSG/0/2133\",\"http://www.opengis.net/def/crs/EPSG/0/2134\",\"http://www.opengis.net/def/crs/EPSG/0/2135\",\"http://www.opengis.net/def/crs/EPSG/0/2136\",\"http://www.opengis.net/def/crs/EPSG/0/2137\",\"http://www.opengis.net/def/crs/EPSG/0/2138\",\"http://www.opengis.net/def/crs/EPSG/0/2139\",\"http://www.opengis.net/def/crs/EPSG/0/2140\",\"http://www.opengis.net/def/crs/EPSG/0/2141\",\"http://www.opengis.net/def/crs/EPSG/0/2142\",\"http://www.opengis.net/def/crs/EPSG/0/2143\",\"http://www.opengis.net/def/crs/EPSG/0/2144\",\"http://www.opengis.net/def/crs/EPSG/0/2145\",\"http://www.opengis.net/def/crs/EPSG/0/2146\",\"http://www.opengis.net/def/crs/EPSG/0/2147\",\"http://www.opengis.net/def/crs/EPSG/0/2148\",\"http://www.opengis.net/def/crs/EPSG/0/2149\",\"http://www.opengis.net/def/crs/EPSG/0/2150\",\"http://www.opengis.net/def/crs/EPSG/0/2151\",\"http://www.opengis.net/def/crs/EPSG/0/2152\",\"http://www.opengis.net/def/crs/EPSG/0/2153\",\"http://www.opengis.net/def/crs/EPSG/0/2154\",\"http://www.opengis.net/def/crs/EPSG/0/2155\",\"http://www.opengis.net/def/crs/EPSG/0/2156\",\"http://www.opengis.net/def/crs/EPSG/0/2157\",\"http://www.opengis.net/def/crs/EPSG/0/2158\",\"http://www.opengis.net/def/crs/EPSG/0/2159\",\"http://www.opengis.net/def/crs/EPSG/0/2160\",\"http://www.opengis.net/def/crs/EPSG/0/2161\",\"http://www.opengis.net/def/crs/EPSG/0/2162\",\"http://www.opengis.net/def/crs/EPSG/0/2163\",\"http://www.opengis.net/def/crs/EPSG/0/2164\",\"http://www.opengis.net/def/crs/EPSG/0/2165\",\"http://www.opengis.net/def/crs/EPSG/0/2166\",\"http://www.opengis.net/def/crs/EPSG/0/2167\",\"http://www.opengis.net/def/crs/EPSG/0/2168\",\"http://www.opengis.net/def/crs/EPSG/0/2169\",\"http://www.opengis.net/def/crs/EPSG/0/2170\",\"http://www.opengis.net/def/crs/EPSG/0/2171\",\"http://www.opengis.net/def/crs/EPSG/0/2172\",\"http://www.opengis.net/def/crs/EPSG/0/2173\",\"http://www.opengis.net/def/crs/EPSG/0/2174\",\"http://www.opengis.net/def/crs/EPSG/0/2175\",\"http://www.opengis.net/def/crs/EPSG/0/2176\",\"http://www.opengis.net/def/crs/EPSG/0/2177\",\"http://www.opengis.net/def/crs/EPSG/0/2178\",\"http://www.opengis.net/def/crs/EPSG/0/2179\",\"http://www.opengis.net/def/crs/EPSG/0/2180\",\"http://www.opengis.net/def/crs/EPSG/0/2188\",\"http://www.opengis.net/def/crs/EPSG/0/2189\",\"http://www.opengis.net/def/crs/EPSG/0/2190\",\"http://www.opengis.net/def/crs/EPSG/0/2191\",\"http://www.opengis.net/def/crs/EPSG/0/2192\",\"http://www.opengis.net/def/crs/EPSG/0/2193\",\"http://www.opengis.net/def/crs/EPSG/0/2194\",\"http://www.opengis.net/def/crs/EPSG/0/2195\",\"http://www.opengis.net/def/crs/EPSG/0/2196\",\"http://www.opengis.net/def/crs/EPSG/0/2197\",\"http://www.opengis.net/def/crs/EPSG/0/2198\",\"http://www.opengis.net/def/crs/EPSG/0/2199\",\"http://www.opengis.net/def/crs/EPSG/0/2200\",\"http://www.opengis.net/def/crs/EPSG/0/2201\",\"http://www.opengis.net/def/crs/EPSG/0/2202\",\"http://www.opengis.net/def/crs/EPSG/0/2203\",\"http://www.opengis.net/def/crs/EPSG/0/2204\",\"http://www.opengis.net/def/crs/EPSG/0/2205\",\"http://www.opengis.net/def/crs/EPSG/0/2206\",\"http://www.opengis.net/def/crs/EPSG/0/2207\",\"http://www.opengis.net/def/crs/EPSG/0/2208\",\"http://www.opengis.net/def/crs/EPSG/0/2209\",\"http://www.opengis.net/def/crs/EPSG/0/2210\",\"http://www.opengis.net/def/crs/EPSG/0/2211\",\"http://www.opengis.net/def/crs/EPSG/0/2212\",\"http://www.opengis.net/def/crs/EPSG/0/2213\",\"http://www.opengis.net/def/crs/EPSG/0/2214\",\"http://www.opengis.net/def/crs/EPSG/0/2215\",\"http://www.opengis.net/def/crs/EPSG/0/2216\",\"http://www.opengis.net/def/crs/EPSG/0/2217\",\"http://www.opengis.net/def/crs/EPSG/0/2218\",\"http://www.opengis.net/def/crs/EPSG/0/2219\",\"http://www.opengis.net/def/crs/EPSG/0/2220\",\"http://www.opengis.net/def/crs/EPSG/0/2221\",\"http://www.opengis.net/def/crs/EPSG/0/2222\",\"http://www.opengis.net/def/crs/EPSG/0/2223\",\"http://www.opengis.net/def/crs/EPSG/0/2224\",\"http://www.opengis.net/def/crs/EPSG/0/2225\",\"http://www.opengis.net/def/crs/EPSG/0/2226\",\"http://www.opengis.net/def/crs/EPSG/0/2227\",\"http://www.opengis.net/def/crs/EPSG/0/2228\",\"http://www.opengis.net/def/crs/EPSG/0/2229\",\"http://www.opengis.net/def/crs/EPSG/0/2230\",\"http://www.opengis.net/def/crs/EPSG/0/2231\",\"http://www.opengis.net/def/crs/EPSG/0/2232\",\"http://www.opengis.net/def/crs/EPSG/0/2233\",\"http://www.opengis.net/def/crs/EPSG/0/2234\",\"http://www.opengis.net/def/crs/EPSG/0/2235\",\"http://www.opengis.net/def/crs/EPSG/0/2236\",\"http://www.opengis.net/def/crs/EPSG/0/2237\",\"http://www.opengis.net/def/crs/EPSG/0/2238\",\"http://www.opengis.net/def/crs/EPSG/0/2239\",\"http://www.opengis.net/def/crs/EPSG/0/2240\",\"http://www.opengis.net/def/crs/EPSG/0/2241\",\"http://www.opengis.net/def/crs/EPSG/0/2242\",\"http://www.opengis.net/def/crs/EPSG/0/2243\",\"http://www.opengis.net/def/crs/EPSG/0/2244\",\"http://www.opengis.net/def/crs/EPSG/0/2245\",\"http://www.opengis.net/def/crs/EPSG/0/2246\",\"http://www.opengis.net/def/crs/EPSG/0/2247\",\"http://www.opengis.net/def/crs/EPSG/0/2248\",\"http://www.opengis.net/def/crs/EPSG/0/2249\",\"http://www.opengis.net/def/crs/EPSG/0/2250\",\"http://www.opengis.net/def/crs/EPSG/0/2251\",\"http://www.opengis.net/def/crs/EPSG/0/2252\",\"http://www.opengis.net/def/crs/EPSG/0/2253\",\"http://www.opengis.net/def/crs/EPSG/0/2254\",\"http://www.opengis.net/def/crs/EPSG/0/2255\",\"http://www.opengis.net/def/crs/EPSG/0/2256\",\"http://www.opengis.net/def/crs/EPSG/0/2257\",\"http://www.opengis.net/def/crs/EPSG/0/2258\",\"http://www.opengis.net/def/crs/EPSG/0/2259\",\"http://www.opengis.net/def/crs/EPSG/0/2260\",\"http://www.opengis.net/def/crs/EPSG/0/2261\",\"http://www.opengis.net/def/crs/EPSG/0/2262\",\"http://www.opengis.net/def/crs/EPSG/0/2263\",\"http://www.opengis.net/def/crs/EPSG/0/2264\",\"http://www.opengis.net/def/crs/EPSG/0/2265\",\"http://www.opengis.net/def/crs/EPSG/0/2266\",\"http://www.opengis.net/def/crs/EPSG/0/2267\",\"http://www.opengis.net/def/crs/EPSG/0/2268\",\"http://www.opengis.net/def/crs/EPSG/0/2269\",\"http://www.opengis.net/def/crs/EPSG/0/2270\",\"http://www.opengis.net/def/crs/EPSG/0/2271\",\"http://www.opengis.net/def/crs/EPSG/0/2272\",\"http://www.opengis.net/def/crs/EPSG/0/2273\",\"http://www.opengis.net/def/crs/EPSG/0/2274\",\"http://www.opengis.net/def/crs/EPSG/0/2275\",\"http://www.opengis.net/def/crs/EPSG/0/2276\",\"http://www.opengis.net/def/crs/EPSG/0/2277\",\"http://www.opengis.net/def/crs/EPSG/0/2278\",\"http://www.opengis.net/def/crs/EPSG/0/2279\",\"http://www.opengis.net/def/crs/EPSG/0/2280\",\"http://www.opengis.net/def/crs/EPSG/0/2281\",\"http://www.opengis.net/def/crs/EPSG/0/2282\",\"http://www.opengis.net/def/crs/EPSG/0/2283\",\"http://www.opengis.net/def/crs/EPSG/0/2284\",\"http://www.opengis.net/def/crs/EPSG/0/2285\",\"http://www.opengis.net/def/crs/EPSG/0/2286\",\"http://www.opengis.net/def/crs/EPSG/0/2287\",\"http://www.opengis.net/def/crs/EPSG/0/2288\",\"http://www.opengis.net/def/crs/EPSG/0/2289\",\"http://www.opengis.net/def/crs/EPSG/0/2290\",\"http://www.opengis.net/def/crs/EPSG/0/2291\",\"http://www.opengis.net/def/crs/EPSG/0/2292\",\"http://www.opengis.net/def/crs/EPSG/0/2294\",\"http://www.opengis.net/def/crs/EPSG/0/2295\",\"http://www.opengis.net/def/crs/EPSG/0/2296\",\"http://www.opengis.net/def/crs/EPSG/0/2297\",\"http://www.opengis.net/def/crs/EPSG/0/2298\",\"http://www.opengis.net/def/crs/EPSG/0/2299\",\"http://www.opengis.net/def/crs/EPSG/0/2300\",\"http://www.opengis.net/def/crs/EPSG/0/2301\",\"http://www.opengis.net/def/crs/EPSG/0/2302\",\"http://www.opengis.net/def/crs/EPSG/0/2303\",\"http://www.opengis.net/def/crs/EPSG/0/2304\",\"http://www.opengis.net/def/crs/EPSG/0/2305\",\"http://www.opengis.net/def/crs/EPSG/0/2306\",\"http://www.opengis.net/def/crs/EPSG/0/2307\",\"http://www.opengis.net/def/crs/EPSG/0/2308\",\"http://www.opengis.net/def/crs/EPSG/0/2309\",\"http://www.opengis.net/def/crs/EPSG/0/2310\",\"http://www.opengis.net/def/crs/EPSG/0/2311\",\"http://www.opengis.net/def/crs/EPSG/0/2312\",\"http://www.opengis.net/def/crs/EPSG/0/2313\",\"http://www.opengis.net/def/crs/EPSG/0/2314\",\"http://www.opengis.net/def/crs/EPSG/0/2315\",\"http://www.opengis.net/def/crs/EPSG/0/2316\",\"http://www.opengis.net/def/crs/EPSG/0/2317\",\"http://www.opengis.net/def/crs/EPSG/0/2318\",\"http://www.opengis.net/def/crs/EPSG/0/2319\",\"http://www.opengis.net/def/crs/EPSG/0/2320\",\"http://www.opengis.net/def/crs/EPSG/0/2321\",\"http://www.opengis.net/def/crs/EPSG/0/2322\",\"http://www.opengis.net/def/crs/EPSG/0/2323\",\"http://www.opengis.net/def/crs/EPSG/0/2324\",\"http://www.opengis.net/def/crs/EPSG/0/2325\",\"http://www.opengis.net/def/crs/EPSG/0/2326\",\"http://www.opengis.net/def/crs/EPSG/0/2327\",\"http://www.opengis.net/def/crs/EPSG/0/2328\",\"http://www.opengis.net/def/crs/EPSG/0/2329\",\"http://www.opengis.net/def/crs/EPSG/0/2330\",\"http://www.opengis.net/def/crs/EPSG/0/2331\",\"http://www.opengis.net/def/crs/EPSG/0/2332\",\"http://www.opengis.net/def/crs/EPSG/0/2333\",\"http://www.opengis.net/def/crs/EPSG/0/2334\",\"http://www.opengis.net/def/crs/EPSG/0/2335\",\"http://www.opengis.net/def/crs/EPSG/0/2336\",\"http://www.opengis.net/def/crs/EPSG/0/2337\",\"http://www.opengis.net/def/crs/EPSG/0/2338\",\"http://www.opengis.net/def/crs/EPSG/0/2339\",\"http://www.opengis.net/def/crs/EPSG/0/2340\",\"http://www.opengis.net/def/crs/EPSG/0/2341\",\"http://www.opengis.net/def",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.218327",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.00115885,
+              47.81480038
+            ],
+            [
+              13.00070286,
+              47.81431835
+            ],
+            [
+              13.0012074,
+              47.81405981
+            ],
+            [
+              13.00133273,
+              47.81419881
+            ],
+            [
+              13.00154551,
+              47.81440735
+            ],
+            [
+              13.00176131,
+              47.81460195
+            ],
+            [
+              13.00220776,
+              47.81499019
+            ],
+            [
+              13.00262794,
+              47.81537333
+            ],
+            [
+              13.00290951,
+              47.81566573
+            ],
+            [
+              13.00296681,
+              47.81570863
+            ],
+            [
+              13.0029802,
+              47.81572486
+            ],
+            [
+              13.002555,
+              47.81587757
+            ],
+            [
+              13.00131963,
+              47.81476342
+            ],
+            [
+              13.00128936,
+              47.81473607
+            ],
+            [
+              13.00115885,
+              47.81480038
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118975875.0,
+        "snar_bezeichnung": "FELDGEMÜSE EINKULTURIG",
+        "sl_flaeche_brutto_ha": 0.90766416,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105907206/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.105907206.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105907206/MFA-2026",
+        "snar_code": "696",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2022-09-30T20:15:26+02:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@54ee7f83",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 105907206
+      },
+      "bbox": [
+        13.00070286,
+        47.81405981,
+        13.0029802,
+        47.81587757
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.572280",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.00213329,
+              47.81343181
+            ],
+            [
+              13.00397832,
+              47.815146
+            ],
+            [
+              13.00417262,
+              47.81534153
+            ],
+            [
+              13.00315199,
+              47.81570116
+            ],
+            [
+              13.00308495,
+              47.81571914
+            ],
+            [
+              13.00305733,
+              47.81569423
+            ],
+            [
+              13.00298369,
+              47.81565839
+            ],
+            [
+              13.00224017,
+              47.81497661
+            ],
+            [
+              13.00175073,
+              47.81454353
+            ],
+            [
+              13.00116691,
+              47.81397881
+            ],
+            [
+              13.00139013,
+              47.81380807
+            ],
+            [
+              13.00147561,
+              47.81374579
+            ],
+            [
+              13.00154175,
+              47.81370009
+            ],
+            [
+              13.00161081,
+              47.81365648
+            ],
+            [
+              13.0016832,
+              47.81361584
+            ],
+            [
+              13.00175864,
+              47.81357783
+            ],
+            [
+              13.00183634,
+              47.81354215
+            ],
+            [
+              13.00191616,
+              47.81350757
+            ],
+            [
+              13.00199797,
+              47.81347604
+            ],
+            [
+              13.00208217,
+              47.8134475
+            ],
+            [
+              13.00213329,
+              47.81343181
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118976104.0,
+        "snar_bezeichnung": "SILOMAIS",
+        "sl_flaeche_brutto_ha": 2.40920473,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105911499/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.105911499.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105911499/MFA-2026",
+        "snar_code": "109",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2022-09-30T20:19:41+02:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@560119e6",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 105911499
+      },
+      "bbox": [
+        13.00116691,
+        47.81343181,
+        13.00417262,
+        47.81571914
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.572281",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.00245321,
+              47.81321807
+            ],
+            [
+              13.00153533,
+              47.81349279
+            ],
+            [
+              13.00083492,
+              47.8137612
+            ],
+            [
+              13.0002812,
+              47.81321312
+            ],
+            [
+              13.00124319,
+              47.8129757
+            ],
+            [
+              13.00152303,
+              47.81290868
+            ],
+            [
+              13.00161126,
+              47.81287582
+            ],
+            [
+              13.00206104,
+              47.81274082
+            ],
+            [
+              13.00245321,
+              47.81321807
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118976105.0,
+        "snar_bezeichnung": "SILOMAIS",
+        "sl_flaeche_brutto_ha": 0.88568277,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105911501/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.105911501.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105911501/MFA-2026",
+        "snar_code": "109",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2022-09-30T20:19:41+02:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@73f15b3d",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 105911501
+      },
+      "bbox": [
+        13.0002812,
+        47.81274082,
+        13.00245321,
+        47.8137612
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.572282",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.00117558,
+              47.81483722
+            ],
+            [
+              13.00131963,
+              47.81476342
+            ],
+            [
+              13.00258621,
+              47.81590564
+            ],
+            [
+              13.00239762,
+              47.815966
+            ],
+            [
+              13.00231617,
+              47.81598241
+            ],
+            [
+              13.00220566,
+              47.81590598
+            ],
+            [
+              13.0021605,
+              47.81586599
+            ],
+            [
+              13.00179612,
+              47.81548851
+            ],
+            [
+              13.00166442,
+              47.81534157
+            ],
+            [
+              13.00139372,
+              47.81506368
+            ],
+            [
+              13.00120927,
+              47.8148734
+            ],
+            [
+              13.00117558,
+              47.81483722
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118976106.0,
+        "snar_bezeichnung": "SILOMAIS",
+        "sl_flaeche_brutto_ha": 0.29196222,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105911503/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.105911503.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105911503/MFA-2026",
+        "snar_code": "109",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2022-09-30T20:19:41+02:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@12139071",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 105911503
+      },
+      "bbox": [
+        13.00117558,
+        47.81476342,
+        13.00258621,
+        47.81598241
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.572395",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.00416153,
+              47.8150275
+            ],
+            [
+              13.00418875,
+              47.81500995
+            ],
+            [
+              13.00434829,
+              47.81510622
+            ],
+            [
+              13.0045053,
+              47.81520105
+            ],
+            [
+              13.00458168,
+              47.81524716
+            ],
+            [
+              13.00447326,
+              47.8152831
+            ],
+            [
+              13.00421158,
+              47.81537007
+            ],
+            [
+              13.00330765,
+              47.81567219
+            ],
+            [
+              13.00318932,
+              47.81569119
+            ],
+            [
+              13.00315199,
+              47.81570116
+            ],
+            [
+              13.00417262,
+              47.81534153
+            ],
+            [
+              13.00397832,
+              47.815146
+            ],
+            [
+              13.00416153,
+              47.8150275
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118976084.0,
+        "snar_bezeichnung": "MÄHWIESE/-WEIDE DREI UND MEHR NUTZUNGEN",
+        "sl_flaeche_brutto_ha": 0.11673269,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105911621/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.105911621.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105911621/MFA-2026",
+        "snar_code": "717",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2022-09-30T20:19:47+02:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@3526f7d7",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 105911621
+      },
+      "bbox": [
+        13.00315199,
+        47.81500995,
+        13.00458168,
+        47.81570116
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.941829",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.01782393,
+              47.80138474
+            ],
+            [
+              13.01761464,
+              47.80134818
+            ],
+            [
+              13.01761437,
+              47.80134818
+            ],
+            [
+              13.01754114,
+              47.80133538
+            ],
+            [
+              13.01754463,
+              47.80130948
+            ],
+            [
+              13.01756842,
+              47.80128381
+            ],
+            [
+              13.01761021,
+              47.80128564
+            ],
+            [
+              13.01785879,
+              47.80129631
+            ],
+            [
+              13.01789448,
+              47.80133366
+            ],
+            [
+              13.01787622,
+              47.80139388
+            ],
+            [
+              13.01783994,
+              47.80138758
+            ],
+            [
+              13.01782393,
+              47.80138474
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118976163.0,
+        "snar_bezeichnung": "MÄHWIESE/-WEIDE DREI UND MEHR NUTZUNGEN",
+        "sl_flaeche_brutto_ha": 0.02094793,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/111621452/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.111621452.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/111621452/MFA-2026",
+        "snar_code": "717",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2023-01-19T12:07:20+01:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@6b3606bc",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 111621452
+      },
+      "bbox": [
+        13.01754114,
+        47.80128381,
+        13.01789448,
+        47.80139388
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.1290806",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.0029076,
+              47.80195304
+            ],
+            [
+              13.00289629,
+              47.80188419
+            ],
+            [
+              13.00536921,
+              47.80092036
+            ],
+            [
+              13.00575834,
+              47.8013625
+            ],
+            [
+              13.0062937,
+              47.80193174
+            ],
+            [
+              13.00340848,
+              47.80309053
+            ],
+            [
+              13.00330354,
+              47.80277228
+            ],
+            [
+              13.00322156,
+              47.80260173
+            ],
+            [
+              13.00316925,
+              47.80251224
+            ],
+            [
+              13.00304611,
+              47.80230441
+            ],
+            [
+              13.00299587,
+              47.80220485
+            ],
+            [
+              13.00295868,
+              47.80211082
+            ],
+            [
+              13.0029076,
+              47.80195304
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118780297.0,
+        "snar_bezeichnung": "MÄHWIESE/-WEIDE DREI UND MEHR NUTZUNGEN",
+        "sl_flaeche_brutto_ha": 3.10367151,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105910470/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.105910470.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105910470/MFA-2026",
+        "snar_code": "717",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2022-09-30T20:18:40+02:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@12679054",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 105910470
+      },
+      "bbox": [
+        13.00289629,
+        47.80092036,
+        13.0062937,
+        47.80309053
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.1340376",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.00430467,
+              47.80523833
+            ],
+            [
+              13.00443574,
+              47.80541792
+            ],
+            [
+              13.00458507,
+              47.80560378
+            ],
+            [
+              13.00459422,
+              47.80561514
+            ],
+            [
+              13.00462433,
+              47.80564618
+            ],
+            [
+              13.00478913,
+              47.80581471
+            ],
+            [
+              13.00488328,
+              47.80589892
+            ],
+            [
+              13.00177628,
+              47.80680233
+            ],
+            [
+              13.00173953,
+              47.80670236
+            ],
+            [
+              13.00164321,
+              47.80654041
+            ],
+            [
+              13.00164213,
+              47.80654076
+            ],
+            [
+              13.00161586,
+              47.80649417
+            ],
+            [
+              13.00159947,
+              47.80646659
+            ],
+            [
+              13.00138503,
+              47.80610583
+            ],
+            [
+              13.00430467,
+              47.80523833
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118975855.0,
+        "snar_bezeichnung": "SILOMAIS",
+        "sl_flaeche_brutto_ha": 2.04034846,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/111227335/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.111227335.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/111227335/MFA-2026",
+        "snar_code": "109",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2022-11-09T09:20:29+01:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@1cf91a71",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 111227335
+      },
+      "bbox": [
+        13.00138503,
+        47.80523833,
+        13.00488328,
+        47.80680233
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.1340771",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.01464772,
+              47.80009082
+            ],
+            [
+              13.01447488,
+              47.80025174
+            ],
+            [
+              13.0144334,
+              47.8003092
+            ],
+            [
+              13.01443786,
+              47.80034376
+            ],
+            [
+              13.01444713,
+              47.80033434
+            ],
+            [
+              13.01445065,
+              47.80037088
+            ],
+            [
+              13.01447575,
+              47.8003929
+            ],
+            [
+              13.01592306,
+              47.80096904
+            ],
+            [
+              13.01598733,
+              47.80100692
+            ],
+            [
+              13.01599795,
+              47.80106075
+            ],
+            [
+              13.01597446,
+              47.80110171
+            ],
+            [
+              13.01593038,
+              47.80116951
+            ],
+            [
+              13.01588083,
+              47.80123568
+            ],
+            [
+              13.01580427,
+              47.80133102
+            ],
+            [
+              13.01413281,
+              47.80065798
+            ],
+            [
+              13.01411576,
+              47.8006511
+            ],
+            [
+              13.01408622,
+              47.80063347
+            ],
+            [
+              13.01339039,
+              47.80022037
+            ],
+            [
+              13.0133924,
+              47.80021848
+            ],
+            [
+              13.01296501,
+              47.80001612
+            ],
+            [
+              13.01249783,
+              47.7997933
+            ],
+            [
+              13.01247386,
+              47.7997819
+            ],
+            [
+              13.01248044,
+              47.79977544
+            ],
+            [
+              13.01251268,
+              47.79974485
+            ],
+            [
+              13.01218076,
+              47.79958719
+            ],
+            [
+              13.01265883,
+              47.79915066
+            ],
+            [
+              13.01461803,
+              47.80007679
+            ],
+            [
+              13.01464772,
+              47.80009082
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118975878.0,
+        "snar_bezeichnung": "MÄHWIESE/-WEIDE DREI UND MEHR NUTZUNGEN",
+        "sl_flaeche_brutto_ha": 1.78376292,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/111227374/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.111227374.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/111227374/MFA-2026",
+        "snar_code": "717",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2022-11-09T09:21:54+01:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@1ee3ce76",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 111227374
+      },
+      "bbox": [
+        13.01218076,
+        47.79915066,
+        13.01599795,
+        47.80133102
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.1340775",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.01495138,
+              47.79985019
+            ],
+            [
+              13.01500857,
+              47.79980113
+            ],
+            [
+              13.01515063,
+              47.79967359
+            ],
+            [
+              13.01533183,
+              47.7995422
+            ],
+            [
+              13.0160415,
+              47.79979006
+            ],
+            [
+              13.01604471,
+              47.79983397
+            ],
+            [
+              13.01602864,
+              47.79986209
+            ],
+            [
+              13.01598438,
+              47.79991568
+            ],
+            [
+              13.01592682,
+              47.79998254
+            ],
+            [
+              13.01588883,
+              47.80001618
+            ],
+            [
+              13.01548082,
+              47.79985292
+            ],
+            [
+              13.01534447,
+              47.80000747
+            ],
+            [
+              13.01495138,
+              47.79985019
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118975872.0,
+        "snar_bezeichnung": "FELDGEMÜSE MEHRKULTURIG",
+        "sl_flaeche_brutto_ha": 0.23420097,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105907200/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.105907200.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105907200/MFA-2026",
+        "snar_code": "694",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2022-09-30T20:15:26+02:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@453b38f0",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 105907200
+      },
+      "bbox": [
+        13.01495138,
+        47.7995422,
+        13.01604471,
+        47.80001618
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.1800802",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.9990491,
+              47.80474544
+            ],
+            [
+              12.99929624,
+              47.80412925
+            ],
+            [
+              13.00317381,
+              47.80259358
+            ],
+            [
+              13.00325357,
+              47.80275585
+            ],
+            [
+              13.00332695,
+              47.80297567
+            ],
+            [
+              13.00340721,
+              47.80324806
+            ],
+            [
+              12.9993163,
+              47.80489323
+            ],
+            [
+              12.9990491,
+              47.80474544
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 119295669.0,
+        "snar_bezeichnung": "SILOMAIS",
+        "sl_flaeche_brutto_ha": 2.61040535,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105446148/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.105446148.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/105446148/MFA-2026",
+        "snar_code": "109",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2022-09-30T14:30:55+02:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@6bf0e533",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 105446148
+      },
+      "bbox": [
+        12.9990491,
+        47.80259358,
+        13.00340721,
+        47.80489323
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.2113085",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.00921548,
+              47.80832668
+            ],
+            [
+              13.00933621,
+              47.8084985
+            ],
+            [
+              13.00935801,
+              47.80853617
+            ],
+            [
+              13.00847268,
+              47.80879142
+            ],
+            [
+              13.0084708,
+              47.80879339
+            ],
+            [
+              13.00844688,
+              47.80875248
+            ],
+            [
+              13.00833686,
+              47.80857762
+            ],
+            [
+              13.00921548,
+              47.80832668
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118976112.0,
+        "snar_bezeichnung": "FELDGEMÜSE EINKULTURIG",
+        "sl_flaeche_brutto_ha": 0.18514717,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275610/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.116275610.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275610/MFA-2026",
+        "snar_code": "696",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2026-01-28T09:38:09+01:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@3f0e50ae",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 116275610
+      },
+      "bbox": [
+        13.00833686,
+        47.80832668,
+        13.00935801,
+        47.80879339
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.2113491",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.00888351,
+              47.80836172
+            ],
+            [
+              13.00886599,
+              47.80836671
+            ],
+            [
+              13.00828672,
+              47.80747815
+            ],
+            [
+              13.00830412,
+              47.8074729
+            ],
+            [
+              13.00833449,
+              47.80746344
+            ],
+            [
+              13.0085839,
+              47.80738768
+            ],
+            [
+              13.00861281,
+              47.80737886
+            ],
+            [
+              13.00918454,
+              47.80827585
+            ],
+            [
+              13.00915565,
+              47.80828404
+            ],
+            [
+              13.00890239,
+              47.80835368
+            ],
+            [
+              13.00888351,
+              47.80836172
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118976112.0,
+        "snar_bezeichnung": "FELDGEMÜSE EINKULTURIG",
+        "sl_flaeche_brutto_ha": 0.2847468,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275520/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.116275520.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275520/MFA-2026",
+        "snar_code": "696",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2026-01-28T09:35:31+01:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@3f1ea947",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 116275520
+      },
+      "bbox": [
+        13.00828672,
+        47.80737886,
+        13.00918454,
+        47.80836671
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.2113492",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.00910977,
+              47.80671234
+            ],
+            [
+              13.00924329,
+              47.80691029
+            ],
+            [
+              13.00751633,
+              47.80736206
+            ],
+            [
+              13.00745175,
+              47.80726768
+            ],
+            [
+              13.00737975,
+              47.80716374
+            ],
+            [
+              13.00910977,
+              47.80671234
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118976112.0,
+        "snar_bezeichnung": "SPEISEKARTOFFELN",
+        "sl_flaeche_brutto_ha": 0.33576022,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275449/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.116275449.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275449/MFA-2026",
+        "snar_code": "524",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2026-01-28T09:30:16+01:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@237eeaec",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 116275449
+      },
+      "bbox": [
+        13.00737975,
+        47.80671234,
+        13.00924329,
+        47.80736206
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.2113493",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.00776367,
+              47.80763753
+            ],
+            [
+              13.00833751,
+              47.80851753
+            ],
+            [
+              13.00832439,
+              47.80852127
+            ],
+            [
+              13.00830767,
+              47.80852527
+            ],
+            [
+              13.00830554,
+              47.80852454
+            ],
+            [
+              13.00773316,
+              47.8076468
+            ],
+            [
+              13.00776367,
+              47.80763753
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118976112.0,
+        "snar_bezeichnung": "FELDGEMÜSE EINKULTURIG",
+        "sl_flaeche_brutto_ha": 0.02675173,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275539/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.116275539.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275539/MFA-2026",
+        "snar_code": "696",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2026-01-28T09:36:47+01:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@4f4b5acd",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 116275539
+      },
+      "bbox": [
+        13.00773316,
+        47.80763753,
+        13.00833751,
+        47.80852527
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.2113494",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.0087631,
+              47.80726367
+            ],
+            [
+              13.0085269,
+              47.80736305
+            ],
+            [
+              13.00768453,
+              47.80760815
+            ],
+            [
+              13.00766573,
+              47.80758075
+            ],
+            [
+              13.00880996,
+              47.80724563
+            ],
+            [
+              13.0087631,
+              47.80726367
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118976112.0,
+        "snar_bezeichnung": "FELDGEMÜSE EINKULTURIG",
+        "sl_flaeche_brutto_ha": 0.02779164,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275468/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.116275468.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275468/MFA-2026",
+        "snar_code": "696",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2026-01-28T09:31:51+01:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@20df8aa",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 116275468
+      },
+      "bbox": [
+        13.00766573,
+        47.80724563,
+        13.00880996,
+        47.80760815
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.2113495",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.00915233,
+              47.80667665
+            ],
+            [
+              13.00932947,
+              47.80694679
+            ],
+            [
+              13.0093936,
+              47.80704837
+            ],
+            [
+              13.00939227,
+              47.8070489
+            ],
+            [
+              13.00889629,
+              47.80725766
+            ],
+            [
+              13.00889722,
+              47.80725928
+            ],
+            [
+              13.0089919,
+              47.80740971
+            ],
+            [
+              13.00930173,
+              47.80790254
+            ],
+            [
+              13.00969065,
+              47.8085211
+            ],
+            [
+              13.00966961,
+              47.80853309
+            ],
+            [
+              13.00966036,
+              47.80853792
+            ],
+            [
+              13.00965058,
+              47.8085423
+            ],
+            [
+              13.00964041,
+              47.80854623
+            ],
+            [
+              13.00962997,
+              47.80854971
+            ],
+            [
+              13.00947022,
+              47.80859649
+            ],
+            [
+              13.00943663,
+              47.80860693
+            ],
+            [
+              13.00940331,
+              47.8086179
+            ],
+            [
+              13.00937065,
+              47.8086295
+            ],
+            [
+              13.00933838,
+              47.80864183
+            ],
+            [
+              13.00930665,
+              47.80865469
+            ],
+            [
+              13.00927558,
+              47.8086681
+            ],
+            [
+              13.00912969,
+              47.80873957
+            ],
+            [
+              13.00874902,
+              47.80885383
+            ],
+            [
+              13.0081962,
+              47.80898811
+            ],
+            [
+              13.00819197,
+              47.80898018
+            ],
+            [
+              13.00794373,
+              47.80903787
+            ],
+            [
+              13.00787267,
+              47.80903919
+            ],
+            [
+              13.00779501,
+              47.80902791
+            ],
+            [
+              13.00779024,
+              47.80902231
+            ],
+            [
+              13.00775292,
+              47.80901006
+            ],
+            [
+              13.00772578,
+              47.80899334
+            ],
+            [
+              13.00771374,
+              47.80897576
+            ],
+            [
+              13.00764025,
+              47.80887434
+            ],
+            [
+              13.00760476,
+              47.80882709
+            ],
+            [
+              13.00748099,
+              47.80867173
+            ],
+            [
+              13.00742596,
+              47.80860949
+            ],
+            [
+              13.00736907,
+              47.80854509
+            ],
+            [
+              13.00728368,
+              47.80844687
+            ],
+            [
+              13.00707249,
+              47.80817735
+            ],
+            [
+              13.00701154,
+              47.80809962
+            ],
+            [
+              13.00703336,
+              47.80809195
+            ],
+            [
+              13.00706829,
+              47.80807954
+            ],
+            [
+              13.00731873,
+              47.80799101
+            ],
+            [
+              13.00717273,
+              47.80780373
+            ],
+            [
+              13.0076313,
+              47.80764093
+            ],
+            [
+              13.00748647,
+              47.80745869
+            ],
+            [
+              13.00724068,
+              47.80714922
+            ],
+            [
+              13.00915233,
+              47.80667665
+            ]
+          ],
+          [
+            [
+              13.0084708,
+              47.80879339
+            ],
+            [
+              13.00847268,
+              47.80879142
+            ],
+            [
+              13.00935801,
+              47.80853617
+            ],
+            [
+              13.00933621,
+              47.8084985
+            ],
+            [
+              13.00921548,
+              47.80832668
+            ],
+            [
+              13.00833686,
+              47.80857762
+            ],
+            [
+              13.00844688,
+              47.80875248
+            ],
+            [
+              13.0084708,
+              47.80879339
+            ]
+          ],
+          [
+            [
+              13.00886852,
+              47.80729969
+            ],
+            [
+              13.0086667,
+              47.80736722
+            ],
+            [
+              13.00865412,
+              47.80737186
+            ],
+            [
+              13.00942269,
+              47.80855111
+            ],
+            [
+              13.00945113,
+              47.80855119
+            ],
+            [
+              13.00961663,
+              47.80850514
+            ],
+            [
+              13.00962601,
+              47.80849968
+            ],
+            [
+              13.00886852,
+              47.80729969
+            ]
+          ],
+          [
+            [
+              13.0078619,
+              47.80792508
+            ],
+            [
+              13.00748736,
+              47.80804043
+            ],
+            [
+              13.00748842,
+              47.80804215
+            ],
+            [
+              13.00736692,
+              47.8080786
+            ],
+            [
+              13.00736679,
+              47.80807887
+            ],
+            [
+              13.00736599,
+              47.80807778
+            ],
+            [
+              13.00732625,
+              47.80809
+            ],
+            [
+              13.00715482,
+              47.80816724
+            ],
+            [
+              13.00776822,
+              47.80897754
+            ],
+            [
+              13.00791328,
+              47.80899576
+            ],
+            [
+              13.00804455,
+              47.80897661
+            ],
+            [
+              13.00804508,
+              47.80897671
+            ],
+            [
+              13.00809561,
+              47.80896911
+            ],
+            [
+              13.0081551,
+              47.80896046
+            ],
+            [
+              13.00846874,
+              47.80888758
+            ],
+            [
+              13.00845987,
+              47.808854
+            ],
+            [
+              13.00790146,
+              47.80798448
+            ],
+            [
+              13.0078619,
+              47.80792508
+            ]
+          ],
+          [
+            [
+              13.00833751,
+              47.80851753
+            ],
+            [
+              13.00776367,
+              47.80763753
+            ],
+            [
+              13.00773316,
+              47.8076468
+            ],
+            [
+              13.00830554,
+              47.80852454
+            ],
+            [
+              13.00830767,
+              47.80852527
+            ],
+            [
+              13.00832439,
+              47.80852127
+            ],
+            [
+              13.00833751,
+              47.80851753
+            ]
+          ],
+          [
+            [
+              13.00828672,
+              47.80747815
+            ],
+            [
+              13.00886599,
+              47.80836671
+            ],
+            [
+              13.00888351,
+              47.80836172
+            ],
+            [
+              13.008902,
+              47.80835305
+            ],
+            [
+              13.00890239,
+              47.80835368
+            ],
+            [
+              13.00915565,
+              47.80828404
+            ],
+            [
+              13.00918454,
+              47.80827585
+            ],
+            [
+              13.00861281,
+              47.80737886
+            ],
+            [
+              13.0085839,
+              47.80738768
+            ],
+            [
+              13.00833449,
+              47.80746344
+            ],
+            [
+              13.00830412,
+              47.8074729
+            ],
+            [
+              13.00828672,
+              47.80747815
+            ]
+          ],
+          [
+            [
+              13.00751633,
+              47.80736215
+            ],
+            [
+              13.00924329,
+              47.80691029
+            ],
+            [
+              13.00910977,
+              47.80671234
+            ],
+            [
+              13.00737975,
+              47.80716374
+            ],
+            [
+              13.00745333,
+              47.80726993
+            ],
+            [
+              13.00751633,
+              47.80736215
+            ]
+          ],
+          [
+            [
+              13.00879645,
+              47.80724964
+            ],
+            [
+              13.00766573,
+              47.80758075
+            ],
+            [
+              13.00768453,
+              47.80760815
+            ],
+            [
+              13.0085269,
+              47.80736305
+            ],
+            [
+              13.00879645,
+              47.80724964
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118976112.0,
+        "snar_bezeichnung": "GRÜNBRACHE",
+        "sl_flaeche_brutto_ha": 1.51918675,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275637/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.116275637.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275637/MFA-2026",
+        "snar_code": "771",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2026-01-28T09:39:01+01:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@48932d3d",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 116275637
+      },
+      "bbox": [
+        13.00701154,
+        47.80667665,
+        13.00969065,
+        47.80903919
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.2114348",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.00809561,
+              47.80896911
+            ],
+            [
+              13.00804508,
+              47.80897671
+            ],
+            [
+              13.00804455,
+              47.80897661
+            ],
+            [
+              13.00795124,
+              47.8089902
+            ],
+            [
+              13.00791328,
+              47.80899576
+            ],
+            [
+              13.00788645,
+              47.80899236
+            ],
+            [
+              13.00776822,
+              47.80897754
+            ],
+            [
+              13.00715482,
+              47.80816724
+            ],
+            [
+              13.00723464,
+              47.8081313
+            ],
+            [
+              13.00728406,
+              47.80810895
+            ],
+            [
+              13.00732625,
+              47.80809
+            ],
+            [
+              13.00736599,
+              47.80807778
+            ],
+            [
+              13.00736679,
+              47.80807887
+            ],
+            [
+              13.00736692,
+              47.8080786
+            ],
+            [
+              13.00748842,
+              47.80804215
+            ],
+            [
+              13.00748736,
+              47.80804043
+            ],
+            [
+              13.0078619,
+              47.80792508
+            ],
+            [
+              13.00790146,
+              47.80798448
+            ],
+            [
+              13.00845987,
+              47.808854
+            ],
+            [
+              13.00846874,
+              47.80888758
+            ],
+            [
+              13.0081551,
+              47.80896046
+            ],
+            [
+              13.00809561,
+              47.80896911
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118976112.0,
+        "snar_bezeichnung": "WINTERTRITICALE",
+        "sl_flaeche_brutto_ha": 0.62772114,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275394/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.116275394.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275394/MFA-2026",
+        "snar_code": "116",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2026-01-28T09:25:48+01:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@1cee8749",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 116275394
+      },
+      "bbox": [
+        13.00715482,
+        47.80792508,
+        13.00846874,
+        47.80899576
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.2114349",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.00489215,
+              47.80893
+            ],
+            [
+              13.00421742,
+              47.80912032
+            ],
+            [
+              13.00319517,
+              47.8093961
+            ],
+            [
+              13.00305444,
+              47.80928512
+            ],
+            [
+              13.0029763,
+              47.80922353
+            ],
+            [
+              13.00292197,
+              47.80917785
+            ],
+            [
+              13.00355929,
+              47.80898932
+            ],
+            [
+              13.00460657,
+              47.80868221
+            ],
+            [
+              13.00500234,
+              47.80856954
+            ],
+            [
+              13.00511673,
+              47.80853703
+            ],
+            [
+              13.00591866,
+              47.80831441
+            ],
+            [
+              13.00613349,
+              47.80826068
+            ],
+            [
+              13.00621913,
+              47.80838175
+            ],
+            [
+              13.00692016,
+              47.80818906
+            ],
+            [
+              13.00693766,
+              47.80821035
+            ],
+            [
+              13.00699968,
+              47.80828637
+            ],
+            [
+              13.00701138,
+              47.80831699
+            ],
+            [
+              13.00565947,
+              47.80871087
+            ],
+            [
+              13.00489348,
+              47.80893108
+            ],
+            [
+              13.00489215,
+              47.80893
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118976151.0,
+        "snar_bezeichnung": "SOJABOHNEN",
+        "sl_flaeche_brutto_ha": 0.93600438,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116036386/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.116036386.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116036386/MFA-2026",
+        "snar_code": "308",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2025-10-10T12:19:31+02:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@9662b2b",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 116036386
+      },
+      "bbox": [
+        13.00292197,
+        47.80818906,
+        13.00701138,
+        47.8093961
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "invekos_schlaege_2026_1_polygon.2114350",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.00945113,
+              47.80855119
+            ],
+            [
+              13.00942269,
+              47.80855111
+            ],
+            [
+              13.00865412,
+              47.80737186
+            ],
+            [
+              13.0086667,
+              47.80736722
+            ],
+            [
+              13.00886852,
+              47.80729969
+            ],
+            [
+              13.00962601,
+              47.80849968
+            ],
+            [
+              13.00961663,
+              47.80850514
+            ],
+            [
+              13.00945113,
+              47.80855119
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "fs_kennung": 118976112.0,
+        "snar_bezeichnung": "WINTERTRITICALE",
+        "sl_flaeche_brutto_ha": 0.24688479,
+        "inspire_id": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275412/MFA-2026",
+        "gml_id": "AT.0095.ec67236b-f5cd-4017-adc1-76918f2a4f9d.elu.ExistingLandUseObject.116275412.MFA-2026",
+        "gml_identifier": "https://data.inspire.gv.at/0095/ec67236b-f5cd-4017-adc1-76918f2a4f9d/elu.ExistingLandUseObject/116275412/MFA-2026",
+        "snar_code": "116",
+        "geo_part_key": 10,
+        "log_pkey": 3,
+        "geom_date_created": "2026-01-28T09:27:21+01:00",
+        "geo_type": "POLYGON",
+        "gml_geom": "[B@64434a05",
+        "gml_length": null,
+        "kz_bio_oepul_jn": null,
+        "fart_id": 1892,
+        "geo_id": 116275412
+      },
+      "bbox": [
+        13.00865412,
+        47.80729969,
+        13.00962601,
+        47.80855119
+      ]
+    }
+  ],
+  "errors": []
+}

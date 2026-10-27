@@ -1,0 +1,267 @@
+{
+  "_readme": [
+    "Ground truth for Task 1, taken from the authors' hand-written adapters.",
+    "Each target field maps to {attributes, transform} or to a list of acceptable alternatives.",
+    "Transforms: identity, concat (parcel_id from several attributes, in the given order), feature_id (GeoJSON feature id),",
+    "m2_to_ha, from_geometry (area computed from the polygon), constant (campaign_year with 'value'), not_available.",
+    "Fields set to \"TODO\" are skipped by the scorer: fill them after inspecting data/task1/inputs/<key>.json.",
+    "Held-out sources (de_nw, be_wal) must be filled in BEFORE running any model on them.",
+    "campaign_year filled on 2026-10-15 from the cached samples: nl.jaar=2025, ee.taotlusaasta=2026, se.arslager=2025; at and dk only in the layer name (2026, Marker24); cz has a validity period (validFrom/validTo), accepted as either or as not_available; es, fr, be_vlg have none."
+  ],
+  "cz": {
+    "parcel_id": {
+      "attributes": [
+        "agricultur"
+      ],
+      "transform": "identity"
+    },
+    "area_ha": {
+      "attributes": [
+        "agricult_3"
+      ],
+      "transform": "identity"
+    },
+    "crop_or_land_use": {
+      "attributes": [
+        "agricult_2"
+      ],
+      "transform": "identity"
+    },
+    "campaign_year": [
+      {
+        "attributes": [],
+        "transform": "not_available"
+      },
+      {
+        "attributes": [
+          "validFrom"
+        ],
+        "transform": "identity"
+      },
+      {
+        "attributes": [
+          "validTo"
+        ],
+        "transform": "identity"
+      }
+    ]
+  },
+  "es": {
+    "parcel_id": {
+      "attributes": [
+        "provincia",
+        "municipio",
+        "agregado",
+        "zona",
+        "poligono",
+        "parcela",
+        "recinto"
+      ],
+      "transform": "concat"
+    },
+    "area_ha": {
+      "attributes": [
+        "parc_supcult"
+      ],
+      "transform": "m2_to_ha"
+    },
+    "crop_or_land_use": {
+      "attributes": [
+        "parc_producto"
+      ],
+      "transform": "identity"
+    },
+    "campaign_year": {
+      "attributes": [],
+      "transform": "not_available"
+    }
+  },
+  "nl": {
+    "parcel_id": {
+      "attributes": [],
+      "transform": "feature_id"
+    },
+    "area_ha": {
+      "attributes": [],
+      "transform": "from_geometry"
+    },
+    "crop_or_land_use": [
+      {
+        "attributes": [
+          "gewas"
+        ],
+        "transform": "identity"
+      },
+      {
+        "attributes": [
+          "gewascode"
+        ],
+        "transform": "identity"
+      }
+    ],
+    "campaign_year": {
+      "attributes": [
+        "jaar"
+      ],
+      "transform": "identity"
+    }
+  },
+  "fr": {
+    "parcel_id": {
+      "attributes": [
+        "num_parcel"
+      ],
+      "transform": "identity"
+    },
+    "area_ha": {
+      "attributes": [
+        "surf_parc"
+      ],
+      "transform": "identity"
+    },
+    "crop_or_land_use": {
+      "attributes": [
+        "code_cultu"
+      ],
+      "transform": "identity"
+    },
+    "campaign_year": {
+      "attributes": [],
+      "transform": "not_available"
+    }
+  },
+  "dk": {
+    "parcel_id": {
+      "attributes": [],
+      "transform": "feature_id"
+    },
+    "area_ha": {
+      "attributes": [
+        "Ha"
+      ],
+      "transform": "identity"
+    },
+    "crop_or_land_use": {
+      "attributes": [
+        "AfgNavn"
+      ],
+      "transform": "identity"
+    },
+    "campaign_year": {
+      "attributes": [],
+      "transform": "constant",
+      "value": 2024
+    }
+  },
+  "at": {
+    "parcel_id": {
+      "attributes": [
+        "geo_id"
+      ],
+      "transform": "identity"
+    },
+    "area_ha": {
+      "attributes": [
+        "sl_flaeche_brutto_ha"
+      ],
+      "transform": "identity"
+    },
+    "crop_or_land_use": {
+      "attributes": [
+        "snar_bezeichnung"
+      ],
+      "transform": "identity"
+    },
+    "campaign_year": {
+      "attributes": [],
+      "transform": "constant",
+      "value": 2026
+    }
+  },
+  "ee": {
+    "parcel_id": {
+      "attributes": [
+        "pollu_id"
+      ],
+      "transform": "identity"
+    },
+    "area_ha": {
+      "attributes": [
+        "pindala_ha"
+      ],
+      "transform": "identity"
+    },
+    "crop_or_land_use": {
+      "attributes": [
+        "taotletud_kultuur"
+      ],
+      "transform": "identity"
+    },
+    "campaign_year": {
+      "attributes": [
+        "taotlusaasta"
+      ],
+      "transform": "identity"
+    }
+  },
+  "se": {
+    "parcel_id": {
+      "attributes": [
+        "blockid"
+      ],
+      "transform": "identity"
+    },
+    "area_ha": {
+      "attributes": [
+        "areal"
+      ],
+      "transform": "identity"
+    },
+    "crop_or_land_use": {
+      "attributes": [
+        "agoslag"
+      ],
+      "transform": "identity"
+    },
+    "campaign_year": {
+      "attributes": [
+        "arslager"
+      ],
+      "transform": "identity"
+    }
+  },
+  "be_vlg": {
+    "parcel_id": {
+      "attributes": [
+        "UIDN"
+      ],
+      "transform": "identity"
+    },
+    "area_ha": {
+      "attributes": [],
+      "transform": "from_geometry"
+    },
+    "crop_or_land_use": {
+      "attributes": [
+        "LBLHFDTLT"
+      ],
+      "transform": "identity"
+    },
+    "campaign_year": {
+      "attributes": [],
+      "transform": "not_available"
+    }
+  },
+  "de_nw": {
+    "parcel_id": "TODO",
+    "area_ha": "TODO",
+    "crop_or_land_use": "TODO",
+    "campaign_year": "TODO"
+  },
+  "be_wal": {
+    "parcel_id": "TODO",
+    "area_ha": "TODO",
+    "crop_or_land_use": "TODO",
+    "campaign_year": "TODO"
+  }
+}

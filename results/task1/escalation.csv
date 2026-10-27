@@ -1,0 +1,7 @@
+result_file,fields,escalated,escalated_pct,accepted,accuracy_on_accepted_pct,errors,errors_escalated,errors_caught_pct,correct_but_escalated,accuracy_after_review_pct,llm_calls_per_source,approx_tokens_per_source,seconds_per_source
+agent2__gemini-3.5-flash-lite.jsonl,36,12,33.3,24,95.8,5,4,80.0,8,97.2,2.1,4957.6,52.6
+agent2__gemini-3.5-flash-lite__noprev.jsonl,36,14,38.9,22,100.0,5,5,100.0,9,100.0,1.3,2825.1,43.9
+agent2__gpt-oss-120b.jsonl,36,14,38.9,22,86.4,9,6,66.7,8,91.7,2.1,4891.0,10.5
+agent2__gpt-oss-120b__noprev.jsonl,36,16,44.4,20,90.0,9,7,77.8,9,94.4,1.2,2685.8,5.6
+single2__gemini-3.5-flash-lite.jsonl,36,8,22.2,28,92.9,6,4,66.7,4,94.4,1.0,2114.7,5.4
+single2__gpt-oss-120b.jsonl,36,11,30.6,25,84.0,10,6,60.0,5,88.9,1.0,2106.2,6.1

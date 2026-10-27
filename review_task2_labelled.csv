@@ -1,0 +1,101 @@
+﻿item_id,country,language,original_code,original_name,eurocrops_translation,eurocrops_gold_class,model_prediction,verdict,notes
+es-0022,es,Spanish,928,PHYSALIS,PHYSALIS,berries_berry_species,other_permanent_crops_plantations,gold,Physalis is a berry fruit
+si-0067,si,Slovenian,404,enoletna in dvoletna njivska zeli??a,One-year herbs on fields,aromatic_medicinal_culinary_plants_spices_herbs,unspecified_aromatic_medicinal_cultivated_plants_spices_herbs,gold,prediction is not a valid HCAT3 class
+es-0003,es,Spanish,247,CULTIVOS MIXTOS DE ESPECIES PRATENSES,Mixed Crops of the Pratense (clover) species,clover,temporary_grass,model,"""especies pratenses"" are meadow species; the gold ""clover"" comes from the English translation"
+nl-0036,nl,Dutch,2300,Onbeteelde grond vanwege een teeltverbod/ontheffing,Uncultivated land due to a cultivation ban/exemption,unmaintained,fallow_land_not_crop,both,land left uncultivated: fallow and unmaintained both fit
+at-0009,at,German,654,BLUMEN UND ZIERPFLANZEN,FLOWERS AND ORNAMENTAL PLANTS,flowers_ornamental_plants,unspecified_flowers_ornamental_plants,both,prediction is the unspecified child of the gold class
+se-0012,se,Swedish,13,"Blandsäd (spannmåls-/baljväxtblandning), mer än 50% spannmål","Mixed grain (cereal / legume mixture), more than 50% cereals",cereal,meslin,both,meslin (cereal mixture) is a more specific child of cereal
+si-0019,si,Slovenian,710,me?ane rastline za rejo pol?ev,Mixed plants for snail farming,other_arable_land_crops,other_plants_harvested_green,ambiguous,mixed plants for snail farming: no clear HCAT3 class
+pt-0035,pt,Portuguese,174;162,OUTRAS SUPERFÍCIES FLORESTAIS;POVOAMENTO DE SOBREIROS,OTHER FOREST SURFACES; CORK GROVE,tree_wood_forest,other_tree_wood_forest,both,prediction is a child of the gold class
+at-0022,at,German,153,WINTERGERSTE / BUCHWEIZEN,WINTER BARLEY / BUCKWHEAT,winter_barley,buckwheat,gold,main crop is winter barley; buckwheat is the second crop
+es-0057,es,Spanish,338,MEZCLA RAYGRASS-VEZA,Ryegrass Vetch mixture,lolium_ryegrass,temporary_grass,both,ryegrass-vetch forage mixture: ryegrass and temporary grass both fit
+pt-0083,pt,Portuguese,127;103,BATATA DOCE;BATATA,SWEET POTATO; POTATO,sweet_potatoes,potatoes,ambiguous,multi-crop declaration (sweet potato; potato): either crop is listed
+dk-0007,dk,Danish,543,"Grøntsager, andre (drivhus)",Vegetables other (greenhouse),greenhouse_foil_film,fresh_vegetables,both,greenhouse vegetables: greenhouse and vegetables both fit
+si-0098,si,Slovenian,116,sudanska trava,Sudan grass,millet_sorghum,spring_millet_sorghum,both,Sudan grass is a spring-sown sorghum; child of gold
+se-0007,se,Swedish,8,Råg,Rye,rye,unspecified_season_rye,both,child of gold class (season not stated)
+nl-0065,nl,Dutch,3804,"Rand, grenzend aan bouwland, hoofdzakelijk bestaand uit een ander gewas dan gras. (EA: onbeheerd)",Border adjacent to arable land consisting mainly of a crop other than grass. (EA: unattended),other_arable_land_crops,fallow_land_not_crop,ambiguous,unmanaged field border: neither class clearly better
+se-0014,se,Swedish,15,Hirs,Millet,millet_sorghum,unspecified_season_millet_sorghum,both,child of gold class (season not stated)
+ee-0047,ee,Estonian,,harilik nõiahammas (100% nõiahammast),Birdsfoot trefoil (100%),legumes_harvested_green,lotus,gold,"birdsfoot trefoil is a forage legume; HCAT3 ""lotus"" is an ornamental class"
+es-0051,es,Spanish,330,ELEMENTO DEL PAISAJE,LANDSCAPE ELEMENT,not_known_and_other,other_tree_wood_forest,gold,landscape element is not necessarily wooded
+pt-0036,pt,Portuguese,026;230,OUTROS CEREAIS;FEIJÃO,OTHER CEREALS; BEANS,other_cereals,beans,ambiguous,multi-crop declaration (other cereals; beans)
+si-0024,si,Slovenian,107,krmno korenje,Daucus,carrots_daucus,fodder_roots,both,fodder carrot: carrots and fodder roots both fit
+pt-0041,pt,Portuguese,090;248,OUTRAS HORTÍCOLAS;CEBOLA,OTHER VEGETABLES; ONION,fresh_vegetables,onions,ambiguous,multi-crop declaration (other vegetables; onion)
+pt-0062,pt,Portuguese,166;167,POVOAMENTO CASTANHEIRO;POVOAMENTO OUTRAS FOLHOSAS,CHESTNUT PLANTATION; OTHER HARDWOOD PLANTATION,sweet_chestnuts,other_tree_wood_forest,ambiguous,chestnut stand: nut orchard or forest stand
+se-0073,se,Swedish,86,Ej stödberättigande gröda (bara för ersättningarna inom ekologisk produktion),Ineligible crop (only for compensation in organic production),other_arable_land_crops,not_known_and_other,both,ineligible crop of unknown type: both generic classes fit
+dk-0081,dk,Danish,532,Anden buskfrugt,Other shrub fruit,shrubberries_shrubs,unspecified_berries_berry_species,both,shrub fruit = shrub berries
+dk-0055,dk,Danish,285,"Græs og kløvergræs uden norm, over 50 % kløver (omdrift)",Grass and clover grass without norm over 50% clover (rotation),clover,temporary_grass,gold,over 50% clover: clover is more specific than temporary grass
+cz-0001,cz,Czech,50027,Směs bílkovinných plodin (PVN) jednoletých s ostatními plodinami do 50 %,Mixture of annual protein crops (PVN) with other crops up to 50%,legumes_dried_pulses_protein_crops,unspecified_legumes_dried_pulses_protein_crops,both,prediction is the unspecified child of the gold class
+es-0050,es,Spanish,491,ESPIGUILLA DE BURRO,Soft brome,poaceae_grasses,ammi_bisnaga,gold,prediction is not a valid HCAT3 class
+dk-0054,dk,Danish,286,"Permanent græs og kløvergræs uden norm, over 50 % kløver",Permanent grass and clover grass without norm over 50% clover,clover,pasture_meadow_grassland_grass,model,declared as permanent grassland; clover belongs to arable forage
+fr-0059,fr,French,BTA,Bande tampon,Buffer strip,not_known_and_other,fallow_land_not_crop,both,buffer strip: fallow and other both fit
+ee-0021,ee,Estonian,,"N siduv heint. ja N siduv põllumaj. kult. segu (N siduvaid kult. üle 50%, segus valdavalt heint.)",Mix of nitrogen-binding grasses and nitrogen-binding crops(over 50% nitrogen-binding crops mix contains mainly grasses),legumes_harvested_green,temporary_grass,gold,"""N siduvad heintaimed"" are nitrogen-fixing forage plants, i.e. legumes"
+si-0027,si,Slovenian,811,me?anice ?it (ozimna),Mixture of cereals (winter),winter_unspecified_cereals,winter_meslin,model,winter cereal mixture is meslin
+at-0005,at,German,311,ÖLLEIN (NICHT ZUR FASERGEWINNUNG) / FELDGEMÜSE,OIL FLAX (NOT FOR FIBER PRODUCTION) / FIELD VEGETABLES,flax_linseed_oil,fresh_vegetables,gold,main crop is oil flax; vegetables are the second crop
+nl-0016,nl,Dutch,974,"Iris, droogbloemen",Iris dried flowers,goldenrod,iris,model,"iris is correct; gold ""goldenrod"" is a mapping error"
+pt-0093,pt,Portuguese,003;006;090;103,CENTEIO;MILHO;OUTRAS HORTÍCOLAS;BATATA,RYE; MAIZE; OTHER VEGETABLES; POTATOES,rye,fresh_vegetables,ambiguous,multi-crop declaration (rye; maize; vegetables; potatoes)
+fr-0042,fr,French,CHT,Autre céréale d’hiver de genre Triticum,Other winter cereal of the genus Triticum,winter_triticale,winter_common_soft_wheat,ambiguous,"""other Triticum"" is neither triticale (gold) nor soft wheat (prediction)"
+es-0097,es,Spanish,346,PAPAYA,PAPAYA,orchards_fruits,pawpaw,both,papaya is also called pawpaw
+fr-0014,fr,French,TCR,Taillis à courte rotation,Short rotation coppice,tree_wood_forest,energy_crops,both,short rotation coppice is a wood energy crop
+es-0009,es,Spanish,89,CHUFA,CHUFA,nuts,other_arable_land_crops,model,"tiger nut (chufa) is a tuber grown on arable land, not a tree nut"
+es-0045,es,Spanish,335,CABECERA DE CULTIVO PERMANENTE,PERMANENT CROP HEADLAND,not_known_and_other,other_permanent_crops_plantations,ambiguous,headland of a permanent crop: no clear class
+si-0017,si,Slovenian,658,murva,White mulberry,berries_berry_species,other_permanent_crops_plantations,both,mulberry: berry or other permanent crop
+at-0006,at,German,681,GRÜNSCHNITTROGGEN,GREEN CUT RYE,rye,plants_harvested_green,model,rye cut green for fodder is a plant harvested green
+ee-0060,ee,Estonian,,muu ravim- ja maitsetaim,Other medicinal and culinary plant,unspecified_aromatic_medicinal_culinary_plants_spices_herbs,other_aromatic_medicinal_culinary_plants_spices_herbs,both,sibling generic classes for other medicinal plants
+si-0049,si,Slovenian,659,goji jagoda,Goji berry,shrubberries_shrubs,unspecified_berries_berry_species,both,goji is a shrub berry
+dk-0091,dk,Danish,563,"Svampe, champignon",Mushrooms champignon,other_mushrooms_energy_crops_genetically_modified_crops,mushrooms_energy_genetically_modified_crops,both,prediction is the parent of the gold class
+dk-0032,dk,Danish,321,"Miljøtiltag, ej landbrugsarealer",Environmental measures not agricultural land,not_known_and_other,other_tree_wood_forest,gold,non-agricultural environmental measure is not forest
+ee-0043,ee,Estonian,,segavili/segatis,Cereal mixture,cereal,meslin,both,meslin is a more specific child of cereal
+es-0080,es,Spanish,289,SANTOLINA,SANTOLINA,other_flowers_ornamental_plants,other_aromatic_medicinal_culinary_plants_spices_herbs,both,santolina is aromatic and ornamental
+es-0085,es,Spanish,340,MEZCLA CEBADA-YEROS,BARLEY-Vetches MIXTURE,barley,meslin,both,barley-vetch mixture: barley or mixed cereal both fit
+pt-0090,pt,Portuguese,241;006;090,ABÓBORAS E ABOBORINHAS;MILHO;OUTRAS HORTÍCOLAS,PUMPKINS AND PUMPKINS; CORN; OTHER VEGETABLES,pumpkin_squash_gourd,fresh_vegetables,ambiguous,multi-crop declaration (pumpkins; maize; vegetables)
+cz-0078,cz,Czech,431,Jetelotravní směs (s převahou jetelovin),Clover grass mix (clover dominated),clover,legumes_harvested_green,both,prediction is the parent of the gold class
+pt-0097,pt,Portuguese,006;067;090,MILHO;AZEVEM;OUTRAS HORTÍCOLAS,MAIZE; RYEGRASS; OTHER VEGETABLES,grain_maize_corn_popcorn,fresh_vegetables,ambiguous,multi-crop declaration (maize; ryegrass; vegetables)
+es-0032,es,Spanish,120,VIÑA - OLIVAR,VINEYARD - OLIVE GROVE,vineyards_wine_vine_rebland_grapes,other_permanent_crops_plantations,both,mixed vineyard-olive grove: vineyard or other permanent crop
+cz-0084,cz,Czech,334,Poháňka hřebenitá,crested dog's-tail,poaceae_grasses,cocksfoot_catgrass,gold,crested dog's-tail is not cocksfoot
+es-0082,es,Spanish,194,CHAMPIÑÓN,MUSHROOM,other_mushrooms_energy_crops_genetically_modified_crops,mushrooms_energy_genetically_modified_crops,both,prediction is the parent of the gold class
+si-0055,si,Slovenian,058,son?nice - medonosna praha,Sunflower,sunflower,phacelia,gold,"label names sunflower (as a honey crop), not phacelia"
+se-0006,se,Swedish,7,Rågvete (höst),Rye wheat (autumn),winter_rye,winter_triticale,model,"Swedish ""rågvete"" is triticale; gold follows the literal translation ""rye wheat"""
+es-0087,es,Spanish,342,OTRAS MEZCLAS CON PREDOMINANCIA CFN,Nitrogen-fixing crops (CFN),legumes_harvested_green,other_cereals,gold,"mixtures dominated by nitrogen-fixing crops are legumes, not cereals"
+es-0020,es,Spanish,921,MANGOSTÁN,MANGOSTEEN,orchards_fruits,other_permanent_crops_plantations,both,mangosteen: fruit orchard or other permanent crop
+nl-0071,nl,Dutch,337,"Bufferstrook, rand (inclusief eventuele oevervegetatie)",Buffer strip edge (including any riparian vegetation),not_known_and_other,fallow_land_not_crop,both,buffer strip: fallow and other both fit
+at-0090,at,German,144,WINTERROGGEN / FELDGEMÜSE,WINTER RYE / FIELD VEGETABLES,winter_rye,fresh_vegetables,gold,main crop is winter rye
+ee-0092,ee,Estonian,,"liivsinep, võõr-",mustard foreign,mustard,other_industrial_crops,ambiguous,"wall rocket (Diplotaxis), not a true mustard; unclear use"
+es-0008,es,Spanish,323,TRAVALERA,Common Knotgrass,other_aromatic_medicinal_culinary_plants_spices_herbs,other_arable_land_crops,ambiguous,knotgrass: medicinal plant or other arable crop
+se-0005,se,Swedish,6,Blandningar av baljväxter eller klöver till grovfoder/ensilage,Mixtures of legumes or clover for roughage / silage,legumes_harvested_green,unspecified_legumes_harvested_green,both,prediction is the unspecified child of the gold class
+ee-0089,ee,Estonian,,"muu teravili allakülviga, v.a liblikõieliste allakülviga",other cereals sown with the exception of legumes,unspecified_cereals,other_cereals,both,sibling generic cereal classes
+at-0068,at,German,959,20 JÄHRIGE STILLLEGUNG,20 YEAR SHUTDOWN,unmaintained,fallow_land_not_crop,both,long-term set-aside: fallow and unmaintained both fit
+dk-0029,dk,Danish,656,"Bladbedefrø, rødbedefrø",Beetroot seeds beetroot seeds,beetroot_beets,arable_land_seed_seedlings,model,beetroot grown for seed is seed production
+si-0013,si,Slovenian,200,trave za pridelavo semena,Grass for seed production,temporary_grass,arable_land_seed_seedlings,model,grass grown for seed is seed production
+es-0066,es,Spanish,922,RAMBUTÁN,RAMBUTAN,orchards_fruits,other_permanent_crops_plantations,both,rambutan: fruit orchard or other permanent crop
+pt-0059,pt,Portuguese,985,LINHAS DE ÁGUA - ÁREA ÚTIL,ELEGIBLE LANDSCAPE FEATURES - WATER LINES,not_known_and_other,other_tree_wood_forest,gold,water lines are not forest
+ee-0026,ee,Estonian,,"N siduv heint. ja muu põllumaj. kult. segu (N siduvaid heint. üle 50%, muid kultuure alla 50%)",Mix of nitrogen-binding grasses and other crops (over 50% nitrogen-binding grasses less than 50% other crops).,legumes_harvested_green,temporary_grass,gold,nitrogen-fixing forage plants are legumes
+nl-0098,nl,Dutch,317,"Maïs, corncob mix",Corn corncob mix,grain_maize_corn_popcorn,green_silo_maize,gold,"corncob mix is harvested grain and cob, not whole-plant silage"
+at-0023,at,German,636,"WECHSELWIESE (EGART, ACKERWEIDE)",ALTERNATE MEADOW (EGART,pasture_meadow_grassland_grass,temporary_grass,model,"Wechselwiese is a ley in arable rotation, i.e. temporary grass"
+se-0062,se,Swedish,71,Övrig bärodling,Other berry cultivation,berries_berry_species,unspecified_berries_berry_species,both,prediction is the unspecified child of the gold class
+at-0014,at,German,765,GRÜNSCHNITTROGGEN / HIRSE,GREEN CUT RYE / MILLET,rye,plants_harvested_green,model,green-cut rye for fodder is a plant harvested green
+cz-0003,cz,Czech,389,Petržel kořenová,Petroselinum,parsly,parsnips,gold,"root parsley is parsley, not parsnip"
+es-0074,es,Spanish,455,MEZCLA AVENA-CENTENO,OAT-RYE MIXTURE,oats,meslin,model,oat-rye mixture is a cereal mixture (meslin)
+cz-0088,cz,Czech,50044,Směs pro erozní pás (prémiová),Mixture for erosion belt (premium),not_known_and_other,other_plants_harvested_green,ambiguous,seed mixture for an erosion strip: no clear class
+si-0006,si,Slovenian,624,marelica,Armenian plum,plums,apricots,model,"""marelica"" is apricot; gold ""plums"" follows the translation ""Armenian plum"""
+at-0003,at,German,686,"ELEFANTENGRAS (CHINASCHILF, MISCANTHUS SINENSIS)",ELEPHANT GRASS (CHINA REED,poaceae_grasses,miscanthus_silvergrass,both,miscanthus is a grass; the specific class is also correct
+nl-0063,nl,Dutch,1085,"Laanbomen/parkbomen, opzetters, pot- en containerveld,",Avenue trees/park trees erectors pot and container fields,tree_wood_forest,nurseries_nursery,model,avenue trees in pots and containers are nursery stock
+nl-0012,nl,Dutch,2791,"Overige niet genoemde bladgewassen, productie",Other leaf crops not mentioned production,salads_lettuce_leaf_vegetables,other_salads_lettuce_leaf_vegetables,both,prediction is a child of the gold class
+si-0081,si,Slovenian,721,drugi hitro rasto?i panjevci,Other short rotation coppices,tree_wood_forest,other_mushrooms_energy_crops_genetically_modified_crops,both,short rotation coppice is a wood energy crop
+si-0092,si,Slovenian,109,krmni sirek,Sorghum,millet_sorghum,spring_millet_sorghum,both,"fodder sorghum, spring sown; child of gold"
+es-0053,es,Spanish,487,CALIFORNIA BLUEBELL,CALIFORNIA BLUEBELL (phacelia),phacelia,bluebells,gold,"California bluebell is a phacelia, not a bluebell"
+nl-0003,nl,Dutch,2769,"Sla; radicchio rosso, productie",Salad; radicchio rosso production,other_salads_lettuce_leaf_vegetables,chicory_chicories,model,radicchio is a chicory
+es-0005,es,Spanish,469,LUFFA,LUFFA,pumpkin_squash_gourd,other_arable_land_crops,gold,luffa is a gourd
+cz-0089,cz,Czech,53,Řepík lékařský,common agrimony,other_aromatic_medicinal_culinary_plants_spices_herbs,agrimony,gold,prediction is not a valid HCAT3 class
+at-0063,at,German,920,NATURSCHUTZFACHLICH WERTVOLLE PFLEGEFLÄCHE,VALUABLE ECOLOGIC PROTECTION AREA,not_known_and_other,unmaintained,gold,a maintained nature-conservation area is not unmaintained land
+pt-0008,pt,Portuguese,090;103,OUTRAS HORTÍCOLAS;BATATA,OTHER VEGETABLES; POTATOES,fresh_vegetables,potatoes,ambiguous,multi-crop declaration (other vegetables; potatoes)
+ee-0015,ee,Estonian,,viljapuu- ja marjaaiad väikestel pindadel,Fruits and berries in small area,orchards_fruits,kitchen_gardens,both,small fruit and berry plots: orchard or kitchen garden
+ee-0077,ee,Estonian,,speltanisu allakülvita,Spelt,spelt,winter_spelt,both,winter spelt is a child of spelt (season not stated)
+ee-0030,ee,Estonian,,harilik ussikeel (100% ussikeelt),Viper's bugloss (100%),other_flowers_ornamental_plants,fiddleneck_amsinckia,gold,viper's bugloss (Echium) is not fiddleneck (Amsinckia)
+cz-0062,cz,Czech,23,Benedikt lékařský (čubet),St. Benedict's thistle,other_aromatic_medicinal_culinary_plants_spices_herbs,marian_thistles,gold,blessed thistle (Cnicus) is not milk thistle
+fr-0060,fr,French,MID,Maïs doux,Sweet corn,grain_maize_corn_popcorn,fresh_vegetables,both,sweet corn is grown as a vegetable; grain maize also fits
+at-0030,at,German,763,GRÜNSCHNITTROGGEN / SUDANGRAS,GREEN CUT RYE / SUDAN GRASS,rye,plants_harvested_green,model,green-cut rye for fodder is a plant harvested green
+es-0047,es,Spanish,384,SERBAL,Sorbus,other_tree_wood_forest,rowan_rowanberries,both,Sorbus: rowan is the specific class
+at-0076,at,German,302,SOMMERRAPS,SUMMER RAPES,summer_rapeseed_rape,spring_rapeseed_rape,both,summer and spring rapeseed are the same crop
+nl-0005,nl,Dutch,1071,"Laanbomen/parkbomen, opzetters, open grond,",Avenue trees/park trees erectors open ground,tree_wood_forest,nurseries_nursery,model,avenue trees in open ground for sale are nursery stock
+dk-0048,dk,Danish,591,Lavskov,Coppice forest,tree_wood_forest,other_tree_wood_forest,both,prediction is a child of the gold class
+cz-0045,cz,Czech,49,Topolovka růžová,common hollyhock,other_flowers_ornamental_plants,malva,gold,hollyhock (Alcea) is not mallow (Malva)
